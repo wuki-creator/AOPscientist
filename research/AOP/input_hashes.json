@@ -1,0 +1,37 @@
+[
+  {
+    "name": "counts.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120805/suppl/GSE120805_2016HLECountTable.txt.gz",
+    "sha256": "da48b362e56d3042e4374b8f21de05eeb6dbd1e51b047f525ad56cdbfa86e5ee"
+  },
+  {
+    "name": "series.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120805/matrix/GSE120805_series_matrix.txt.gz",
+    "sha256": "dc2e4bd5f5b2e14b46ca9949b7b0ced1d6e9370cbe572fb62353d8eac6172a96"
+  },
+  {
+    "name": "aop478.html",
+    "url": "https://aopwiki.org/aops/478",
+    "sha256": "442f471b35970d641aa62ebaa1edddde5b9b7573d655b1ff02a8abd62c9a289e"
+  },
+  {
+    "name": "titles.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+    "sha256": "9f9e38ac7e5e0532436c57fc8dfab4262865530d361047f838152ac368ab62bb"
+  },
+  {
+    "name": "titles_update.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+    "sha256": "232ea3bc475639d3f2539c69ee9d8d76d3c3fe4d4291fdc6a61921537fb65a02"
+  },
+  {
+    "name": "hallmark.gmt",
+    "url": "https://data.broadinstitute.org/gsea-msigdb/msigdb/release/2024.1.Hs/h.all.v2024.1.Hs.symbols.gmt",
+    "sha256": "ee2463540042078bfa3f67828e1e223bb354446d9fbb4d22845866835ba5c772"
+  },
+  {
+    "name": "hgnc.tsv",
+    "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+    "sha256": "93072525b78fe9af096a1ce20faf94aaa2f82344ee45bf690bd7111cf8937d6f"
+  }
+]

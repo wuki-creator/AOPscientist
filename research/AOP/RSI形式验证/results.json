@@ -1,0 +1,470 @@
+{
+  "protocol_sha256": "403c9a0558746296521ef1b21e1012bbb141cbce6efb6dda162507b1a2d8637b",
+  "experiments": [
+    {
+      "state": "unstimulated",
+      "train_targets": [
+        "NFATC2",
+        "NFATC1",
+        "ZAP70",
+        "REL",
+        "FOS",
+        "NFAT5",
+        "EGR3",
+        "EGR4",
+        "NFATC3",
+        "BACH2",
+        "NFKB2",
+        "EGR1"
+      ],
+      "missing_training_targets": [
+        "RELA"
+      ],
+      "validation_targets": [
+        "NR4A1",
+        "LAT",
+        "JUN",
+        "NFKB1"
+      ],
+      "test_targets": [
+        "RELB",
+        "EGR2",
+        "JUND",
+        "PTPN11",
+        "JUNB",
+        "PTPN6",
+        "RUNX2",
+        "DOK2"
+      ],
+      "readouts": 536,
+      "dev_mse": {
+        "0.0": 0.10233739949762821,
+        "0.25": 0.08104551210999489,
+        "0.5": 0.07071003410965204,
+        "0.75": 0.07302356138825417,
+        "1.0": 0.08696552738547325
+      },
+      "selected_weight": 0.5,
+      "seeds": [
+        13,
+        42,
+        73
+      ],
+      "test_mse": {
+        "parent": 0.1007822654210031,
+        "augmented": 0.049361140467226505,
+        "duplicate": 0.1007822654210031,
+        "shuffled": 0.05082408292219043,
+        "direct_pool": 0.04486446129158139
+      },
+      "per_target_mse": {
+        "parent": [
+          0.10897018760442734,
+          0.10002996772527695,
+          0.17267188429832458,
+          0.10754351317882538,
+          0.06225380674004555,
+          0.10669278353452682,
+          0.07905273139476776,
+          0.06904324889183044
+        ],
+        "augmented": [
+          0.060264166444540024,
+          0.040343452244997025,
+          0.06297273933887482,
+          0.05632665380835533,
+          0.03771067038178444,
+          0.04480750113725662,
+          0.041574232280254364,
+          0.05088970810174942
+        ],
+        "duplicate": [
+          0.10897018760442734,
+          0.10002996772527695,
+          0.17267188429832458,
+          0.10754351317882538,
+          0.06225380674004555,
+          0.10669278353452682,
+          0.07905273139476776,
+          0.06904324889183044
+        ],
+        "shuffled": [
+          0.07153715193271637,
+          0.053770434111356735,
+          0.06416331976652145,
+          0.05098183825612068,
+          0.03504091128706932,
+          0.05245880410075188,
+          0.043308671563863754,
+          0.03533153235912323
+        ],
+        "direct_pool": [
+          0.0569608099758625,
+          0.037501707673072815,
+          0.05849279835820198,
+          0.053379401564598083,
+          0.03560718148946762,
+          0.03899022191762924,
+          0.04043164476752281,
+          0.03755192458629608
+        ]
+      },
+      "label_moments": {
+        "V": 0.34860214591026306,
+        "M": 0.24472951449085825,
+        "C": 0.028516261223994862,
+        "blended": 0.16259104653974635
+      },
+      "cell_eval": {
+        "dev": {
+          "arms": {
+            "parent": {
+              "raw": {
+                "pds_cosine": 0.33333333333333337,
+                "expr_mse_unbiased_capped_norm": null,
+                "de_wilcoxon_lfc_nmae": null,
+                "de_wilcoxon_direction_fidelity_yield_raw": 0.5231400889082121,
+                "de_wilcoxon_direction_reach_raw": null,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "scaled": {
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "missing": {
+                "pds_cosine": "replicate anchor does not improve on the reference baseline",
+                "expr_mse_unbiased_capped_norm": "raw score or reference undefined",
+                "de_wilcoxon_lfc_nmae": "raw score or reference undefined",
+                "de_wilcoxon_direction_fidelity_yield_raw": "replicate anchor does not improve on the reference baseline",
+                "de_wilcoxon_direction_reach_raw": "raw score or reference undefined"
+              },
+              "combined": null
+            },
+            "augmented": {
+              "raw": {
+                "pds_cosine": 0.41666666666666674,
+                "expr_mse_unbiased_capped_norm": null,
+                "de_wilcoxon_lfc_nmae": null,
+                "de_wilcoxon_direction_fidelity_yield_raw": 0.512881115439838,
+                "de_wilcoxon_direction_reach_raw": null,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "scaled": {
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "missing": {
+                "pds_cosine": "replicate anchor does not improve on the reference baseline",
+                "expr_mse_unbiased_capped_norm": "raw score or reference undefined",
+                "de_wilcoxon_lfc_nmae": "raw score or reference undefined",
+                "de_wilcoxon_direction_fidelity_yield_raw": "replicate anchor does not improve on the reference baseline",
+                "de_wilcoxon_direction_reach_raw": "raw score or reference undefined"
+              },
+              "combined": null
+            }
+          },
+          "real_de": {
+            "JUN": 0,
+            "LAT": 0,
+            "NFKB1": 0,
+            "NR4A1": 0
+          }
+        },
+        "test": {
+          "arms": {
+            "parent": {
+              "raw": {
+                "pds_cosine": 0.5178571428571429,
+                "expr_mse_unbiased_capped_norm": null,
+                "de_wilcoxon_lfc_nmae": null,
+                "de_wilcoxon_direction_fidelity_yield_raw": 0.5359343209955898,
+                "de_wilcoxon_direction_reach_raw": null,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "scaled": {
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "missing": {
+                "pds_cosine": "replicate anchor does not improve on the reference baseline",
+                "expr_mse_unbiased_capped_norm": "raw score or reference undefined",
+                "de_wilcoxon_lfc_nmae": "raw score or reference undefined",
+                "de_wilcoxon_direction_fidelity_yield_raw": "replicate anchor does not improve on the reference baseline",
+                "de_wilcoxon_direction_reach_raw": "raw score or reference undefined"
+              },
+              "combined": null
+            },
+            "augmented": {
+              "raw": {
+                "pds_cosine": 0.5178571428571429,
+                "expr_mse_unbiased_capped_norm": null,
+                "de_wilcoxon_lfc_nmae": null,
+                "de_wilcoxon_direction_fidelity_yield_raw": 0.5340192386610253,
+                "de_wilcoxon_direction_reach_raw": null,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "scaled": {
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "missing": {
+                "pds_cosine": "replicate anchor does not improve on the reference baseline",
+                "expr_mse_unbiased_capped_norm": "raw score or reference undefined",
+                "de_wilcoxon_lfc_nmae": "raw score or reference undefined",
+                "de_wilcoxon_direction_fidelity_yield_raw": "replicate anchor does not improve on the reference baseline",
+                "de_wilcoxon_direction_reach_raw": "raw score or reference undefined"
+              },
+              "combined": null
+            }
+          },
+          "real_de": {
+            "DOK2": 0,
+            "EGR2": 0,
+            "JUNB": 0,
+            "JUND": 0,
+            "PTPN11": 0,
+            "PTPN6": 0,
+            "RELB": 0,
+            "RUNX2": 0
+          }
+        }
+      },
+      "admission": {
+        "promote": false,
+        "reason": "incomplete_six_metric_score"
+      }
+    },
+    {
+      "state": "stimulated",
+      "train_targets": [
+        "NFKB1",
+        "NFATC2",
+        "NFATC1",
+        "ZAP70",
+        "REL",
+        "FOS",
+        "NFAT5",
+        "EGR3",
+        "EGR4",
+        "RELA",
+        "NFATC3",
+        "BACH2",
+        "NFKB2",
+        "EGR1"
+      ],
+      "missing_training_targets": [],
+      "validation_targets": [
+        "DOK2",
+        "NR4A1",
+        "LAT",
+        "JUN"
+      ],
+      "test_targets": [
+        "RELB",
+        "EGR2",
+        "GATA3",
+        "JUND",
+        "LCK",
+        "PTPN11",
+        "JUNB",
+        "PTPN6",
+        "RUNX2"
+      ],
+      "readouts": 538,
+      "dev_mse": {
+        "0.0": 0.06847610604017973,
+        "0.25": 0.07143382169306278,
+        "0.5": 0.0824961457401514,
+        "0.75": 0.10708272643387318,
+        "1.0": 0.14588496461510658
+      },
+      "selected_weight": 0.0,
+      "seeds": [
+        13,
+        42,
+        73
+      ],
+      "test_mse": {
+        "parent": 0.04685498649875323,
+        "augmented": 0.04685498649875323,
+        "duplicate": 0.04685498649875323,
+        "shuffled": 0.04685498649875323,
+        "direct_pool": 0.03524101318584548
+      },
+      "per_target_mse": {
+        "parent": [
+          0.04221903160214424,
+          0.03766335919499397,
+          0.06374435126781464,
+          0.0755658745765686,
+          0.04416942596435547,
+          0.038291674107313156,
+          0.034156203269958496,
+          0.04172905534505844,
+          0.04415590316057205
+        ],
+        "augmented": [
+          0.04221903160214424,
+          0.03766335919499397,
+          0.06374435126781464,
+          0.0755658745765686,
+          0.04416942596435547,
+          0.038291674107313156,
+          0.034156203269958496,
+          0.04172905534505844,
+          0.04415590316057205
+        ],
+        "duplicate": [
+          0.04221903160214424,
+          0.03766335919499397,
+          0.06374435126781464,
+          0.0755658745765686,
+          0.04416942596435547,
+          0.038291674107313156,
+          0.034156203269958496,
+          0.04172905534505844,
+          0.04415590316057205
+        ],
+        "shuffled": [
+          0.04221903160214424,
+          0.03766335919499397,
+          0.06374435126781464,
+          0.0755658745765686,
+          0.04416942596435547,
+          0.038291674107313156,
+          0.034156203269958496,
+          0.04172905534505844,
+          0.04415590316057205
+        ],
+        "direct_pool": [
+          0.0323491096496582,
+          0.02918289229273796,
+          0.048323795199394226,
+          0.045251186937093735,
+          0.038702625781297684,
+          0.030946742743253708,
+          0.026601746678352356,
+          0.03417845442891121,
+          0.03163256496191025
+        ]
+      },
+      "label_moments": {
+        "V": 0.1858750581741333,
+        "M": 0.3666790812482689,
+        "C": 0.07037371773380954,
+        "blended": 0.1858750622907632
+      },
+      "cell_eval": {
+        "dev": {
+          "arms": {
+            "parent": {
+              "raw": {
+                "pds_cosine": 0.5833333333333334,
+                "expr_mse_unbiased_capped_norm": 32.09056595024093,
+                "de_wilcoxon_lfc_nmae": null,
+                "de_wilcoxon_direction_fidelity_yield_raw": 0.586193376912612,
+                "de_wilcoxon_direction_reach_raw": null,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "scaled": {
+                "expr_mse_unbiased_capped_norm": 0,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "missing": {
+                "pds_cosine": "replicate anchor does not improve on the reference baseline",
+                "de_wilcoxon_lfc_nmae": "raw score or reference undefined",
+                "de_wilcoxon_direction_fidelity_yield_raw": "raw score or reference undefined",
+                "de_wilcoxon_direction_reach_raw": "raw score or reference undefined"
+              },
+              "combined": null
+            },
+            "augmented": {
+              "raw": {
+                "pds_cosine": 0.5833333333333334,
+                "expr_mse_unbiased_capped_norm": 32.09056595024093,
+                "de_wilcoxon_lfc_nmae": null,
+                "de_wilcoxon_direction_fidelity_yield_raw": 0.586193376912612,
+                "de_wilcoxon_direction_reach_raw": null,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "scaled": {
+                "expr_mse_unbiased_capped_norm": 0,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "missing": {
+                "pds_cosine": "replicate anchor does not improve on the reference baseline",
+                "de_wilcoxon_lfc_nmae": "raw score or reference undefined",
+                "de_wilcoxon_direction_fidelity_yield_raw": "raw score or reference undefined",
+                "de_wilcoxon_direction_reach_raw": "raw score or reference undefined"
+              },
+              "combined": null
+            }
+          },
+          "real_de": {
+            "DOK2": 0,
+            "JUN": 0,
+            "LAT": 0,
+            "NR4A1": 0
+          }
+        },
+        "test": {
+          "arms": {
+            "parent": {
+              "raw": {
+                "pds_cosine": 0.5416666666666666,
+                "expr_mse_unbiased_capped_norm": 15.549123732997971,
+                "de_wilcoxon_lfc_nmae": null,
+                "de_wilcoxon_direction_fidelity_yield_raw": 0.5365171630299714,
+                "de_wilcoxon_direction_reach_raw": null,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "scaled": {
+                "pds_cosine": 0.5769230769230766,
+                "expr_mse_unbiased_capped_norm": 0,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "missing": {
+                "de_wilcoxon_lfc_nmae": "raw score or reference undefined",
+                "de_wilcoxon_direction_fidelity_yield_raw": "replicate anchor does not improve on the reference baseline",
+                "de_wilcoxon_direction_reach_raw": "raw score or reference undefined"
+              },
+              "combined": null
+            },
+            "augmented": {
+              "raw": {
+                "pds_cosine": 0.5416666666666666,
+                "expr_mse_unbiased_capped_norm": 15.549123732997971,
+                "de_wilcoxon_lfc_nmae": null,
+                "de_wilcoxon_direction_fidelity_yield_raw": 0.5365171630299714,
+                "de_wilcoxon_direction_reach_raw": null,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "scaled": {
+                "pds_cosine": 0.5769230769230766,
+                "expr_mse_unbiased_capped_norm": 0,
+                "de_wilcoxon_sig_jaccard": 0.0
+              },
+              "missing": {
+                "de_wilcoxon_lfc_nmae": "raw score or reference undefined",
+                "de_wilcoxon_direction_fidelity_yield_raw": "replicate anchor does not improve on the reference baseline",
+                "de_wilcoxon_direction_reach_raw": "raw score or reference undefined"
+              },
+              "combined": null
+            }
+          },
+          "real_de": {
+            "EGR2": 0,
+            "GATA3": 0,
+            "JUNB": 0,
+            "JUND": 0,
+            "LCK": 0,
+            "PTPN11": 0,
+            "PTPN6": 0,
+            "RELB": 0,
+            "RUNX2": 0
+          }
+        }
+      },
+      "admission": {
+        "promote": false,
+        "reason": "incomplete_six_metric_score"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2362 @@
+{
+ "source": "PubMed E-utilities",
+ "query": "(\"lens epithelial\"[tiab] OR cataract*[ti]) AND (irradiation[tiab] OR \"ionizing radiation\"[tiab] OR \"radiation dose\"[tiab]) AND (\"1900/01/01\"[dp] : \"2025/12/31\"[dp])",
+ "hitCount": 471,
+ "papers": [
+  {
+   "pmid": "41369736",
+   "title": "TRIM69 alleviates ultraviolet B irradiation-induced ferroptosis by regulating p53 in human lens epithelial cells.",
+   "year": "2026"
+  },
+  {
+   "pmid": "41347801",
+   "title": "HMGB1 mediates low-dose ionizing radiation-induced Wnt/\u03b2-catenin activation in SRA01/04 cells: Mechanistic clues to early cataractogenesis.",
+   "year": "2026"
+  },
+  {
+   "pmid": "41074164",
+   "title": "Drug loaded cerium oxide nanozymes prevent radiation-Induced cataracts via suppressing the cGAS-STING pathway.",
+   "year": "2025"
+  },
+  {
+   "pmid": "40980982",
+   "title": "Action Spectrum of Visible Light for Human Lens Epithelial Cell Migration In Vitro.",
+   "year": "2025"
+  },
+  {
+   "pmid": "40951443",
+   "title": "SMP30 Attenuates Lens Epithelial Cells Pyroptosis of Cataract via the Downregulation of p-STAT3.",
+   "year": "2025"
+  },
+  {
+   "pmid": "40449868",
+   "title": "Inhibiting effect of LIPUS on epithelial-mesenchymal transition in lens epithelial cells.",
+   "year": "2025"
+  },
+  {
+   "pmid": "40368151",
+   "title": "Grx2 maintains GSH/GSSG homeostasis to enhance GPX4-mediated ferroptosis defense in UVB irradiation induced cataract.",
+   "year": "2025"
+  },
+  {
+   "pmid": "40226868",
+   "title": "In Vivo Dose-Response Effect of 300\u2009nm UV Radiation on the Ocular Lens Epithelial Cells Count.",
+   "year": "2025"
+  },
+  {
+   "pmid": "39967394",
+   "title": "Occupational Exposure to Low Dose Ionizing Radiation and the Incidence of Surgically Removed Cataracts and Glaucoma in a Cohort of Ontario Nuclear Power Plant Workers.",
+   "year": "2025"
+  },
+  {
+   "pmid": "39850981",
+   "title": "Occupational exposures and age-related cataract: A review.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39804629",
+   "title": "Targeted Activation of OGG1 Inhibits Paraptosis in Lens Epithelial Cells of Early Age-Related Cortical Cataract.",
+   "year": "2025"
+  },
+  {
+   "pmid": "39756815",
+   "title": "Down-regulation of E2F1 attenuates UVB-induced human lens epithelial cell oxidative stress and pyroptosis through inhibiting NLRP3.",
+   "year": "2025"
+  },
+  {
+   "pmid": "39697884",
+   "title": "Biocompatibility of light responsive materials prepared for accommodative intraocular lenses manufacturing.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39690481",
+   "title": "SMP30 Alleviates Oxidative Stress and Regulates Ca(2+)-ATPase Activity in UVR-B-Induced Cataracts in Rats.",
+   "year": "2025"
+  },
+  {
+   "pmid": "39456460",
+   "title": "Exploring Angiotensin II and Oxidative Stress in Radiation-Induced Cataract Formation: Potential for Therapeutic Intervention.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39395618",
+   "title": "FYCO1 regulates autophagy and senescence via PAK1/p21 in cataract.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39220446",
+   "title": "Ferroptosis: a new perspective on the pathogenesis of radiation-induced cataracts.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39208296",
+   "title": "Comparison of dosimetric parameters for predicting radiation-induced cataract in paediatric patients.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39186870",
+   "title": "A novel cataract-related mutation R10P in \u03b3A-crystallin increases susceptibility to thermal shock and ultraviolet radiation of \u03b3A-crystallin.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39150372",
+   "title": "Lens Fragmentation with Picosecond Laser Pulses After Artificial Cataract Induction with Microwaves.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39117137",
+   "title": "The role of the SIRT1/NF-\u03baB/NLRP3 pathway in the pyroptosis of lens epithelial cells under shortwave blue light radiation.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39084439",
+   "title": "Truncation mutations of CRYGD gene in congenital cataracts cause protein aggregation by disrupting the structural stability of \u03b3D-crystallin.",
+   "year": "2024"
+  },
+  {
+   "pmid": "39046354",
+   "title": "A role for YAP/FOXM1/Nrf2 axis in oxidative stress and apoptosis of cataract induced by UVB irradiation.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38802452",
+   "title": "The impact of dose rate on responses of human lens epithelial cells to ionizing irradiation.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38423352",
+   "title": "Refractive index adjustable intraocular lens design to achieve diopter control for improving the treatment of ametropia after cataract surgery.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38360245",
+   "title": "Cataract-related variant R114C increases \u03b2A3-crystallin susceptibility to environmental stresses by disrupting the protein senior structure.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38289679",
+   "title": "Phenotypic and transcriptional changes in lens epithelial cells following acute and fractionated ionizing radiation exposure.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38281322",
+   "title": "Polydopamine based photothermal/photodynamic synchronous coating modified intraocular lens for efficient and safer posterior capsule opacification prevention.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38245354",
+   "title": "Radiation cataract in Heterogeneous Stock mice after \u03b3-ray or HZE ion exposure.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38195763",
+   "title": "Exceeding radiation thresholds for cataract induction in diagnostic imaging: a paediatric case report.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38158484",
+   "title": "NDRG2 Promotes Lens Epithelial Cells Senescence via NLRP3/Caspase1-Mediated Pyroptosis.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38042221",
+   "title": "Glycine recalibrates iron homeostasis of lens epithelial cells by blocking lysosome-dependent ferritin degradation.",
+   "year": "2024"
+  },
+  {
+   "pmid": "38014578",
+   "title": "Assessment of Cataract Risk after Diagnostic Head CT Scan Radiation Exposure in Ontario, Canada.",
+   "year": "2024"
+  },
+  {
+   "pmid": "37991619",
+   "title": "Association of nuclear cataract prevalence with UV radiation and heat load in lens of older people -five city study.",
+   "year": "2023"
+  },
+  {
+   "pmid": "37739288",
+   "title": "Cataract-causing mutations S78F and S78P of \u03b3D-crystallin decrease protein conformational stability and drive aggregation.",
+   "year": "2023"
+  },
+  {
+   "pmid": "37626928",
+   "title": "The Radiobiological Characterization of Human and Porcine Lens Cells Suggests the Importance of the ATM Kinase in Radiation-Induced Cataractogenesis.",
+   "year": "2023"
+  },
+  {
+   "pmid": "37565958",
+   "title": "Retinopathy, Optic Neuropathy, and Cataract in Childhood Cancer Survivors Treated With Radiation Therapy: A PENTEC Comprehensive Review.",
+   "year": "2024"
+  },
+  {
+   "pmid": "37543314",
+   "title": "Evaluation of cataract formation in fish exposed to environmental radiation at Chernobyl and Fukushima.",
+   "year": "2023"
+  },
+  {
+   "pmid": "37466812",
+   "title": "Modified Technique of Setting Capsulotomy Thickness in Reducing Capsulotomy-Related Complications During Femtosecond Laser-Assisted Cataract Surgery: A Prospective, Comparative Cohort Study.",
+   "year": "2023"
+  },
+  {
+   "pmid": "37410087",
+   "title": "Electron, Photon, and Neutron Dose Conversion Coefficients of Lens and Non-Lens Tissues Using a Multi-Tissue Eye Model to Assess Risk of Cataracts and Retinitis.",
+   "year": "2023"
+  },
+  {
+   "pmid": "37238733",
+   "title": "Insight into Pathogenic Mechanism Underlying the Hereditary Cataract Caused by \u03b2B2-G149V Mutation.",
+   "year": "2023"
+  },
+  {
+   "pmid": "37188435",
+   "title": "Low-dose ionizing radiation: Effects on the proliferation and migration of lens epithelial cells via activation of the Wnt/\u03b2-catenin pathway.",
+   "year": "2023"
+  },
+  {
+   "pmid": "37148932",
+   "title": "Cataract-causing variant Q70P damages structural stability of \u03b2B1-crystallin and increases its tendency to form insoluble aggregates.",
+   "year": "2023"
+  },
+  {
+   "pmid": "36727354",
+   "title": "In vitro assessment of the severity of deoxyribonucleic acid damage in different types of cataracts directly in lens epithelial cells.",
+   "year": "2023"
+  },
+  {
+   "pmid": "36600895",
+   "title": "\"NIR-triggered ROS storage\" photodynamic intraocular implant for high-efficient and safe posterior capsular opacification prevention.",
+   "year": "2022"
+  },
+  {
+   "pmid": "36255103",
+   "title": "Spin-Coating-Based Facile Annular Photodynamic Intraocular Lens Fabrication for Efficient and Safer Posterior Capsular Opacification Prevention.",
+   "year": "2022"
+  },
+  {
+   "pmid": "36173547",
+   "title": "miR-125a-3p regulates apoptosis by suppressing TMBIM4 in lens epithelial cells.",
+   "year": "2023"
+  },
+  {
+   "pmid": "36110318",
+   "title": "Two-dimensional ultrathin Ti(3)C(2) MXene nanosheets coated intraocular lens for synergistic photothermal and NIR-controllable rapamycin releasing therapy against posterior capsule opacification.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35994266",
+   "title": "Zebrafish (Danio rerio) Is an Economical and Efficient Animal Model for Screening Potential Anti-cataract Compounds.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35917999",
+   "title": "The role of oxygen and the Goldilocks range in the development of cataracts induced by space radiation in US astronauts.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35743984",
+   "title": "Influence of Visible Violet, Blue and Red Light on the Development of Cataract in Porcine Lenses.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35592532",
+   "title": "Ferulic Acid Protects Human Lens Epithelial Cells against Ionizing Radiation-Induced Oxidative Damage by Activating Nrf2/HO-1 Signal Pathway.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35550196",
+   "title": "The protective mechanism of Grx2 in ultraviolet-B (UVB)-induced cataract formation.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35513103",
+   "title": "A novel cataract-causing mutation Ile82Met of \u03b3A crystallin trends to aggregate with unfolding intermediate.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35359596",
+   "title": "Cataract-Causing S93R Mutant Destabilized Structural Conformation of \u03b2B1 Crystallin Linking With Aggregates Formation and Cellular Viability.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35334159",
+   "title": "SYVN1-mediated ubiquitination and degradation of MSH3 promotes the apoptosis of lens epithelial cells.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35244650",
+   "title": "A polydopamine-based photodynamic coating on the intraocular lens surface for safer posterior capsule opacification conquering.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35049738",
+   "title": "Radiation-Induced Alterations in Proliferation, Migration, and Adhesion in Lens Epithelial Cells and Implications for Cataract Development.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35047350",
+   "title": "Effect of nano-selenium loaded with lycium barbarum polysaccharide on the proliferation of lens epithelial cells after UVB damage in vitro.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35039875",
+   "title": "Epigallocatechin gallate enhances human lens epithelial cell survival after UVB irradiation via the mitochondrial signaling pathway.",
+   "year": "2022"
+  },
+  {
+   "pmid": "35014443",
+   "title": "Intraocular Lens with Mussel-Inspired Coating for Preventing Posterior Capsule Opacification via Photothermal Effect.",
+   "year": "2021"
+  },
+  {
+   "pmid": "34967856",
+   "title": "Mitotic Activation Around Wound Edges and Epithelialization Repair in UVB-Induced Capsular Cataracts.",
+   "year": "2021"
+  },
+  {
+   "pmid": "34826455",
+   "title": "Cataract-causing mutation R48C increases \u03b3A-crystallin susceptibility to oxidative stress and ultraviolet radiation.",
+   "year": "2022"
+  },
+  {
+   "pmid": "34768525",
+   "title": "High Incidence of Cataracts in the Follow-Up of Patients Undergoing Percutaneous Coronary Intervention for Chronic Coronary Total Occlusion.",
+   "year": "2021"
+  },
+  {
+   "pmid": "34652259",
+   "title": "Circular RNA erythrocyte membrane protein band 4.1 assuages ultraviolet irradiation-induced apoptosis of lens epithelial cells by stimulating 5'-bisphosphate nucleotidase 1 in a miR-24-3p-dependent manner.",
+   "year": "2021"
+  },
+  {
+   "pmid": "34624334",
+   "title": "Short-wavelength blue light contributes to the pyroptosis of human lens epithelial cells (hLECs).",
+   "year": "2021"
+  },
+  {
+   "pmid": "34324666",
+   "title": "Early Responses to Low-Dose Ionizing Radiation in Cellular Lens Epithelial Models.",
+   "year": "2022"
+  },
+  {
+   "pmid": "34071808",
+   "title": "Cataract Development by Exposure to Ultraviolet and Blue Visible Light in Porcine Lenses.",
+   "year": "2021"
+  },
+  {
+   "pmid": "34065666",
+   "title": "UV Effect on Human Anterior Lens Capsule Macro-Molecular Composition Studied by Synchrotron-Based FTIR Micro-Spectroscopy.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33984859",
+   "title": "Radiation-Induced Lens Opacity and Cataractogenesis: A Lifetime Study Using Mice of Varying Genetic Backgrounds.",
+   "year": "2022"
+  },
+  {
+   "pmid": "33984857",
+   "title": "Lens Epithelial Cell Proliferation in Response to Ionizing Radiation.",
+   "year": "2022"
+  },
+  {
+   "pmid": "33732307",
+   "title": "Effects of neutron radiation on Nrf2-regulated antioxidant defense systems in rat lens.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33652474",
+   "title": "Radiation-induced DNA Damage and Repair in Lens Epithelial Cells of both Ptch1(+/-) and Ercc2(+/-) Mutated Mice.",
+   "year": "2022"
+  },
+  {
+   "pmid": "33631790",
+   "title": "On the Nature of Murine Radiation-Induced Subcapsular Cataracts: Optical Coherence Tomography-Based Fine Classification, In Vivo Dynamics and Impact on Visual Acuity.",
+   "year": "2022"
+  },
+  {
+   "pmid": "33564635",
+   "title": "Evaluating Dose-response of Cataract Induction in Radiotherapy of Head and Neck Cancers Patients.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33508783",
+   "title": "CircMRE11A_013 binds to UBXN1 and integrates ATM activation enhancing lens epithelial cells senescence in age-related cataract.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33487044",
+   "title": "Epigallocatechin gallate protects the human lens epithelial cell survival against UVB irradiation through AIF/endo G signalling pathways in vitro.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33464160",
+   "title": "Posterior subcapsular cataracts are a late effect after acute exposure to 0.5\u2009Gy ionizing radiation in mice.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33376855",
+   "title": "Comprehensive Profiling of Proteome and Ubiquitome Changes in Human Lens Epithelial Cell Line after Ultraviolet-B Irradiation.",
+   "year": "2020"
+  },
+  {
+   "pmid": "33357724",
+   "title": "Ganoderic acid A protects lens epithelial cells from UVB irradiation and delays lens opacity.",
+   "year": "2020"
+  },
+  {
+   "pmid": "33303795",
+   "title": "DNA damage in lens epithelial cells exposed to occupationally-relevant X-ray doses and role in cataract formation.",
+   "year": "2020"
+  },
+  {
+   "pmid": "33278449",
+   "title": "Cataract-causing mutations L45P and Y46D promote \u03b3C-crystallin aggregation by disturbing hydrogen bonds network in the second Greek key motif.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33164603",
+   "title": "In vitro exposure of human lens epithelial cells to X-rays at varied dose-rates leads to protein-level changes relevant to cataractogenesis.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33049272",
+   "title": "CuInS/ZnS quantum dots modified intraocular lens for photothermal therapy of posterior capsule opacification.",
+   "year": "2021"
+  },
+  {
+   "pmid": "33045089",
+   "title": "The Protective Effect of Estrogen Against Radiation Cataractogenesis is Dependent Upon the Type of Radiation.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32897800",
+   "title": "Etiology of posterior subcapsular cataracts based on a review of risk factors including aging, diabetes, and ionizing radiation.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32869764",
+   "title": "Risk of cataract in health care workers exposed to ionizing radiation: a systematic review.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32858158",
+   "title": "Human cataractous lenses contain cross-links produced by crystallin-derived tryptophanyl and tyrosyl radicals.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32845990",
+   "title": "Analysis of Cataract in Relationship to Occupational Radiation Dose Accounting for Dosimetric Uncertainties in a Cohort of U.S. Radiologic Technologists.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32838966",
+   "title": "Down-regulation of CRTAC1 attenuates UVB-induced pyroptosis in HLECs through inhibiting ROS production.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32305986",
+   "title": "Up-Regulation of GATA4 Regulates Human Lens Epithelial Cell Function in Age-Related Cataract.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32236567",
+   "title": "Protective effects of calbindin\u2011D28K on the UVB radiation\u2011induced apoptosis of human lens epithelial cells.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32234236",
+   "title": "The cataract-related S39C variant increases \u03b3S-crystallin sensitivity to environmental stress by destroying the intermolecular disulfide cross-links.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32132563",
+   "title": "Effects of chronic low-dose radiation on cataract prevalence and characterization in wild boar (Sus scrofa) from Fukushima, Japan.",
+   "year": "2020"
+  },
+  {
+   "pmid": "32017666",
+   "title": "Cataract Formation and Low-Dose Radiation Exposure from Head Computed Tomography (CT) Scans in Ontario, Canada, 1994-2015.",
+   "year": "2020"
+  },
+  {
+   "pmid": "31999475",
+   "title": "NF-\u03baB/Cartilage Acidic Protein 1 Promotes Ultraviolet B Irradiation-Induced Apoptosis of Human Lens Epithelial Cells.",
+   "year": "2020"
+  },
+  {
+   "pmid": "31841490",
+   "title": "CLINICAL TYPES OF CATARACTS IN A LONG-TERM PERIOD AFTER ACUTE RADIATION SICKNESS.",
+   "year": "2019"
+  },
+  {
+   "pmid": "31792080",
+   "title": "Occupational radiation exposure and excess additive risk of cataract incidence in a cohort of US radiologic technologists.",
+   "year": "2020"
+  },
+  {
+   "pmid": "31470943",
+   "title": "Quantification of residual ophthalmic viscosurgical device after irrigation/aspiration in experimental cataract surgery in\u00a0vitro.",
+   "year": "2019"
+  },
+  {
+   "pmid": "31442279",
+   "title": "A biologically based mathematical model for spontaneous and ionizing radiation cataractogenesis.",
+   "year": "2019"
+  },
+  {
+   "pmid": "31282110",
+   "title": "lncRNA H19 contributes to oxidative damage repair in the early age-related cataract by regulating miR-29a/TDG axis.",
+   "year": "2019"
+  },
+  {
+   "pmid": "31222558",
+   "title": "Lens Identification to Prevent Radiation-Induced Cataracts Using Convolutional Neural Networks.",
+   "year": "2019"
+  },
+  {
+   "pmid": "31097153",
+   "title": "Cataractogenic load - A concept to study the contribution of ionizing radiation to accelerated aging in the eye lens.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30879144",
+   "title": "Risk of cataract removal surgery in Mayak PA workers occupationally exposed to ionizing radiation over prolonged periods.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30854967",
+   "title": "Glucose Oxidase- and UVA-Induced Changes in the Expression Patterns of Seven De-sumoylation Enzymes (SENPs) Are Associated with Cataract Development.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30844644",
+   "title": "TRIM69 inhibits cataractogenesis by negatively regulating p53.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30833006",
+   "title": "[Rapidly progressing cataract in contact with ciliary body melanoma after proton-beam irradiation].",
+   "year": "2019"
+  },
+  {
+   "pmid": "30721686",
+   "title": "The Lens Opacities Classification System III Grading in Irradiated Uveal Melanomas to Characterize Proton Therapy-Induced Cataracts.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30718229",
+   "title": "Ultraviolet B-induced Otx2 expression in lens epithelial cells promotes epithelial-mesenchymal transition.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30717701",
+   "title": "Evaluation of the antioxidant effects of different histone deacetylase inhibitors (HDACis) on human lens epithelial cells (HLECs) after UVB exposure.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30690025",
+   "title": "Topical administration of a ROCK inhibitor prevents anterior subcapsular cataract induced by UV-B irradiation.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30636603",
+   "title": "Altered Expression Patterns of the Sumoylation Enzymes E1, E2 and E3 Are Associated with Glucose Oxidase- and UVA-Induced Cataractogenesis.",
+   "year": "2018"
+  },
+  {
+   "pmid": "30537543",
+   "title": "Lens Dose-Response Prediction Modeling and Cataract Incidence in Patients With Retinoblastoma After Lens-Sparing or Whole-Eye Radiation Therapy.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30395761",
+   "title": "The use of in vitro transcriptional data to identify thresholds of effects in a human lens epithelial cell-line exposed to ionizing radiation.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30343544",
+   "title": "[IONIZING RADIATION AND THE RISK FOR CATARACT AND LENS OPACITIES].",
+   "year": "2018"
+  },
+  {
+   "pmid": "30306422",
+   "title": "Risk of various types of cataracts in a cohort of Mayak workers following chronic occupational exposure to ionizing radiation.",
+   "year": "2018"
+  },
+  {
+   "pmid": "30227115",
+   "title": "BLM can regulate cataract progression by influencing cell vitality and apoptosis.",
+   "year": "2019"
+  },
+  {
+   "pmid": "30186472",
+   "title": "Effects of UV on apoptotic factors in lens epithelial cells of an animal model.",
+   "year": "2018"
+  },
+  {
+   "pmid": "29857103",
+   "title": "The cataract-causing mutation G75V promotes \u03b3S-crystallin aggregation by modifying and destabilizing the native structure.",
+   "year": "2018"
+  },
+  {
+   "pmid": "29667481",
+   "title": "Effects of ionizing radiation on telomere length and telomerase activity in cultured human lens epithelium cells.",
+   "year": "2019"
+  },
+  {
+   "pmid": "29621062",
+   "title": "Radiation-induced Cataracts in Children With Brain Tumors Receiving Craniospinal Irradiation.",
+   "year": "2018"
+  },
+  {
+   "pmid": "29436594",
+   "title": "UVB induces apoptosis via downregulation of CALML3-dependent JNK1/2 and ERK1/2 pathways in cataract.",
+   "year": "2018"
+  },
+  {
+   "pmid": "29431545",
+   "title": "Oxidative and nitrative stress-related changes in human lens epithelial cells following exposure to X-rays.",
+   "year": "2018"
+  },
+  {
+   "pmid": "29327260",
+   "title": "Lifetime study in mice after acute low-dose ionizing radiation: a multifactorial study with special focus on cataract risk.",
+   "year": "2018"
+  },
+  {
+   "pmid": "29235993",
+   "title": "Raman micro-spectroscopy analysis of human lens epithelial cells exposed to a low-dose-range of ionizing radiation.",
+   "year": "2018"
+  },
+  {
+   "pmid": "29141388",
+   "title": "[Effects of SMP-30 overexpression on apoptosis of human lens epithelial cells induced by ultraviolet B irradiation].",
+   "year": "2017"
+  },
+  {
+   "pmid": "29120717",
+   "title": "Cataract surgery after proton-beam irradiation for uveal tumors.",
+   "year": "2017"
+  },
+  {
+   "pmid": "29049739",
+   "title": "Cataract Avoidance With Proton Therapy in Ocular Melanomas.",
+   "year": "2017"
+  },
+  {
+   "pmid": "29037024",
+   "title": "Treatment outcome and risk analysis for cataract after radiotherapy of localized ocular adnexal mucosa-associated lymphoid tissue (MALT) lymphoma.",
+   "year": "2017"
+  },
+  {
+   "pmid": "28746371",
+   "title": "Ionizing radiation response of primary normal human lens epithelial cells.",
+   "year": "2017"
+  },
+  {
+   "pmid": "28707381",
+   "title": "Radiation-associated lens changes in the cardiac catheterization laboratory: Results from the IC-CATARACT (CATaracts Attributed to RAdiation in the CaTh lab) study.",
+   "year": "2018"
+  },
+  {
+   "pmid": "28632030",
+   "title": "Ultraviolet B Radiation Stimulates the Interaction between Nuclear Factor of Activated T Cells 5 (NFAT5) and Nuclear Factor-Kappa B (NF-\u03baB) in Human Lens Epithelial Cells.",
+   "year": "2017"
+  },
+  {
+   "pmid": "28528950",
+   "title": "Effects of cataract-causing mutations W59C and W151C on \u03b2B2-crystallin structure, stability and folding.",
+   "year": "2017"
+  },
+  {
+   "pmid": "28454743",
+   "title": "Amyloid \u03b2-Sheet Secondary Structure Identified in UV-Induced Cataracts of Porcine Lenses using 2D IR Spectroscopy.",
+   "year": "2017"
+  },
+  {
+   "pmid": "28392351",
+   "title": "TUG1 promotes lens epithelial cell apoptosis by regulating miR-421/caspase-3 axis in age-related cataract.",
+   "year": "2017"
+  },
+  {
+   "pmid": "28253201",
+   "title": "A multiple methods approach: radiation associated cataracts and occupational radiation safety practices in interventionalists in South Africa.",
+   "year": "2017"
+  },
+  {
+   "pmid": "27919335",
+   "title": "Cataractogenesis following high-LET radiation exposure.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27919334",
+   "title": "Ionizing radiation induced cataracts: Recent biological and mechanistic developments and perspectives for future research.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27919333",
+   "title": "Radiation and cataract risk: Impact of recent epidemiologic studies on ICRP judgments.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27855397",
+   "title": "Inhibition of Cartilage Acidic Protein 1 Reduces Ultraviolet B Irradiation Induced-Apoptosis through P38 Mitogen-Activated Protein Kinase and Jun Amino-Terminal Kinase Pathways.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27820653",
+   "title": "LETTER-TO-THE-EDITOR Cytogenetic evaluation of cataract patients occupationally exposed to ionizing radiation in northeast China.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27732059",
+   "title": "Effect of Geranylgeranylacetone on Ultraviolet Radiation Type B-Induced Cataract in Heat-Shock Transcription Factor 1 Heterozygous Mouse.",
+   "year": "2017"
+  },
+  {
+   "pmid": "27706730",
+   "title": "Cytogenetic evaluation of cataract patients occupationally exposed to ionizing radiation in northeast China.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27541824",
+   "title": "Nonlinear Radiation-Induced Cataract Using the Radiosensitive Ptch1(+/-) Mouse Model.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27179410",
+   "title": "MicroRNA let-7b induces lens epithelial cell apoptosis by targeting leucine-rich repeat containing G protein-coupled receptor 4 (Lgr4) in age-related cataract.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27116211",
+   "title": "Cataract development in patients treated with proton beam therapy for uveal melanoma.",
+   "year": "2016"
+  },
+  {
+   "pmid": "27094070",
+   "title": "[Impact of age-related cataract on regulation of circadian rhythm in elderly].",
+   "year": "2016"
+  },
+  {
+   "pmid": "27023263",
+   "title": "The Risk of Cataract among Survivors of Childhood and Adolescent Cancer: A Report from the Childhood Cancer Survivor Study.",
+   "year": "2016"
+  },
+  {
+   "pmid": "26991007",
+   "title": "Aggregation of Trp\u2009>\u2009Glu point mutants of human gamma-D crystallin provides a model for hereditary or UV-induced cataract.",
+   "year": "2016"
+  },
+  {
+   "pmid": "26868620",
+   "title": "Association of Radiation Dose to the Eyes With the Risk for Cataract After Nonretinoblastoma Solid Cancers in Childhood.",
+   "year": "2016"
+  },
+  {
+   "pmid": "26814168",
+   "title": "Fitness costs of increased cataract frequency and cumulative radiation dose in natural mammalian populations from Chernobyl.",
+   "year": "2016"
+  },
+  {
+   "pmid": "26489128",
+   "title": "[Triggering factors and pathogenesis of radiation cataract].",
+   "year": "2015"
+  },
+  {
+   "pmid": "26331596",
+   "title": "Cataract after allogeneic hematopoietic stem cell transplantation in childhood.",
+   "year": "2016"
+  },
+  {
+   "pmid": "26163545",
+   "title": "Protracted low-dose radiation exposure and cataract in a cohort of Chinese industry radiographers.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25951169",
+   "title": "New mutation in the mouse Xpd/Ercc2 gene leads to recessive cataracts.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25924630",
+   "title": "Nonlinear ionizing radiation-induced changes in eye lens cell proliferation, cyclin D1 expression and lens shape.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25860848",
+   "title": "The effects of Nigella sativa oil, thymoquinone, propolis, and caffeic acid phenethyl ester on radiation-induced cataract.",
+   "year": "2016"
+  },
+  {
+   "pmid": "25826324",
+   "title": "Outcomes of cataract surgery in graft-versus-host disease.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25789258",
+   "title": "Ionizing radiation-induced cataract in interventional cardiology staff.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25687882",
+   "title": "Role of carcinogenesis related mechanisms in cataractogenesis and its implications for ionizing radiation cataractogenesis.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25668941",
+   "title": "[Deceleration of cataract development in rats under the action of N-acetylcarnosine and D-pantethine mixture].",
+   "year": "2014"
+  },
+  {
+   "pmid": "25452120",
+   "title": "The Patched 1 tumor-suppressor gene protects the mouse lens from spontaneous and radiation-induced cataract.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25445170",
+   "title": "The mechanism of UVB irradiation induced-apoptosis in cataract.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25312242",
+   "title": "MicroRNA-125b inhibits lens epithelial cell apoptosis by targeting p53 in age-related cataract.",
+   "year": "2014"
+  },
+  {
+   "pmid": "25284463",
+   "title": "Incidence and risk factors for cataract after haematopoietic stem cell transplantation for childhood leukaemia: an LEA study.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25227496",
+   "title": "Dose response for radiation cataractogenesis: a meta-regression of hematopoietic stem cell transplantation regimens.",
+   "year": "2015"
+  },
+  {
+   "pmid": "25196478",
+   "title": "Intermediate frequency magnetic field generated by a wireless power transmission device does not cause genotoxicity in vitro.",
+   "year": "2014"
+  },
+  {
+   "pmid": "25059545",
+   "title": "UVB irradiation enhances TiO2 nanoparticle-induced disruption of calcium homeostasis in human lens epithelial cells.",
+   "year": "2014"
+  },
+  {
+   "pmid": "24964170",
+   "title": "The radioprotective effect of Nigella sativa on nitrosative stress in lens tissue in radiation-induced cataract in rat.",
+   "year": "2015"
+  },
+  {
+   "pmid": "24858487",
+   "title": "Timing of cisplatin administration for chemoradiotherapy in transgenic mice bearing lens tumors.",
+   "year": "2014"
+  },
+  {
+   "pmid": "24840866",
+   "title": "Ionizing irradiation not only inactivates clonogenic potential in primary normal human diploid lens epithelial cells but also stimulates cell proliferation in a subset of this population.",
+   "year": "2014"
+  },
+  {
+   "pmid": "24798334",
+   "title": "UVA light-excited kynurenines oxidize ascorbate and modify lens proteins through the formation of advanced glycation end products: implications for human lens aging and cataract formation.",
+   "year": "2014"
+  },
+  {
+   "pmid": "24261552",
+   "title": "The role of age, sex and steroid sex hormones in radiation cataractogenesis.",
+   "year": "2013"
+  },
+  {
+   "pmid": "24116693",
+   "title": "Prevalence and risk factors of cataract after chemotherapy with or without central nervous system irradiation for childhood acute lymphoblastic leukaemia: an LEA study.",
+   "year": "2014"
+  },
+  {
+   "pmid": "24060544",
+   "title": "Zinc oxide nanoparticles inhibit Ca2+-ATPase expression in human lens epithelial cells under UVB irradiation.",
+   "year": "2013"
+  },
+  {
+   "pmid": "24022010",
+   "title": "UV-B-induced DNA damage and repair in the mouse lens.",
+   "year": "2013"
+  },
+  {
+   "pmid": "30522249",
+   "title": "Radiation Dose Responses, Thresholds, and False Negative Rates in a Series of Cataract Surgery Prevalence Studies among Atomic Bomb Survivors.",
+   "year": "2013"
+  },
+  {
+   "pmid": "23935827",
+   "title": "Elevated frequency of cataracts in birds from chernobyl.",
+   "year": "2013"
+  },
+  {
+   "pmid": "23927022",
+   "title": "Glutathione S-transferase omega-2 polymorphism Asn142Asp modifies the risk of age-related cataract in smokers and subjects exposed to ultraviolet irradiation.",
+   "year": "2014"
+  },
+  {
+   "pmid": "23908569",
+   "title": "Risk potentiality of frontline radiotherapy associated cataract in primary ocular adnexal mucosa-associated lymphoid tissue lymphoma.",
+   "year": "2013"
+  },
+  {
+   "pmid": "23817774",
+   "title": "UVB irradiation-induced dysregulation of plasma membrane calcium ATPase1 and intracellular calcium homeostasis in human lens epithelial cells.",
+   "year": "2013"
+  },
+  {
+   "pmid": "23807741",
+   "title": "Occupational exposure to low doses of ionizing radiation and cataract development: a systematic literature review and perspectives on future studies.",
+   "year": "2013"
+  },
+  {
+   "pmid": "23644096",
+   "title": "Caffeine eye drops protect against UV-B cataract.",
+   "year": "2013"
+  },
+  {
+   "pmid": "23453985",
+   "title": "Hypericin-mediated photooxidative damage of \u03b1-crystallin in human lens epithelial cells.",
+   "year": "2013"
+  },
+  {
+   "pmid": "23348192",
+   "title": "Phacoemulsification of irradiation cataract after brachytherapy.",
+   "year": "2013"
+  },
+  {
+   "pmid": "23321930",
+   "title": "Are mouse lens epithelial cells more sensitive to \u03b3-irradiation than lymphocytes?",
+   "year": "2013"
+  },
+  {
+   "pmid": "23319254",
+   "title": "[Radiation dose and cataract surgery incidence in survivors of the atomic bomb].",
+   "year": "2013"
+  },
+  {
+   "pmid": "23236454",
+   "title": "The congenital cataract-linked A2V mutation impairs tetramer formation and promotes aggregation of \u03b2B2-crystallin.",
+   "year": "2012"
+  },
+  {
+   "pmid": "23222480",
+   "title": "Characterization of molecular mechanisms of in vivo UVR induced cataract.",
+   "year": "2012"
+  },
+  {
+   "pmid": "25207034",
+   "title": "The Protective Effect of Curcumin on Ionizing Radiation-induced Cataractogenesis in Rats.",
+   "year": "2012"
+  },
+  {
+   "pmid": "22994213",
+   "title": "DNA damage in lens epithelium of cataract patients in vivo and ex vivo.",
+   "year": "2013"
+  },
+  {
+   "pmid": "22880623",
+   "title": "Age and hormonal status as determinants of cataractogenesis induced by ionizing radiation. II. Sparsely ionizing (low-LET) radiation.",
+   "year": "2012"
+  },
+  {
+   "pmid": "22879736",
+   "title": "Phase contrast microscopy of living cells within the whole lens: spatial correlations and morphological dynamics.",
+   "year": "2012"
+  },
+  {
+   "pmid": "22875798",
+   "title": "Radiation dose and cataract surgery incidence in atomic bomb survivors, 1986-2005.",
+   "year": "2012"
+  },
+  {
+   "pmid": "22608271",
+   "title": "Interventional cardiologists and risk of radiation-induced cataract: results of a French multicenter observational study.",
+   "year": "2013"
+  },
+  {
+   "pmid": "22078820",
+   "title": "[The occupational radiation-induced cataract in five industrial radiographers].",
+   "year": "2012"
+  },
+  {
+   "pmid": "22072936",
+   "title": "Anti-UVC irradiation and metal chelation properties of 6-benzoyl-5,7-dihydroxy-4-phenyl-chromen-2-one: an implications for anti-cataract agent.",
+   "year": "2011"
+  },
+  {
+   "pmid": "22052681",
+   "title": "A novel mutation impairing the tertiary structure and stability of \u03b3C-crystallin (CRYGC) leads to cataract formation in humans and zebrafish lens.",
+   "year": "2012"
+  },
+  {
+   "pmid": "21872939",
+   "title": "Clinical evaluation of an ultraviolet light adjustable intraocular lens implanted after cataract removal: eighteen months follow-up.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21850160",
+   "title": "Role of pirenoxine in the effects of catalin on in vitro ultraviolet-induced lens protein turbidity and selenite-induced cataractogenesis in vivo.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21670697",
+   "title": "Role of ultraviolet irradiation and oxidative stress in cataract formation-medical prevention by nutritional antioxidants and metabolic agonists.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21599457",
+   "title": "Polymorphisms of the DNA repair genes XPD and XRCC1 and the risk of age-related cataract development in Han Chinese.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21541328",
+   "title": "Orally active multi-functional antioxidants delay cataract formation in streptozotocin (type 1) diabetic and gamma-irradiated rats.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21508010",
+   "title": "Exploring the possibility of early cataract diagnostics based on tryptophan fluorescence.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21353590",
+   "title": "UV radiation may explain intercity difference for cataract in A-bomb survivors.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21283534",
+   "title": "Carteolol hydrochloride suppresses the generation of reactive oxygen species and rescues cell death after ultraviolet irradiation of cultured lens epithelial cells.",
+   "year": "2010"
+  },
+  {
+   "pmid": "21270970",
+   "title": "In vitro ultraviolet-induced damage in human corneal, lens, and retinal pigment epithelial cells.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21245963",
+   "title": "Ultraviolet B-induced expression of amphiregulin and growth differentiation factor 15 in human lens epithelial cells.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21175345",
+   "title": "Age and hormonal status as determinants of cataractogenesis induced by ionizing radiation. I. Densely ionizing (high-LET) radiation.",
+   "year": "2011"
+  },
+  {
+   "pmid": "21139685",
+   "title": "The effect of phosphorylated Akt inhibition on posterior capsule opacification in an ex vivo canine model.",
+   "year": "2010"
+  },
+  {
+   "pmid": "21031598",
+   "title": "A novel CRYGD mutation (p.Trp43Arg) causing autosomal dominant congenital cataract in a Chinese family.",
+   "year": "2011"
+  },
+  {
+   "pmid": "20825640",
+   "title": "Occupational cataracts and lens opacities in interventional cardiology (O'CLOC study): are X-Rays involved? Radiation-induced cataracts and lens opacities.",
+   "year": "2010"
+  },
+  {
+   "pmid": "20806081",
+   "title": "X-ray induced cataract is preceded by LEC loss, and coincident with accumulation of cortical DNA, and ROS; similarities with age-related cataracts.",
+   "year": "2010"
+  },
+  {
+   "pmid": "20726724",
+   "title": "Radiation cataract risk in interventional cardiology personnel.",
+   "year": "2010"
+  },
+  {
+   "pmid": "20574934",
+   "title": "[Adjustment of sphero-cylindrical refractive errors in hyperopic eyes: 6-month results after cataract surgery and implantation of a light-adjustable intraocular lens].",
+   "year": "2010"
+  },
+  {
+   "pmid": "20438020",
+   "title": "Evaluation of the Calhoun Vision UV Light Adjustable Lens implanted following cataract removal.",
+   "year": "2010"
+  },
+  {
+   "pmid": "20374575",
+   "title": "Coenzyme Q10 prevents human lens epithelial cells from light-induced apoptotic cell death by reducing oxidative stress and stabilizing BAX / Bcl-2 ratio.",
+   "year": "2010"
+  },
+  {
+   "pmid": "20095851",
+   "title": "Effects of estrogen and gender on cataractogenesis induced by high-LET radiation.",
+   "year": "2010"
+  },
+  {
+   "pmid": "19998718",
+   "title": "Metabolic changes during cataract formation by ultraviolet radiation in the incubated rabbit lens.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19901216",
+   "title": "Risk of cataract extraction among adult retinoblastoma survivors.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19661349",
+   "title": "Induction of severe cataract and late renal dysfunction following total body irradiation: dose-effect relationships.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19601402",
+   "title": "Risk of occupational radiation-induced cataract in medical workers.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19580515",
+   "title": "Effect of gender on radiation-induced cataractogenesis.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19580502",
+   "title": "Radiation cataractogenesis: a review of recent studies.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19578788",
+   "title": "UVB radiation induces human lens epithelial cell migration via NADPH oxidase-mediated generation of reactive oxygen species and up-regulation of matrix metalloproteinases.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19522371",
+   "title": "Radiation health: mechanisms of radiation-induced cataracts in astronauts.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19281132",
+   "title": "Difference in phototoxicity of cyclodextrin complexed fullerene [(gamma-CyD)2/C60] and its aggregated derivatives toward human lens epithelial cells.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19255148",
+   "title": "Ovarian hormone modulation of radiation-induced cataractogenesis: dose-response studies.",
+   "year": "2009"
+  },
+  {
+   "pmid": "19138041",
+   "title": "Estrogen protects against radiation-induced cataractogenesis.",
+   "year": "2008"
+  },
+  {
+   "pmid": "18784447",
+   "title": "Protective effects of epigallocatechin gallate after UV irradiation of cultured human lens epithelial cells.",
+   "year": "2008"
+  },
+  {
+   "pmid": "18664497",
+   "title": "Risk of cataract after exposure to low doses of ionizing radiation: a 20-year prospective cohort study among US radiologic technologists.",
+   "year": "2008"
+  },
+  {
+   "pmid": "18588875",
+   "title": "Mitochondrial function and redox control in the aging eye: role of MsrA and other repair systems in cataract and macular degenerations.",
+   "year": "2009"
+  },
+  {
+   "pmid": "18334943",
+   "title": "Radiation cataracts: mechanisms involved in their long delayed occurrence but then rapid progression.",
+   "year": "2008"
+  },
+  {
+   "pmid": "18234258",
+   "title": "Phototoxicity and cytotoxicity of fullerol in human lens epithelial cells.",
+   "year": "2008"
+  },
+  {
+   "pmid": "19517034",
+   "title": "Non-thermal electromagnetic radiation damage to lens epithelium.",
+   "year": "2008"
+  },
+  {
+   "pmid": "17903036",
+   "title": "Postoperative cataract cases among atomic bomb survivors: radiation dose response and threshold.",
+   "year": "2007"
+  },
+  {
+   "pmid": "17900232",
+   "title": "Induction of ultraviolet cataracts in vitro: prevention by pyruvate.",
+   "year": "2007"
+  },
+  {
+   "pmid": "17725615",
+   "title": "Visual outcome and cataract development after allogeneic stem-cell transplantation in children.",
+   "year": "2007"
+  },
+  {
+   "pmid": "17531698",
+   "title": "Low-intensity ultraviolet A irradiation of the lens capsule to remove lens epithelial cells during cataract surgery. Effectiveness and safety.",
+   "year": "2007"
+  },
+  {
+   "pmid": "17474785",
+   "title": "Dosimetry for a study of low-dose radiation cataracts among Chernobyl clean-up workers.",
+   "year": "2007"
+  },
+  {
+   "pmid": "17415965",
+   "title": "[DNA damage and repair induced by acute exposure of microwave from mobile phone on cultured human lens epithelial cells].",
+   "year": "2006"
+  },
+  {
+   "pmid": "17390731",
+   "title": "Cataracts among Chernobyl clean-up workers: implications regarding permissible eye exposures.",
+   "year": "2007"
+  },
+  {
+   "pmid": "17386139",
+   "title": "[UV-induced DNA damage and protective effects of antioxidants on DNA damage in human lens epithelial cells studied with comet assay].",
+   "year": "2006"
+  },
+  {
+   "pmid": "17337065",
+   "title": "Incidence of cataract and outcomes after cataract surgery in the first 5 years after iodine 125 brachytherapy in the Collaborative Ocular Melanoma Study: COMS Report No. 27.",
+   "year": "2007"
+  },
+  {
+   "pmid": "17011595",
+   "title": "Effects of 1.8 GHz radiofrequency field on DNA damage and expression of heat shock protein 70 in human lens epithelial cells.",
+   "year": "2006"
+  },
+  {
+   "pmid": "16978512",
+   "title": "[Effect of acute exposure to microwave from mobile phone on DNA damage and repair of cultured human lens epithelial cells in vitro].",
+   "year": "2006"
+  },
+  {
+   "pmid": "16939468",
+   "title": "Ultraviolet irradiation up-regulates telomerase transcription and activity in lens epithelial cells.",
+   "year": "2006"
+  },
+  {
+   "pmid": "16915402",
+   "title": "The effect of L-carnitine in the prevention of ionizing radiation-induced cataracts: a rat model.",
+   "year": "2007"
+  },
+  {
+   "pmid": "16896921",
+   "title": "Evaluation of advanced glycation end-products in diabetic and inherited canine cataracts.",
+   "year": "2007"
+  },
+  {
+   "pmid": "16814067",
+   "title": "Active oxygen processing for acrylic intraocular lenses to prevent posterior capsule opacification.",
+   "year": "2006"
+  },
+  {
+   "pmid": "16434844",
+   "title": "Histopathological changes of testes and eyes by neutron irradiation with boron compounds in mice.",
+   "year": "2006"
+  },
+  {
+   "pmid": "16392957",
+   "title": "Effect of estrogen on radiation-induced cataractogenesis.",
+   "year": "2006"
+  },
+  {
+   "pmid": "16193392",
+   "title": "Growth retardation and bilateral cataracts followed by anaplastic meningioma 23 years after high-dose cranial and whole-body irradiation for acute lymphoblastic leukemia: case report and review of the literature.",
+   "year": "2005"
+  },
+  {
+   "pmid": "16187763",
+   "title": "Effects of iron ions, protons and X rays on human lens cell differentiation.",
+   "year": "2005"
+  },
+  {
+   "pmid": "16087845",
+   "title": "Cosmic radiation increases the risk of nuclear cataract in airline pilots: a population-based case-control study.",
+   "year": "2005"
+  },
+  {
+   "pmid": "16044219",
+   "title": "[The influence of ionizing radiation on the development of posterior capsule opacification in vitro].",
+   "year": "2005"
+  },
+  {
+   "pmid": "15988147",
+   "title": "Radioprotective effects of melatonin on radiation-induced cataract.",
+   "year": "2005"
+  },
+  {
+   "pmid": "15938814",
+   "title": "[The effect of UV-irradiation on telomerase activity and other stress-related proteins in human lens epithelial cells].",
+   "year": "2005"
+  },
+  {
+   "pmid": "15811753",
+   "title": "Cellular death mediated by nuclear factor kappa B (NF-kappaB) translocation in cultured human lens epithelial cells after ultraviolet-B irradiation.",
+   "year": "2005"
+  },
+  {
+   "pmid": "15669141",
+   "title": "Human alphaA- and alphaB-crystallins prevent UVA-induced apoptosis through regulation of PKCalpha, RAF/MEK/ERK and AKT signaling pathways.",
+   "year": "2004"
+  },
+  {
+   "pmid": "15644493",
+   "title": "The xenobiotic-metabolizing enzymes arylamine N-acetyltransferases in human lens epithelial cells: inactivation by cellular oxidants and UVB-induced oxidative stress.",
+   "year": "2005"
+  },
+  {
+   "pmid": "15638096",
+   "title": "Protective role of intramuscularly administered vitamin E on the levels of lipid peroxidation and the activities of antioxidant enzymes in the lens of rats made cataractous with gamma-irradiation.",
+   "year": "2004"
+  },
+  {
+   "pmid": "15570017",
+   "title": "Xanthophylls and alpha-tocopherol decrease UVB-induced lipid peroxidation and stress signaling in human lens epithelial cells.",
+   "year": "2004"
+  },
+  {
+   "pmid": "15552534",
+   "title": "[Occupational exposure to ionizing radiation and the occurrence of cataract].",
+   "year": "2004"
+  },
+  {
+   "pmid": "28221656",
+   "title": "Protective role of intramuscularly administered vitamin E on the levels of lipid peroxidation and the activitiesof antioxidant enzymes in the lens of rats made cataractous with gamma-irradiation.",
+   "year": "2004"
+  },
+  {
+   "pmid": "15486777",
+   "title": "Effects of oral Ginkgo biloba supplementation on cataract formation and oxidative stress occurring in lenses of rats exposed to total cranium radiotherapy.",
+   "year": "2004"
+  },
+  {
+   "pmid": "15465651",
+   "title": "Surfactant and UV-B-induced damage of the cultured bovine lens.",
+   "year": "2004"
+  },
+  {
+   "pmid": "15336502",
+   "title": "Human alphaA- and alphaB-crystallins prevent UVA-induced apoptosis through regulation of PKCalpha, RAF/MEK/ERK and AKT signaling pathways.",
+   "year": "2004"
+  },
+  {
+   "pmid": "15051481",
+   "title": "The effects of sub-solar levels of UV-A and UV-B on rabbit corneal and lens epithelial cells.",
+   "year": "2004"
+  },
+  {
+   "pmid": "14752105",
+   "title": "Cell type-specific activation of intracellular transglutaminase 2 by oxidative stress or ultraviolet irradiation: implications of transglutaminase 2 in age-related cataractogenesis.",
+   "year": "2004"
+  },
+  {
+   "pmid": "14634019",
+   "title": "2-ammonio-6-(3-oxidopyridinium-1-yl)hexanoate (OP-lysine) is a newly identified advanced glycation end product in cataractous and aged human lenses.",
+   "year": "2004"
+  },
+  {
+   "pmid": "14558926",
+   "title": "Severe Graves' ophthalmopathy after retrobulbar anesthesia for cataract extraction in a patient with mild stable thyroid eye disease.",
+   "year": "2003"
+  },
+  {
+   "pmid": "14556319",
+   "title": "Sequential effects of ultraviolet radiation on the histomorphology, cell density and antioxidative status of the lens epithelium--an in vivo study.",
+   "year": "2003"
+  },
+  {
+   "pmid": "12971414",
+   "title": "Induction and repair of DNA strand breaks in bovine lens epithelial cells after high LET irradiation.",
+   "year": "2003"
+  },
+  {
+   "pmid": "12882796",
+   "title": "The effect of up- and downregulation of MnSOD enzyme on oxidative stress in human lens epithelial cells.",
+   "year": "2003"
+  },
+  {
+   "pmid": "12826669",
+   "title": "Hyperproliferation and p53 status of lens epithelial cells derived from alphaB-crystallin knockout mice.",
+   "year": "2003"
+  },
+  {
+   "pmid": "12822334",
+   "title": "[\"Cataract of metallurgists\" in workers of the oxygen-converter production].",
+   "year": "2003"
+  },
+  {
+   "pmid": "12733656",
+   "title": "The effect of UVB irradiation on ferritin subunit synthesis, ferritin assembly and Fe metabolism in cultured canine lens epithelial cells.",
+   "year": "2003"
+  },
+  {
+   "pmid": "12717744",
+   "title": "Ultraviolet radiation modulates nuclear factor kappa B activation in human lens epithelial cells.",
+   "year": "2003"
+  },
+  {
+   "pmid": "12657602",
+   "title": "Impact of age and sex in ultraviolet radiation cataract in the rat.",
+   "year": "2003"
+  },
+  {
+   "pmid": "12607815",
+   "title": "Glycated proteins can enhance photooxidative stress in aged and diabetic lenses.",
+   "year": "2002"
+  },
+  {
+   "pmid": "12539596",
+   "title": "Expression of P53 during lens epithelial cell apoptosis induced by ultraviolet.",
+   "year": "2001"
+  },
+  {
+   "pmid": "12243552",
+   "title": "Evaluation of fractionated total body irradiation and dose rate on cataractogenesis in bone marrow transplantation.",
+   "year": "2002"
+  },
+  {
+   "pmid": "12136284",
+   "title": "Radiation-induced cataract in astronauts and cosmonauts.",
+   "year": "2002"
+  },
+  {
+   "pmid": "12035517",
+   "title": "[Potentiation of the cataractogenic effect of light by dimethylsulfoxide and adrenaline].",
+   "year": "2001"
+  },
+  {
+   "pmid": "11992383",
+   "title": "Lens epithelial cell protection by aminothiol WR-1065 and anetholedithiolethione from ionizing radiation.",
+   "year": "2001"
+  },
+  {
+   "pmid": "11989353",
+   "title": "[Cataract in children after autologous bone marrow transplantation. A common, but curable complication].",
+   "year": "2002"
+  },
+  {
+   "pmid": "11960270",
+   "title": "Cataracts in patients receiving stem cell transplantation after conditioning with total body irradiation.",
+   "year": "2002"
+  },
+  {
+   "pmid": "11955752",
+   "title": "Cataract after total body irradiation and bone marrow transplantation: degree of visual impairment.",
+   "year": "2002"
+  },
+  {
+   "pmid": "11955751",
+   "title": "Dose-effect relationship for cataract induction after single-dose total body irradiation and bone marrow transplantation for acute leukemia.",
+   "year": "2002"
+  },
+  {
+   "pmid": "11952491",
+   "title": "Cataract in children after bone marrow transplantation: relation to conditioning regimen.",
+   "year": "2002"
+  },
+  {
+   "pmid": "11857775",
+   "title": "Selective induction of mitogen-activated protein kinases in human lens epithelial cells by ultraviolet radiation.",
+   "year": "2002"
+  },
+  {
+   "pmid": "11835833",
+   "title": "[Data analysis on epidemiologic survey of cataract in China].",
+   "year": "1999"
+  },
+  {
+   "pmid": "11776988",
+   "title": "Modulation of lens cell adhesion molecules by particle beams.",
+   "year": "2001"
+  },
+  {
+   "pmid": "11723804",
+   "title": "Photooxidation of lens proteins with xanthurenic acid: a putative chromophore for cataractogenesis.",
+   "year": "2001"
+  },
+  {
+   "pmid": "11557311",
+   "title": "In vitro photochemical cataract in mice lacking copper-zinc superoxide dismutase.",
+   "year": "2001"
+  },
+  {
+   "pmid": "11525197",
+   "title": "[Radiation-induced cataract: physiopathologic, radiobiologic and clinical aspects].",
+   "year": "2001"
+  },
+  {
+   "pmid": "11431434",
+   "title": "Overexpression of H- and L-ferritin subunits in lens epithelial cells: Fe metabolism and cellular response to UVB irradiation.",
+   "year": "2001"
+  },
+  {
+   "pmid": "11294009",
+   "title": "Effect of He-Ne laser treatment on the level of lipid peroxidation products in experimental cataract of rabbit eyes.",
+   "year": "2000"
+  },
+  {
+   "pmid": "11258123",
+   "title": "[Vitamins C and E protect cultures of bovine lens epithelium from the damaging effects of blue light (430 nm) and UVA light (300-400 nm)].",
+   "year": "2001"
+  },
+  {
+   "pmid": "11172965",
+   "title": "Low-dose-rate ionizing irradiation for inhibition of secondary cataract formation.",
+   "year": "2001"
+  },
+  {
+   "pmid": "11133865",
+   "title": "Characterization of a 1-bp deletion in the gammaE-crystallin gene leading to a nuclear and zonular cataract in the mouse.",
+   "year": "2001"
+  },
+  {
+   "pmid": "11095913",
+   "title": "Morphological observation on cell death and phagocytosis induced by ultraviolet irradiation in a cultured human lens epithelial cell line.",
+   "year": "2000"
+  },
+  {
+   "pmid": "11025644",
+   "title": "Particle irradiation induces FGF2 expression in normal human lens cells.",
+   "year": "2000"
+  },
+  {
+   "pmid": "11020578",
+   "title": "Cataract-free interval and severity of cataract after total body irradiation and bone marrow transplantation: influence of treatment parameters.",
+   "year": "2000"
+  },
+  {
+   "pmid": "10948406",
+   "title": "[Probability of lens opacity and mature cataracts due to irradiation at various LET values].",
+   "year": "2000"
+  },
+  {
+   "pmid": "10943964",
+   "title": "Cataracts after autologous bone marrow transplantation in children.",
+   "year": "2000"
+  },
+  {
+   "pmid": "10900425",
+   "title": "Ionizing radiation-induced death in bovine lens epithelial cells: mechanisms and influence of irradiation dose rate.",
+   "year": "2000"
+  },
+  {
+   "pmid": "10873989",
+   "title": "Radiotherapy for age related macular degeneration causes transient lens transparency changes.",
+   "year": "2000"
+  },
+  {
+   "pmid": "10872925",
+   "title": "Ultraviolet radiation and cataract.",
+   "year": "2000"
+  },
+  {
+   "pmid": "10656384",
+   "title": "Cataract incidence after total-body irradiation.",
+   "year": "2000"
+  },
+  {
+   "pmid": "10396203",
+   "title": "Differential induction of proto-oncogene expression and cell death in ocular tissues following ultraviolet irradiation of the rat eye.",
+   "year": "1999"
+  },
+  {
+   "pmid": "10359347",
+   "title": "Effects of UV-A radiation on lens epithelial NaK-ATPase in organ culture.",
+   "year": "1999"
+  },
+  {
+   "pmid": "10342377",
+   "title": "DNA repair and survival in human lens epithelial cells with extended lifespan.",
+   "year": "1999"
+  },
+  {
+   "pmid": "10333767",
+   "title": "Ultraviolet irradiation (UVB) interrupts calcium cell signaling in lens epithelial cells.",
+   "year": "1999"
+  },
+  {
+   "pmid": "10078648",
+   "title": "The effect of verapamil in the prevention of radiation-induced cataract.",
+   "year": "1999"
+  },
+  {
+   "pmid": "9865182",
+   "title": "[The characteristics of the clinical course in individual types of radiation-induced cataracts].",
+   "year": "1998"
+  },
+  {
+   "pmid": "9813033",
+   "title": "The molecular chaperone alphaA-crystallin enhances lens epithelial cell growth and resistance to UVA stress.",
+   "year": "1998"
+  },
+  {
+   "pmid": "9810149",
+   "title": "Correlation between UVB irradiation and the proportion of cataract--an epidemiological study based on a nationwide patient survey in Japan.",
+   "year": "1998"
+  },
+  {
+   "pmid": "9635717",
+   "title": "Cataracts after total body irradiation and bone marrow transplantation in patients with acute leukemia in complete remission: a study of the European Group for Blood and Marrow Transplantation.",
+   "year": "1998"
+  },
+  {
+   "pmid": "9603298",
+   "title": "Experimentally induced steroid cataract in the rat: a scanning electron microscopic study.",
+   "year": "1997"
+  },
+  {
+   "pmid": "9565041",
+   "title": "Cataract surgery and intraocular lens implantation in patients with retinoblastoma.",
+   "year": "1998"
+  },
+  {
+   "pmid": "9509305",
+   "title": "Location and severity of UVB irradiation damage in the rat lens.",
+   "year": "1997"
+  },
+  {
+   "pmid": "9439574",
+   "title": "Cat3vl and Cat3vao cataract mutations on mouse chromosome 10: phenotypic characterization, linkage studies and analysis of candidate genes.",
+   "year": "1997"
+  },
+  {
+   "pmid": "9305537",
+   "title": "Antioxidants and cataract: (cataract induction in space environment and application to terrestrial aging cataract).",
+   "year": "1997"
+  },
+  {
+   "pmid": "9224462",
+   "title": "Neovascular glaucoma developing after uncomplicated cataract surgery for heavily irradiated eyes.",
+   "year": "1997"
+  },
+  {
+   "pmid": "9312319",
+   "title": "[Endogenous porphyrins for photodynamic therapy of cataracts in vitro].",
+   "year": "1997"
+  },
+  {
+   "pmid": "9215051",
+   "title": "A clinical study of radiation cataract formation in adult life following gamma irradiation of the lens in early childhood.",
+   "year": "1997"
+  },
+  {
+   "pmid": "9134319",
+   "title": "Comparative response to UV irradiation of cytoskeletal elements in rabbit and skate lens epithelial cells.",
+   "year": "1997"
+  },
+  {
+   "pmid": "9196392",
+   "title": "Effects of UV-B radiation on a hereditary suture cataract in mice.",
+   "year": "1997"
+  },
+  {
+   "pmid": "9028105",
+   "title": "[DNA damage and the mechanism following UV-B irradiation in lens epithelial cells].",
+   "year": "1997"
+  },
+  {
+   "pmid": "9229855",
+   "title": "[Anti-cataract activity of a vitamin E analog].",
+   "year": "1996"
+  },
+  {
+   "pmid": "9019906",
+   "title": "[Immunological studies on cataracts under conditions of exposure to low-dose radiation].",
+   "year": "1996"
+  },
+  {
+   "pmid": "8752314",
+   "title": "Cataract in atomic bomb survivors based on a threshold model and the occurrence of severe epilation.",
+   "year": "1996"
+  },
+  {
+   "pmid": "8880954",
+   "title": "Use of subjective and nonsubjective methodologies to evaluate lens radiation damage in exposed populations--an overview.",
+   "year": "1996"
+  },
+  {
+   "pmid": "8992503",
+   "title": "Structural and functional changes in catalase induced by near-UV radiation.",
+   "year": "1996"
+  },
+  {
+   "pmid": "8641927",
+   "title": "Cataractogenesis after total body irradiation.",
+   "year": "1996"
+  },
+  {
+   "pmid": "8883095",
+   "title": "A new steroid-induced cataract model in the rat: long-term prednisolone applications with a minimum of X-irradiation.",
+   "year": "1996"
+  },
+  {
+   "pmid": "8883090",
+   "title": "UV-b-induced cataract model in brown-Norway rat eyes combined with preadministration of buthionine sulfoximine.",
+   "year": "1996"
+  },
+  {
+   "pmid": "8725056",
+   "title": "In vitro UVB irradiation of bovine crystalline lens causes cell damage and reduction in leucine aminopeptidase activity in lens epithelium.",
+   "year": "1996"
+  },
+  {
+   "pmid": "8720900",
+   "title": "Lens epithelial cell apoptosis is an early event in the development of UVB-induced cataract.",
+   "year": "1996"
+  },
+  {
+   "pmid": "8550317",
+   "title": "Enhanced prostaglandin synthesis after ultraviolet-B exposure modulates DNA synthesis of lens epithelial cells and lowers intraocular pressure in vivo.",
+   "year": "1996"
+  },
+  {
+   "pmid": "7790252",
+   "title": "Cataracts after bone marrow transplantation: long-term follow-up of adults treated with fractionated total body irradiation.",
+   "year": "1995"
+  },
+  {
+   "pmid": "7656144",
+   "title": "Cataract development in adult bone marrow transplant recipients.",
+   "year": "1995"
+  },
+  {
+   "pmid": "8927308",
+   "title": "Glucocorticoid-induced cataract of the developing chick embryo-prevention by propylene glycol.",
+   "year": "1995"
+  },
+  {
+   "pmid": "7997522",
+   "title": "Inhibition of radiation cataractogenesis by WR-77913.",
+   "year": "1995"
+  },
+  {
+   "pmid": "9492757",
+   "title": "Lens epithelium: a primary target of UVB irradiation.",
+   "year": "1994"
+  },
+  {
+   "pmid": "7708963",
+   "title": "Risk factors for requiring cataract surgery following total body irradiation.",
+   "year": "1994"
+  },
+  {
+   "pmid": "7968568",
+   "title": "Estimates of the radiation-induced mutation frequencies to recessive visible, dominant cataract and enzyme-activity alleles in germ cells of AKR, BALB/c, DBA/2 and (102xC3H)F1 mice.",
+   "year": "1994"
+  },
+  {
+   "pmid": "7924406",
+   "title": "Degradation of native and oxidized beta- and gamma-crystallin using bovine lens epithelial cell and rabbit reticulocyte extracts.",
+   "year": "1994"
+  },
+  {
+   "pmid": "8311772",
+   "title": "Anterior segment complications after helium ion radiation therapy for uveal melanoma. Radiation cataract.",
+   "year": "1994"
+  },
+  {
+   "pmid": "8112984",
+   "title": "Modulation of lens epithelial cell proliferation by enhanced prostaglandin synthesis after UVB exposure.",
+   "year": "1994"
+  },
+  {
+   "pmid": "8276648",
+   "title": "Total-body irradiation and cataract incidence: a randomized comparison of two instantaneous dose rates.",
+   "year": "1994"
+  },
+  {
+   "pmid": "7634992",
+   "title": "UV-mediated cataractogenesis: a radical perspective.",
+   "year": "1994"
+  },
+  {
+   "pmid": "7634990",
+   "title": "A review of the evidence that ultraviolet irradiation is a risk factor in cataractogenesis.",
+   "year": "1994"
+  },
+  {
+   "pmid": "8239248",
+   "title": "Cataract formation after bone marrow transplantation.",
+   "year": "1993"
+  },
+  {
+   "pmid": "8216017",
+   "title": "Bone marrow transplantation and cataract development.",
+   "year": "1993"
+  },
+  {
+   "pmid": "8241982",
+   "title": "Incidence of cataracts after single fraction total body irradiation: the role of steroids and graft versus host disease.",
+   "year": "1993"
+  },
+  {
+   "pmid": "8330992",
+   "title": "Cataractogenesis after Cobalt-60 eye plaque radiotherapy.",
+   "year": "1993"
+  },
+  {
+   "pmid": "8478231",
+   "title": "Radiation dose to the lens and cataract formation.",
+   "year": "1993"
+  },
+  {
+   "pmid": "8317362",
+   "title": "[A case of radiation cataract resulting from accidental irradiation of radioisotope].",
+   "year": "1993"
+  },
+  {
+   "pmid": "8449022",
+   "title": "Glutathione isopropyl ester (YM737) inhibits the progression of X-ray-induced cataract in rats.",
+   "year": "1993"
+  },
+  {
+   "pmid": "8469731",
+   "title": "[The occurrence of cataract in rats as one of the factors worsening the quality of their lives in the late periods after whole-body and partial irradiation].",
+   "year": "1993"
+  },
+  {
+   "pmid": "8435397",
+   "title": "Cataract development and outcome of surgery in bone marrow transplanted children.",
+   "year": "1993"
+  },
+  {
+   "pmid": "8259068",
+   "title": "Excessive water drinking and cataract formation: a case report.",
+   "year": "1993"
+  },
+  {
+   "pmid": "8221906",
+   "title": "Near-UV radiation disrupts filamentous actin in lens epithelial cells.",
+   "year": "1993"
+  },
+  {
+   "pmid": "1483339",
+   "title": "Effects of 2-mercaptopropionylglycine on the development of X-ray-induced cataract in rats.",
+   "year": "1992"
+  },
+  {
+   "pmid": "1325894",
+   "title": "Mechanisms involved in cataract development following near-ultraviolet radiation of cultured lenses.",
+   "year": "1992"
+  },
+  {
+   "pmid": "1562251",
+   "title": "Cataract extraction after proton beam irradiation for malignant melanoma of the eye.",
+   "year": "1992"
+  },
+  {
+   "pmid": "11537034",
+   "title": "Late cataractogenesis in primates and lagomorphs after exposure to particulate radiations.",
+   "year": "1992"
+  },
+  {
+   "pmid": "1585540",
+   "title": "[Formation of radiation and involution cataracts in man exposed to radiation].",
+   "year": "1992"
+  },
+  {
+   "pmid": "1436982",
+   "title": "X-ray induced DNA strand break induction and rejoining in cultured bovine lens epithelial cells.",
+   "year": "1992"
+  },
+  {
+   "pmid": "1748172",
+   "title": "[Marked difference in sensitivity to gamma-ray-induced cataract between BALB/c and CBA-C3H strain mice].",
+   "year": "1991"
+  },
+  {
+   "pmid": "1873589",
+   "title": "The development of cataract in children as a late side-effect of bone marrow transplantation.",
+   "year": "1991"
+  },
+  {
+   "pmid": "1850851",
+   "title": "Late cataractogenesis in rhesus monkeys irradiated with protons and radiogenic cataract in other species.",
+   "year": "1991"
+  },
+  {
+   "pmid": "1893134",
+   "title": "[Increase of accessibility of murine lens protein fluorophores to water in the development of radiation-induced cataract].",
+   "year": "1991"
+  },
+  {
+   "pmid": "2000454",
+   "title": "Relative cataractogenic effects of X rays, fission-spectrum neutrons, and 56Fe particles: a comparison with mitotic effects.",
+   "year": "1991"
+  },
+  {
+   "pmid": "1762117",
+   "title": "A review of forty-five years study of Hiroshima and Nagasaki atomic bomb survivors. Radiation cataract.",
+   "year": "1991"
+  },
+  {
+   "pmid": "2091898",
+   "title": "Ultraviolet light induced DNA damage and repair in bovine lens epithelial cells.",
+   "year": "1990"
+  },
+  {
+   "pmid": "2095321",
+   "title": "Effect of ultraviolet-B radiation on protein synthesis in cultured lens epithelial cells.",
+   "year": "1990"
+  },
+  {
+   "pmid": "2080428",
+   "title": "Radiation cataractogenesis induced by neutron or gamma irradiation in the rat lens is reduced by vitamin E.",
+   "year": "1990"
+  },
+  {
+   "pmid": "2193848",
+   "title": "Irradiation cataract in children after bone marrow transplantation.",
+   "year": "1990"
+  },
+  {
+   "pmid": "2591500",
+   "title": "Structural conversions of crystallins under senile cataract, dehydration and UV-irradiation studied by X-ray diffraction.",
+   "year": "1989"
+  },
+  {
+   "pmid": "2704794",
+   "title": "Accelerated heavy particles and the lens. III. Cataract enhancement by dose fractionation.",
+   "year": "1989"
+  },
+  {
+   "pmid": "2703312",
+   "title": "In vitro inhibition of lens epithelial cell growth by continuous wave Nd:YAG laser.",
+   "year": "1989"
+  },
+  {
+   "pmid": "2784389",
+   "title": "Stationary radiation cataracts: an animal model.",
+   "year": "1989"
+  },
+  {
+   "pmid": "2653453",
+   "title": "[The fluorescence of mouse crystalline lenses at different stages of radiation cataract studied by synchronous scanning].",
+   "year": "1989"
+  },
+  {
+   "pmid": "2715676",
+   "title": "Testing a possible cocataractogenic potential of befunolol (Glauconex) with animal cataract models.",
+   "year": "1989"
+  },
+  {
+   "pmid": "2622606",
+   "title": "[A structural study of crystallins in the normal and cataractous crystalline lens by x-ray diffraction].",
+   "year": "1989"
+  },
+  {
+   "pmid": "3068822",
+   "title": "Cataracts induced by microwave and ionizing radiation.",
+   "year": "1988"
+  },
+  {
+   "pmid": "3375443",
+   "title": "Recovery of murine lens epithelial cells from single and fractionated doses of X rays and neutrons.",
+   "year": "1988"
+  },
+  {
+   "pmid": "3338915",
+   "title": "The potential for irradiation of the lens and cataract induction by incorporated alpha-emitting radionuclides.",
+   "year": "1988"
+  },
+  {
+   "pmid": "3343574",
+   "title": "Thyroid carcinoma, cataract and hearing loss in a patient after irradiation for facial hemangioma.",
+   "year": "1988"
+  },
+  {
+   "pmid": "3142804",
+   "title": "Effect of an aldose reductase inhibitor, AL-1576, on the development of UV-B and X-ray cataract.",
+   "year": "1988"
+  },
+  {
+   "pmid": "2828097",
+   "title": "Inhibition of phase separation by reagents that prevent X-irradiation cataract in vivo.",
+   "year": "1987"
+  },
+  {
+   "pmid": "3666064",
+   "title": "Recovery of rat lens epithelial cells after total or partial X-irradiation.",
+   "year": "1987"
+  },
+  {
+   "pmid": "3666062",
+   "title": "In vitro studies of microwave-induced cataract. II. Comparison of damage observed for continuous wave and pulsed microwaves.",
+   "year": "1987"
+  },
+  {
+   "pmid": "3496288",
+   "title": "Heavy ion effects on cellular DNA: strand break induction and repair in cultured diploid lens epithelial cells.",
+   "year": "1987"
+  },
+  {
+   "pmid": "3821762",
+   "title": "Radiation-induced forward and reverse specific locus mutations and dominant cataract mutations in treated strain BALB/c and DBA/2 male mice.",
+   "year": "1987"
+  },
+  {
+   "pmid": "3588763",
+   "title": "A histological study on the cataractogenic effects of heavy charged particles.",
+   "year": "1987"
+  },
+  {
+   "pmid": "3778857",
+   "title": "Regression of Labrador keratopathy following cataract extraction.",
+   "year": "1986"
+  },
+  {
+   "pmid": "3019964",
+   "title": "Radioprotection against cataract formation by WR-77913 in gamma-irradiated rats.",
+   "year": "1986"
+  },
+  {
+   "pmid": "3016792",
+   "title": "[Evaluation of the cataractogenic effect of 9 GeV protons].",
+   "year": "1986"
+  },
+  {
+   "pmid": "3959814",
+   "title": "[Dose-effect relationship based on frequency of occurrence of radiation cataracts].",
+   "year": "1986"
+  },
+  {
+   "pmid": "3699106",
+   "title": "Effects of bendazac L-lysine salt on X-ray-induced cataract in the rabbit lens.",
+   "year": "1986"
+  },
+  {
+   "pmid": "3956604",
+   "title": "Morphological and cell volume changes in the rat lens during the formation of radiation cataracts.",
+   "year": "1986"
+  },
+  {
+   "pmid": "3941031",
+   "title": "Accelerated heavy particles and the lens II. Cytopathological changes.",
+   "year": "1986"
+  },
+  {
+   "pmid": "4048273",
+   "title": "Natural and radiation-induced cataracts in man and mouse, and natural macular degeneration in man: proposed mechanisms.",
+   "year": "1985"
+  },
+  {
+   "pmid": "3859324",
+   "title": "Cataracts in childhood leukaemia.",
+   "year": "1985"
+  },
+  {
+   "pmid": "4036251",
+   "title": "[Aging of lens epithelial cells and their possible effect on lens opacity (senile cataract)].",
+   "year": "1985"
+  },
+  {
+   "pmid": "3988618",
+   "title": "Pterygia as cause of post-cataract with-the-rule astigmatism.",
+   "year": "1985"
+  },
+  {
+   "pmid": "3978069",
+   "title": "Possible cataractogenic effect of radionuclides deposited within the eye from the blood stream.",
+   "year": "1985"
+  },
+  {
+   "pmid": "3872820",
+   "title": "[Immunologic characteristics of cataracts in persons having occupational contacts with sources of ionizing radiation].",
+   "year": "1985"
+  },
+  {
+   "pmid": "3979452",
+   "title": "In vitro studies of microwave-induced cataract: reciprocity between exposure duration and dose rate for pulsed microwaves.",
+   "year": "1985"
+  },
+  {
+   "pmid": "3867084",
+   "title": "Some perspectives on cataractogenesis from heavy charged particles.",
+   "year": "1985"
+  },
+  {
+   "pmid": "6378850",
+   "title": "Cataracts after total body irradiation and marrow transplantation: a sparing effect of dose fractionation.",
+   "year": "1984"
+  },
+  {
+   "pmid": "6431351",
+   "title": "Mechanisms of senile cataract formation.",
+   "year": "1984"
+  },
+  {
+   "pmid": "6568982",
+   "title": "Cataracts and photochemical damage in the lens.",
+   "year": "1984"
+  },
+  {
+   "pmid": "6493032",
+   "title": "Dystrophic calcification, cataracts, and enamel hypoplasia due to long-standing, privational vitamin D deficiency.",
+   "year": "1984"
+  },
+  {
+   "pmid": "6416762",
+   "title": "Cataract incidence in mice surviving lethal irradiation and bone marrow transplantation.",
+   "year": "1983"
+  },
+  {
+   "pmid": "6852139",
+   "title": "Radiation cataract formation diminished by vitamin E in rat lenses in vitro.",
+   "year": "1983"
+  },
+  {
+   "pmid": "11542748",
+   "title": "Cataractogenesis from high-LET radiation and the Casarett model.",
+   "year": "1983"
+  },
+  {
+   "pmid": "6669360",
+   "title": "Scanning electron microscopy of X-ray-induced cataract in mice on normal and galactose diet.",
+   "year": "1983"
+  },
+  {
+   "pmid": "6634051",
+   "title": "Scanning electron microscopic analysis of radiation cataracts in rat lenses. I. X-radiation cataractogenesis as a function of dose.",
+   "year": "1983"
+  },
+  {
+   "pmid": "6289940",
+   "title": "[Crystalline lens \"tumor immunity\"].",
+   "year": "1982"
+  },
+  {
+   "pmid": "6980428",
+   "title": "The lens epithelium and radiation cataract. III. The influence of age on the nuclear fragmentation of the meridional row cells following X irradiation.",
+   "year": "1982"
+  },
+  {
+   "pmid": "6978307",
+   "title": "Effects of heavy ions on rabbit tissues: cataractogenesis.",
+   "year": "1982"
+  },
+  {
+   "pmid": "6979729",
+   "title": "Radiation cataractogenesis in the amphibian lens.",
+   "year": "1982"
+  },
+  {
+   "pmid": "6183901",
+   "title": "A retrospective study of cataract formation in 96 patients treated with PUVA.",
+   "year": "1982"
+  },
+  {
+   "pmid": "6123181",
+   "title": "The lens epithelium and radiation cataract. IV. Ultrastructural studies of interphase death in the meridional rows.",
+   "year": "1982"
+  },
+  {
+   "pmid": "6118668",
+   "title": "Cataract--the ultraviolet risk factor.",
+   "year": "1981"
+  },
+  {
+   "pmid": "7253715",
+   "title": "Evolution of the distribution, proliferation and ultraviolet repair capacity of rat lens epithelial cells as a function of maturation and aging.",
+   "year": "1981"
+  },
+  {
+   "pmid": "7307535",
+   "title": "Cataractogenesis in the X-irradiated rabbit eye.",
+   "year": "1981"
+  },
+  {
+   "pmid": "7217627",
+   "title": "[Ophthalmological use of pulsated Neodymium Yag lasers. Preoperative aperture of lenses previous setting in of artificial lenses and opening of secondary cataracts behind implants (author's transl)].",
+   "year": "1981"
+  },
+  {
+   "pmid": "6965642",
+   "title": "Hypophysectomy exerts a radioprotective effect on frog lens.",
+   "year": "1980"
+  },
+  {
+   "pmid": "522870",
+   "title": "Dominant cataract mutations induced by gamma-irradiation of male mice.",
+   "year": "1979"
+  },
+  {
+   "pmid": "112646",
+   "title": "Incidence of cataracts in rhesus monkeys treated with whole-body irradiation.",
+   "year": "1979"
+  },
+  {
+   "pmid": "434085",
+   "title": "Anterior polar cataracts associated with bilateral retinoblastoma.",
+   "year": "1979"
+  },
+  {
+   "pmid": "108401",
+   "title": "Acute microwave irradiation and cataract formation in rabbits and monkeys.",
+   "year": "1978"
+  },
+  {
+   "pmid": "569963",
+   "title": "Ultrastructural lens changes in X-ray induced cataract of the rat.",
+   "year": "1978"
+  },
+  {
+   "pmid": "904285",
+   "title": "[Cataractogenic effect of protons with energies of 25 and 50 MeV].",
+   "year": "1977"
+  },
+  {
+   "pmid": "979041",
+   "title": "[Aging of the lens and cataract (author's transl)].",
+   "year": "1976"
+  },
+  {
+   "pmid": "938288",
+   "title": "Lens epithelium and radiation cataract. I. Preliminary studies.",
+   "year": "1976"
+  },
+  {
+   "pmid": "820860",
+   "title": "Proceedings: Acute microwave irradiation and cataract formation in rabbits and monkeys.",
+   "year": "1976"
+  },
+  {
+   "pmid": "1131350",
+   "title": "Laser-phakopuncture in the treatment of soft cataracts.",
+   "year": "1975"
+  },
+  {
+   "pmid": "4544403",
+   "title": "[Investigations on the latency period of galactose cataract of rats. Influence of x-irradiation and time of diet application with animals of different age (author's transl)].",
+   "year": "1974"
+  },
+  {
+   "pmid": "4636858",
+   "title": "[Today's significance of irradiation cataract].",
+   "year": "1972"
+  },
+  {
+   "pmid": "5481461",
+   "title": "[Influence of irradiation dosage on latency time in rabbit cataract. Determination of relative biological efficacity of 14 MeV neutrons].",
+   "year": "1970"
+  },
+  {
+   "pmid": "4248420",
+   "title": "[Cataract due to accidental acute total atomic irradiation in Yugoslavia in 1958].",
+   "year": "1970"
+  },
+  {
+   "pmid": "5428968",
+   "title": "[Delayed effect of irradiation of baby mice with gamma radiation. I. Radiation cataract].",
+   "year": "1970"
+  },
+  {
+   "pmid": "4896381",
+   "title": "[Ionizing radiation cataract].",
+   "year": "1969"
+  },
+  {
+   "pmid": "5759754",
+   "title": "[Cataract of secondary atomic origin due to accidental acute total irradiation occurring in Yugoslavia in 1958].",
+   "year": "1968"
+  },
+  {
+   "pmid": "5756761",
+   "title": "[Galactose cataract of young rats following whole-body irradiation].",
+   "year": "1968"
+  },
+  {
+   "pmid": "5587709",
+   "title": "[On the problem of radiation cataract in beta irradiation of the anterior eye segment].",
+   "year": "1967"
+  },
+  {
+   "pmid": "14301192",
+   "title": "HEREDITARY CATARACT INDUCED BY X-IRRADIATION OF YOUNG RATS.",
+   "year": "1965"
+  },
+  {
+   "pmid": "5892324",
+   "title": "[Experimental study on neutron induced cataract. 3. Histological changes in crystalline lens of rabbits following fast neutron irradiation].",
+   "year": "1964"
+  },
+  {
+   "pmid": "14194875",
+   "title": "[CHROMATOGRAPHIC EXAMINATION OF AMINO ACIDS, SUGAR AND CARBOXYLIC ACIDS IN THE AQUEOUS HUMOR OF THE HEALTHY EYE, AFTER ROENTGEN IRRADIATION AND IN TRAUMATIC CATARACT IN RABBITS].",
+   "year": "1964"
+  },
+  {
+   "pmid": "14155864",
+   "title": "CATARACT DEVELOPMENT AFTER EMBRYONIC AND FETAL X-IRRADIATION.",
+   "year": "1964"
+  },
+  {
+   "pmid": "14487936",
+   "title": "Ray cataract in the lens of the eye caused by wounding after x-irradiation.",
+   "year": "1962"
+  },
+  {
+   "pmid": "13984089",
+   "title": "The regeneration of the contents of the lens capsules of rabbits after removal of cataracts induced by x-irradiation.",
+   "year": "1962"
+  },
+  {
+   "pmid": "13967391",
+   "title": "Development of x-ray-induced lamellar cataract in the newborn mouse in relation to age at time of irradiation.",
+   "year": "1962"
+  },
+  {
+   "pmid": "13730577",
+   "title": "[Studies on the changes of the ultra structure in epithelial cells of lens and ciliary body at experimental beta irradiation cataract].",
+   "year": "1961"
+  },
+  {
+   "pmid": "13846786",
+   "title": "[Cataract as a sequel of the irradiation of peri-ocular angiomas by means of close-focus roentgen rays in children].",
+   "year": "1960"
+  },
+  {
+   "pmid": "13579233",
+   "title": "Radiation dose to the lens in treatment of tumors of the eye and adjacent structures: possibilities of cataract formation.",
+   "year": "1958"
+  },
+  {
+   "pmid": "13402549",
+   "title": "Experimental investigations on cataract formation following whole-body roentgen irradiation.",
+   "year": "1957"
+  },
+  {
+   "pmid": "13215755",
+   "title": "Ionizing radiation cataracts.",
+   "year": "1954"
+  },
+  {
+   "pmid": "13091536",
+   "title": "Experimental radiation cataract. III. Further experimental studies on X-ray and neutron irradiation of the lens.",
+   "year": "1953"
+  },
+  {
+   "pmid": "14924025",
+   "title": "Cataract formation following whole body irradiation.",
+   "year": "1952"
+  },
+  {
+   "pmid": "20288982",
+   "title": "Cancer of the eyelid treated by radiation; with consideration of irradiation cataract.",
+   "year": "1947"
+  },
+  {
+   "pmid": "18169222",
+   "title": "IRRADIATION CATARACT.",
+   "year": "1934"
+  },
+  {
+   "pmid": "19989366",
+   "title": "Two Cases of Irradiation Cataract.",
+   "year": "1933"
+  }
+ ]
+}

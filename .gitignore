@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv*/
+*.h5ad
+*.safetensors
+*.part
+*.sqlite*
+/research/AOP/KER真实数据验证/minilm/

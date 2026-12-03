@@ -1,0 +1,5 @@
+dataset,eligible,mismatches,species,tissue,perturbation,modality,contrast
+GSE120805,True,,human,lens epithelium,irradiation,RNA,matched controls
+GSE295383,False,"perturbation, contrast",human,lens epithelium,surgery history,RNA,observational controls
+GSE267060,False,"species, perturbation",mouse,lens epithelium,surgery,RNA,matched controls
+Replogle K562,False,"tissue, perturbation",human,K562,CRISPRi,RNA,matched controls

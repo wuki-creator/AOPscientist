@@ -1,0 +1,1414 @@
+query,rank,similarity,pmid,title,year
+input,1,0.555051,4896381,[Ionizing radiation cataract].,1969
+input,2,0.361747,28746371,Ionizing radiation response of primary normal human lens epithelial cells.,2017
+input,3,0.297749,33984857,Lens Epithelial Cell Proliferation in Response to Ionizing Radiation.,2022
+input,4,0.282659,13215755,Ionizing radiation cataracts.,1954
+input,5,0.256683,10872925,Ultraviolet radiation and cataract.,2000
+input,6,0.256585,38802452,The impact of dose rate on responses of human lens epithelial cells to ionizing irradiation.,2024
+input,7,0.251534,29235993,Raman micro-spectroscopy analysis of human lens epithelial cells exposed to a low-dose-range of ionizing radiation.,2018
+input,8,0.242724,18234258,Phototoxicity and cytotoxicity of fullerol in human lens epithelial cells.,2008
+input,9,0.226104,30395761,The use of in vitro transcriptional data to identify thresholds of effects in a human lens epithelial cell-line exposed to ionizing radiation.,2019
+input,10,0.219807,35592532,Ferulic Acid Protects Human Lens Epithelial Cells against Ionizing Radiation-Induced Oxidative Damage by Activating Nrf2/HO-1 Signal Pathway.,2022
+input,11,0.210509,10900425,Ionizing radiation-induced death in bovine lens epithelial cells: mechanisms and influence of irradiation dose rate.,2000
+input,12,0.209991,23453985,Hypericin-mediated photooxidative damage of α-crystallin in human lens epithelial cells.,2013
+input,13,0.209828,12717744,Ultraviolet radiation modulates nuclear factor kappa B activation in human lens epithelial cells.,2003
+input,14,0.206891,32236567,Protective effects of calbindin‑D28K on the UVB radiation‑induced apoptosis of human lens epithelial cells.,2020
+input,15,0.206443,10342377,DNA repair and survival in human lens epithelial cells with extended lifespan.,1999
+input,16,0.203809,38289679,Phenotypic and transcriptional changes in lens epithelial cells following acute and fractionated ionizing radiation exposure.,2024
+input,17,0.200474,18784447,Protective effects of epigallocatechin gallate after UV irradiation of cultured human lens epithelial cells.,2008
+input,18,0.199275,11992383,Lens epithelial cell protection by aminothiol WR-1065 and anetholedithiolethione from ionizing radiation.,2001
+input,19,0.198462,12882796,The effect of up- and downregulation of MnSOD enzyme on oxidative stress in human lens epithelial cells.,2003
+input,20,0.195849,29667481,Effects of ionizing radiation on telomere length and telomerase activity in cultured human lens epithelium cells.,2019
+input,21,0.192681,11095913,Morphological observation on cell death and phagocytosis induced by ultraviolet irradiation in a cultured human lens epithelial cell line.,2000
+input,22,0.192454,32305986,Up-Regulation of GATA4 Regulates Human Lens Epithelial Cell Function in Age-Related Cataract.,2020
+input,23,0.191887,11857775,Selective induction of mitogen-activated protein kinases in human lens epithelial cells by ultraviolet radiation.,2002
+input,24,0.188061,30343544,[IONIZING RADIATION AND THE RISK FOR CATARACT AND LENS OPACITIES].,2018
+input,25,0.185357,37188435,Low-dose ionizing radiation: Effects on the proliferation and migration of lens epithelial cells via activation of the Wnt/β-catenin pathway.,2023
+input,26,0.183684,15938814,[The effect of UV-irradiation on telomerase activity and other stress-related proteins in human lens epithelial cells].,2005
+input,27,0.183383,29141388,[Effects of SMP-30 overexpression on apoptosis of human lens epithelial cells induced by ultraviolet B irradiation].,2017
+input,28,0.182193,40980982,Action Spectrum of Visible Light for Human Lens Epithelial Cell Migration In Vitro.,2025
+input,29,0.181599,41369736,TRIM69 alleviates ultraviolet B irradiation-induced ferroptosis by regulating p53 in human lens epithelial cells.,2026
+input,30,0.179882,29431545,Oxidative and nitrative stress-related changes in human lens epithelial cells following exposure to X-rays.,2018
+input,31,0.176876,34624334,Short-wavelength blue light contributes to the pyroptosis of human lens epithelial cells (hLECs).,2021
+input,32,0.172013,21245963,Ultraviolet B-induced expression of amphiregulin and growth differentiation factor 15 in human lens epithelial cells.,2011
+input,33,0.169204,31999475,NF-κB/Cartilage Acidic Protein 1 Promotes Ultraviolet B Irradiation-Induced Apoptosis of Human Lens Epithelial Cells.,2020
+input,34,0.169066,17415965,[DNA damage and repair induced by acute exposure of microwave from mobile phone on cultured human lens epithelial cells].,2006
+input,35,0.167963,24840866,Ionizing irradiation not only inactivates clonogenic potential in primary normal human diploid lens epithelial cells but also stimulates cell proliferation in a subset of this population.,2014
+input,36,0.167384,34324666,Early Responses to Low-Dose Ionizing Radiation in Cellular Lens Epithelial Models.,2022
+input,37,0.166094,10333767,Ultraviolet irradiation (UVB) interrupts calcium cell signaling in lens epithelial cells.,1999
+input,38,0.164937,25059545,UVB irradiation enhances TiO2 nanoparticle-induced disruption of calcium homeostasis in human lens epithelial cells.,2014
+input,39,0.164189,3068822,Cataracts induced by microwave and ionizing radiation.,1988
+input,40,0.163383,33376855,Comprehensive Profiling of Proteome and Ubiquitome Changes in Human Lens Epithelial Cell Line after Ultraviolet-B Irradiation.,2020
+input,41,0.161903,16978512,[Effect of acute exposure to microwave from mobile phone on DNA damage and repair of cultured human lens epithelial cells in vitro].,2006
+input,42,0.161515,24060544,Zinc oxide nanoparticles inhibit Ca2+-ATPase expression in human lens epithelial cells under UVB irradiation.,2013
+input,43,0.158866,15552534,[Occupational exposure to ionizing radiation and the occurrence of cataract].,2004
+input,44,0.156469,35039875,Epigallocatechin gallate enhances human lens epithelial cell survival after UVB irradiation via the mitochondrial signaling pathway.,2022
+input,45,0.155639,20374575,Coenzyme Q10 prevents human lens epithelial cells from light-induced apoptotic cell death by reducing oxidative stress and stabilizing BAX / Bcl-2 ratio.,2010
+input,46,0.155147,15570017,Xanthophylls and alpha-tocopherol decrease UVB-induced lipid peroxidation and stress signaling in human lens epithelial cells.,2004
+input,47,0.15274,2095321,Effect of ultraviolet-B radiation on protein synthesis in cultured lens epithelial cells.,1990
+input,48,0.152041,28632030,Ultraviolet B Radiation Stimulates the Interaction between Nuclear Factor of Activated T Cells 5 (NFAT5) and Nuclear Factor-Kappa B (NF-κB) in Human Lens Epithelial Cells.,2017
+input,49,0.151121,39756815,Down-regulation of E2F1 attenuates UVB-induced human lens epithelial cell oxidative stress and pyroptosis through inhibiting NLRP3.,2025
+input,50,0.147751,15811753,Cellular death mediated by nuclear factor kappa B (NF-kappaB) translocation in cultured human lens epithelial cells after ultraviolet-B irradiation.,2005
+input,51,0.14736,17011595,Effects of 1.8 GHz radiofrequency field on DNA damage and expression of heat shock protein 70 in human lens epithelial cells.,2006
+input,52,0.146655,25789258,Ionizing radiation-induced cataract in interventional cardiology staff.,2015
+input,53,0.145624,23321930,Are mouse lens epithelial cells more sensitive to γ-irradiation than lymphocytes?,2013
+input,54,0.145263,30717701,Evaluation of the antioxidant effects of different histone deacetylase inhibitors (HDACis) on human lens epithelial cells (HLECs) after UVB exposure.,2019
+input,55,0.145065,4036251,[Aging of lens epithelial cells and their possible effect on lens opacity (senile cataract)].,1985
+input,56,0.143474,33164603,In vitro exposure of human lens epithelial cells to X-rays at varied dose-rates leads to protein-level changes relevant to cataractogenesis.,2021
+input,57,0.143432,23817774,UVB irradiation-induced dysregulation of plasma membrane calcium ATPase1 and intracellular calcium homeostasis in human lens epithelial cells.,2013
+input,58,0.143299,19281132,Difference in phototoxicity of cyclodextrin complexed fullerene [(gamma-CyD)2/C60] and its aggregated derivatives toward human lens epithelial cells.,2009
+input,59,0.142883,40449868,Inhibiting effect of LIPUS on epithelial-mesenchymal transition in lens epithelial cells.,2025
+input,60,0.142751,17386139,[UV-induced DNA damage and protective effects of antioxidants on DNA damage in human lens epithelial cells studied with comet assay].,2006
+input,61,0.141379,15644493,The xenobiotic-metabolizing enzymes arylamine N-acetyltransferases in human lens epithelial cells: inactivation by cellular oxidants and UVB-induced oxidative stress.,2005
+input,62,0.141035,938288,Lens epithelium and radiation cataract. I. Preliminary studies.,1976
+input,63,0.140956,25924630,"Nonlinear ionizing radiation-induced changes in eye lens cell proliferation, cyclin D1 expression and lens shape.",2015
+input,64,0.140945,33487044,Epigallocatechin gallate protects the human lens epithelial cell survival against UVB irradiation through AIF/endo G signalling pathways in vitro.,2021
+input,65,0.140212,23807741,Occupational exposure to low doses of ionizing radiation and cataract development: a systematic literature review and perspectives on future studies.,2013
+input,66,0.137922,3666064,Recovery of rat lens epithelial cells after total or partial X-irradiation.,1987
+input,67,0.137704,8221906,Near-UV radiation disrupts filamentous actin in lens epithelial cells.,1993
+input,68,0.137262,9028105,[DNA damage and the mechanism following UV-B irradiation in lens epithelial cells].,1997
+input,69,0.134072,35049738,"Radiation-Induced Alterations in Proliferation, Migration, and Adhesion in Lens Epithelial Cells and Implications for Cataract Development.",2022
+input,70,0.133898,19578788,UVB radiation induces human lens epithelial cell migration via NADPH oxidase-mediated generation of reactive oxygen species and up-regulation of matrix metalloproteinases.,2009
+input,71,0.132619,21175345,Age and hormonal status as determinants of cataractogenesis induced by ionizing radiation. I. Densely ionizing (high-LET) radiation.,2011
+input,72,0.132034,16187763,"Effects of iron ions, protons and X rays on human lens cell differentiation.",2005
+input,73,0.131894,2091898,Ultraviolet light induced DNA damage and repair in bovine lens epithelial cells.,1990
+input,74,0.130819,30718229,Ultraviolet B-induced Otx2 expression in lens epithelial cells promotes epithelial-mesenchymal transition.,2019
+input,75,0.130103,12539596,Expression of P53 during lens epithelial cell apoptosis induced by ultraviolet.,2001
+input,76,0.129185,40951443,SMP30 Attenuates Lens Epithelial Cells Pyroptosis of Cataract via the Downregulation of p-STAT3.,2025
+input,77,0.127284,8720900,Lens epithelial cell apoptosis is an early event in the development of UVB-induced cataract.,1996
+input,78,0.127118,16939468,Ultraviolet irradiation up-regulates telomerase transcription and activity in lens epithelial cells.,2006
+input,79,0.125681,22880623,Age and hormonal status as determinants of cataractogenesis induced by ionizing radiation. II. Sparsely ionizing (low-LET) radiation.,2012
+input,80,0.125465,33652474,Radiation-induced DNA Damage and Repair in Lens Epithelial Cells of both Ptch1(+/-) and Ercc2(+/-) Mutated Mice.,2022
+input,81,0.125225,30186472,Effects of UV on apoptotic factors in lens epithelial cells of an animal model.,2018
+input,82,0.124226,33357724,Ganoderic acid A protects lens epithelial cells from UVB irradiation and delays lens opacity.,2020
+input,83,0.12238,26489128,[Triggering factors and pathogenesis of radiation cataract].,2015
+input,84,0.120748,25207034,The Protective Effect of Curcumin on Ionizing Radiation-induced Cataractogenesis in Rats.,2012
+input,85,0.119126,21270970,"In vitro ultraviolet-induced damage in human corneal, lens, and retinal pigment epithelial cells.",2011
+input,86,0.117849,21283534,Carteolol hydrochloride suppresses the generation of reactive oxygen species and rescues cell death after ultraviolet irradiation of cultured lens epithelial cells.,2010
+input,87,0.117708,17531698,Low-intensity ultraviolet A irradiation of the lens capsule to remove lens epithelial cells during cataract surgery. Effectiveness and safety.,2007
+input,88,0.116871,35359596,Cataract-Causing S93R Mutant Destabilized Structural Conformation of βB1 Crystallin Linking With Aggregates Formation and Cellular Viability.,2022
+input,89,0.116484,11025644,Particle irradiation induces FGF2 expression in normal human lens cells.,2000
+input,90,0.116395,16044219,[The influence of ionizing radiation on the development of posterior capsule opacification in vitro].,2005
+input,91,0.113165,40226868,In Vivo Dose-Response Effect of 300 nm UV Radiation on the Ocular Lens Epithelial Cells Count.,2025
+input,92,0.112996,33303795,DNA damage in lens epithelial cells exposed to occupationally-relevant X-ray doses and role in cataract formation.,2020
+input,93,0.112875,20726724,Radiation cataract risk in interventional cardiology personnel.,2010
+input,94,0.112229,16915402,The effect of L-carnitine in the prevention of ionizing radiation-induced cataracts: a rat model.,2007
+input,95,0.110775,12657602,Impact of age and sex in ultraviolet radiation cataract in the rat.,2003
+input,96,0.109487,27706730,Cytogenetic evaluation of cataract patients occupationally exposed to ionizing radiation in northeast China.,2016
+input,97,0.108526,38158484,NDRG2 Promotes Lens Epithelial Cells Senescence via NLRP3/Caspase1-Mediated Pyroptosis.,2024
+input,98,0.108513,3375443,Recovery of murine lens epithelial cells from single and fractionated doses of X rays and neutrons.,1988
+input,99,0.108113,35334159,SYVN1-mediated ubiquitination and degradation of MSH3 promotes the apoptosis of lens epithelial cells.,2022
+input,100,0.107482,31442279,A biologically based mathematical model for spontaneous and ionizing radiation cataractogenesis.,2019
+input,101,0.107143,1436982,X-ray induced DNA strand break induction and rejoining in cultured bovine lens epithelial cells.,1992
+input,102,0.107003,36173547,miR-125a-3p regulates apoptosis by suppressing TMBIM4 in lens epithelial cells.,2023
+input,103,0.106953,32869764,Risk of cataract in health care workers exposed to ionizing radiation: a systematic review.,2020
+input,104,0.105851,5428968,[Delayed effect of irradiation of baby mice with gamma radiation. I. Radiation cataract].,1970
+input,105,0.105358,25312242,MicroRNA-125b inhibits lens epithelial cell apoptosis by targeting p53 in age-related cataract.,2014
+input,106,0.105078,12971414,Induction and repair of DNA strand breaks in bovine lens epithelial cells after high LET irradiation.,2003
+input,107,0.104951,9134319,Comparative response to UV irradiation of cytoskeletal elements in rabbit and skate lens epithelial cells.,1997
+input,108,0.104219,8112984,Modulation of lens epithelial cell proliferation by enhanced prostaglandin synthesis after UVB exposure.,1994
+input,109,0.104215,39804629,Targeted Activation of OGG1 Inhibits Paraptosis in Lens Epithelial Cells of Early Age-Related Cortical Cataract.,2025
+input,110,0.102967,39117137,The role of the SIRT1/NF-κB/NLRP3 pathway in the pyroptosis of lens epithelial cells under shortwave blue light radiation.,2024
+input,111,0.102484,12826669,Hyperproliferation and p53 status of lens epithelial cells derived from alphaB-crystallin knockout mice.,2003
+input,112,0.102467,6980428,The lens epithelium and radiation cataract. III. The influence of age on the nuclear fragmentation of the meridional row cells following X irradiation.,1982
+input,113,0.102252,15051481,The effects of sub-solar levels of UV-A and UV-B on rabbit corneal and lens epithelial cells.,2004
+input,114,0.102057,25687882,Role of carcinogenesis related mechanisms in cataractogenesis and its implications for ionizing radiation cataractogenesis.,2015
+input,115,0.101091,31097153,Cataractogenic load - A concept to study the contribution of ionizing radiation to accelerated aging in the eye lens.,2019
+input,116,0.100326,11431434,Overexpression of H- and L-ferritin subunits in lens epithelial cells: Fe metabolism and cellular response to UVB irradiation.,2001
+input,117,0.098769,6852139,Radiation cataract formation diminished by vitamin E in rat lenses in vitro.,1983
+input,118,0.098557,33508783,CircMRE11A_013 binds to UBXN1 and integrates ATM activation enhancing lens epithelial cells senescence in age-related cataract.,2021
+input,119,0.098374,8317362,[A case of radiation cataract resulting from accidental irradiation of radioisotope].,1993
+input,120,0.095731,13091536,Experimental radiation cataract. III. Further experimental studies on X-ray and neutron irradiation of the lens.,1953
+input,121,0.095003,27820653,LETTER-TO-THE-EDITOR Cytogenetic evaluation of cataract patients occupationally exposed to ionizing radiation in northeast China.,2016
+input,122,0.094109,28392351,TUG1 promotes lens epithelial cell apoptosis by regulating miR-421/caspase-3 axis in age-related cataract.,2017
+input,123,0.093848,33464160,Posterior subcapsular cataracts are a late effect after acute exposure to 0.5 Gy ionizing radiation in mice.,2021
+input,124,0.093782,36727354,In vitro assessment of the severity of deoxyribonucleic acid damage in different types of cataracts directly in lens epithelial cells.,2023
+input,125,0.093412,7253715,"Evolution of the distribution, proliferation and ultraviolet repair capacity of rat lens epithelial cells as a function of maturation and aging.",1981
+input,126,0.093057,2703312,In vitro inhibition of lens epithelial cell growth by continuous wave Nd:YAG laser.,1989
+input,127,0.092963,38042221,Glycine recalibrates iron homeostasis of lens epithelial cells by blocking lysosome-dependent ferritin degradation.,2024
+input,128,0.09263,3496288,Heavy ion effects on cellular DNA: strand break induction and repair in cultured diploid lens epithelial cells.,1987
+input,129,0.092557,5587709,[On the problem of radiation cataract in beta irradiation of the anterior eye segment].,1967
+input,130,0.090796,30879144,Risk of cataract removal surgery in Mayak PA workers occupationally exposed to ionizing radiation over prolonged periods.,2019
+input,131,0.08964,27919334,Ionizing radiation induced cataracts: Recent biological and mechanistic developments and perspectives for future research.,2016
+input,132,0.089318,8311772,Anterior segment complications after helium ion radiation therapy for uveal melanoma. Radiation cataract.,1994
+input,133,0.08868,35047350,Effect of nano-selenium loaded with lycium barbarum polysaccharide on the proliferation of lens epithelial cells after UVB damage in vitro.,2022
+input,134,0.088561,3872820,[Immunologic characteristics of cataracts in persons having occupational contacts with sources of ionizing radiation].,1985
+input,135,0.088527,9813033,The molecular chaperone alphaA-crystallin enhances lens epithelial cell growth and resistance to UVA stress.,1998
+input,136,0.088424,41347801,HMGB1 mediates low-dose ionizing radiation-induced Wnt/β-catenin activation in SRA01/04 cells: Mechanistic clues to early cataractogenesis.,2026
+input,137,0.088293,29327260,Lifetime study in mice after acute low-dose ionizing radiation: a multifactorial study with special focus on cataract risk.,2018
+input,138,0.08825,6123181,The lens epithelium and radiation cataract. IV. Ultrastructural studies of interphase death in the meridional rows.,1982
+input,139,0.088048,18664497,Risk of cataract after exposure to low doses of ionizing radiation: a 20-year prospective cohort study among US radiologic technologists.,2008
+input,140,0.08692,9215051,A clinical study of radiation cataract formation in adult life following gamma irradiation of the lens in early childhood.,1997
+input,141,0.086055,13730577,[Studies on the changes of the ultra structure in epithelial cells of lens and ciliary body at experimental beta irradiation cataract].,1961
+input,142,0.08436,27919333,Radiation and cataract risk: Impact of recent epidemiologic studies on ICRP judgments.,2016
+input,143,0.083986,38245354,Radiation cataract in Heterogeneous Stock mice after γ-ray or HZE ion exposure.,2024
+input,144,0.083665,12733656,"The effect of UVB irradiation on ferritin subunit synthesis, ferritin assembly and Fe metabolism in cultured canine lens epithelial cells.",2003
+input,145,0.08298,8550317,Enhanced prostaglandin synthesis after ultraviolet-B exposure modulates DNA synthesis of lens epithelial cells and lowers intraocular pressure in vivo.,1996
+input,146,0.082826,30306422,Risk of various types of cataracts in a cohort of Mayak workers following chronic occupational exposure to ionizing radiation.,2018
+input,147,0.082059,1762117,A review of forty-five years study of Hiroshima and Nagasaki atomic bomb survivors. Radiation cataract.,1991
+input,148,0.081196,32897800,"Etiology of posterior subcapsular cataracts based on a review of risk factors including aging, diabetes, and ionizing radiation.",2020
+input,149,0.080977,7924406,Degradation of native and oxidized beta- and gamma-crystallin using bovine lens epithelial cell and rabbit reticulocyte extracts.,1994
+input,150,0.077737,10359347,Effects of UV-A radiation on lens epithelial NaK-ATPase in organ culture.,1999
+input,151,0.07759,3956604,Morphological and cell volume changes in the rat lens during the formation of radiation cataracts.,1986
+input,152,0.074646,8478231,Radiation dose to the lens and cataract formation.,1993
+input,153,0.074082,2653453,[The fluorescence of mouse crystalline lenses at different stages of radiation cataract studied by synchronous scanning].,1989
+input,154,0.074027,37626928,The Radiobiological Characterization of Human and Porcine Lens Cells Suggests the Importance of the ATM Kinase in Radiation-Induced Cataractogenesis.,2023
+input,155,0.073064,27179410,MicroRNA let-7b induces lens epithelial cell apoptosis by targeting leucine-rich repeat containing G protein-coupled receptor 4 (Lgr4) in age-related cataract.,2016
+input,156,0.070969,24798334,UVA light-excited kynurenines oxidize ascorbate and modify lens proteins through the formation of advanced glycation end products: implications for human lens aging and cataract formation.,2014
+input,157,0.07064,39967394,Occupational Exposure to Low Dose Ionizing Radiation and the Incidence of Surgically Removed Cataracts and Glaucoma in a Cohort of Ontario Nuclear Power Plant Workers.,2025
+input,158,0.068067,34652259,Circular RNA erythrocyte membrane protein band 4.1 assuages ultraviolet irradiation-induced apoptosis of lens epithelial cells by stimulating 5'-bisphosphate nucleotidase 1 in a miR-24-3p-dependent manner.,2021
+input,159,0.065606,32132563,"Effects of chronic low-dose radiation on cataract prevalence and characterization in wild boar (Sus scrofa) from Fukushima, Japan.",2020
+input,160,0.06322,26331596,Cataract after allogeneic hematopoietic stem cell transplantation in childhood.,2016
+input,161,0.06162,11776988,Modulation of lens cell adhesion molecules by particle beams.,2001
+input,162,0.059955,14556319,"Sequential effects of ultraviolet radiation on the histomorphology, cell density and antioxidative status of the lens epithelium--an in vivo study.",2003
+input,163,0.056529,11172965,Low-dose-rate ionizing irradiation for inhibition of secondary cataract formation.,2001
+input,164,0.05543,17725615,Visual outcome and cataract development after allogeneic stem-cell transplantation in children.,2007
+input,165,0.054628,8725056,In vitro UVB irradiation of bovine crystalline lens causes cell damage and reduction in leucine aminopeptidase activity in lens epithelium.,1996
+input,166,0.054041,25227496,Dose response for radiation cataractogenesis: a meta-regression of hematopoietic stem cell transplantation regimens.,2015
+input,167,0.053275,30227115,BLM can regulate cataract progression by influencing cell vitality and apoptosis.,2019
+input,168,0.051444,6979729,Radiation cataractogenesis in the amphibian lens.,1982
+input,169,0.047178,25284463,Incidence and risk factors for cataract after haematopoietic stem cell transplantation for childhood leukaemia: an LEA study.,2015
+input,170,0.043931,11960270,Cataracts in patients receiving stem cell transplantation after conditioning with total body irradiation.,2002
+input,171,0.043023,30537543,Lens Dose-Response Prediction Modeling and Cataract Incidence in Patients With Retinoblastoma After Lens-Sparing or Whole-Eye Radiation Therapy.,2019
+input,172,0.043009,19998718,Metabolic changes during cataract formation by ultraviolet radiation in the incubated rabbit lens.,2009
+input,173,0.042269,18169222,IRRADIATION CATARACT.,1934
+input,174,0.042176,12136284,Radiation-induced cataract in astronauts and cosmonauts.,2002
+input,175,0.039511,19522371,Radiation health: mechanisms of radiation-induced cataracts in astronauts.,2009
+input,176,0.039111,28707381,Radiation-associated lens changes in the cardiac catheterization laboratory: Results from the IC-CATARACT (CATaracts Attributed to RAdiation in the CaTh lab) study.,2018
+input,177,0.037962,10078648,The effect of verapamil in the prevention of radiation-induced cataract.,1999
+input,178,0.037409,22078820,[The occupational radiation-induced cataract in five industrial radiographers].,2012
+input,179,0.037233,15988147,Radioprotective effects of melatonin on radiation-induced cataract.,2005
+input,180,0.036876,1893134,[Increase of accessibility of murine lens protein fluorophores to water in the development of radiation-induced cataract].,1991
+input,181,0.036628,25452120,The Patched 1 tumor-suppressor gene protects the mouse lens from spontaneous and radiation-induced cataract.,2015
+input,182,0.036608,13579233,Radiation dose to the lens in treatment of tumors of the eye and adjacent structures: possibilities of cataract formation.,1958
+input,183,0.036579,1585540,[Formation of radiation and involution cataracts in man exposed to radiation].,1992
+input,184,0.036055,24964170,The radioprotective effect of Nigella sativa on nitrosative stress in lens tissue in radiation-induced cataract in rat.,2015
+input,185,0.034938,33045089,The Protective Effect of Estrogen Against Radiation Cataractogenesis is Dependent Upon the Type of Radiation.,2020
+input,186,0.034932,979041,[Aging of the lens and cataract (author's transl)].,1976
+input,187,0.034878,26991007,Aggregation of Trp > Glu point mutants of human gamma-D crystallin provides a model for hereditary or UV-induced cataract.,2016
+input,188,0.034795,34065666,UV Effect on Human Anterior Lens Capsule Macro-Molecular Composition Studied by Synchrotron-Based FTIR Micro-Spectroscopy.,2021
+input,189,0.034778,19601402,Risk of occupational radiation-induced cataract in medical workers.,2009
+input,190,0.034351,19517034,Non-thermal electromagnetic radiation damage to lens epithelium.,2008
+input,191,0.034033,10396203,Differential induction of proto-oncogene expression and cell death in ocular tissues following ultraviolet irradiation of the rat eye.,1999
+input,192,0.033682,22879736,Phase contrast microscopy of living cells within the whole lens: spatial correlations and morphological dynamics.,2012
+input,193,0.032016,14752105,Cell type-specific activation of intracellular transglutaminase 2 by oxidative stress or ultraviolet irradiation: implications of transglutaminase 2 in age-related cataractogenesis.,2004
+input,194,0.031952,7968568,"Estimates of the radiation-induced mutation frequencies to recessive visible, dominant cataract and enzyme-activity alleles in germ cells of AKR, BALB/c, DBA/2 and (102xC3H)F1 mice.",1994
+input,195,0.031853,9196392,Effects of UV-B radiation on a hereditary suture cataract in mice.,1997
+input,196,0.031804,569963,Ultrastructural lens changes in X-ray induced cataract of the rat.,1978
+input,197,0.031798,37991619,Association of nuclear cataract prevalence with UV radiation and heat load in lens of older people -five city study.,2023
+input,198,0.031215,23319254,[Radiation dose and cataract surgery incidence in survivors of the atomic bomb].,2013
+input,199,0.0312,11525197,"[Radiation-induced cataract: physiopathologic, radiobiologic and clinical aspects].",2001
+input,200,0.030414,2080428,Radiation cataractogenesis induced by neutron or gamma irradiation in the rat lens is reduced by vitamin E.,1990
+input,201,0.030268,20288982,Cancer of the eyelid treated by radiation; with consideration of irradiation cataract.,1947
+input,202,0.030098,20825640,Occupational cataracts and lens opacities in interventional cardiology (O'CLOC study): are X-Rays involved? Radiation-induced cataracts and lens opacities.,2010
+input,203,0.029608,9565041,Cataract surgery and intraocular lens implantation in patients with retinoblastoma.,1998
+input,204,0.028362,14487936,Ray cataract in the lens of the eye caused by wounding after x-irradiation.,1962
+input,205,0.028335,9305537,Antioxidants and cataract: (cataract induction in space environment and application to terrestrial aging cataract).,1997
+input,206,0.028092,31222558,Lens Identification to Prevent Radiation-Induced Cataracts Using Convolutional Neural Networks.,2019
+input,207,0.02809,6634051,Scanning electron microscopic analysis of radiation cataracts in rat lenses. I. X-radiation cataractogenesis as a function of dose.,1983
+input,208,0.027893,21353590,UV radiation may explain intercity difference for cataract in A-bomb survivors.,2011
+input,209,0.027182,27541824,Nonlinear Radiation-Induced Cataract Using the Radiosensitive Ptch1(+/-) Mouse Model.,2016
+input,210,0.027049,33732307,Effects of neutron radiation on Nrf2-regulated antioxidant defense systems in rat lens.,2021
+input,211,0.026933,32858158,Human cataractous lenses contain cross-links produced by crystallin-derived tryptophanyl and tyrosyl radicals.,2020
+input,212,0.026926,16392957,Effect of estrogen on radiation-induced cataractogenesis.,2006
+input,213,0.026648,39208296,Comparison of dosimetric parameters for predicting radiation-induced cataract in paediatric patients.,2024
+input,214,0.02629,37543314,Evaluation of cataract formation in fish exposed to environmental radiation at Chernobyl and Fukushima.,2023
+input,215,0.026149,22875798,"Radiation dose and cataract surgery incidence in atomic bomb survivors, 1986-2005.",2012
+input,216,0.026092,1325894,Mechanisms involved in cataract development following near-ultraviolet radiation of cultured lenses.,1992
+input,217,0.025773,19580515,Effect of gender on radiation-induced cataractogenesis.,2009
+input,218,0.02547,17903036,Postoperative cataract cases among atomic bomb survivors: radiation dose response and threshold.,2007
+input,219,0.025443,33984859,Radiation-Induced Lens Opacity and Cataractogenesis: A Lifetime Study Using Mice of Varying Genetic Backgrounds.,2022
+input,220,0.025219,3699106,Effects of bendazac L-lysine salt on X-ray-induced cataract in the rabbit lens.,1986
+input,221,0.025134,19138041,Estrogen protects against radiation-induced cataractogenesis.,2008
+input,222,0.025045,15336502,"Human alphaA- and alphaB-crystallins prevent UVA-induced apoptosis through regulation of PKCalpha, RAF/MEK/ERK and AKT signaling pathways.",2004
+input,223,0.025045,15669141,"Human alphaA- and alphaB-crystallins prevent UVA-induced apoptosis through regulation of PKCalpha, RAF/MEK/ERK and AKT signaling pathways.",2004
+input,224,0.024976,26163545,Protracted low-dose radiation exposure and cataract in a cohort of Chinese industry radiographers.,2015
+input,225,0.024679,22994213,DNA damage in lens epithelium of cataract patients in vivo and ex vivo.,2013
+input,226,0.024584,8880954,Use of subjective and nonsubjective methodologies to evaluate lens radiation damage in exposed populations--an overview.,1996
+input,227,0.024485,26868620,Association of Radiation Dose to the Eyes With the Risk for Cataract After Nonretinoblastoma Solid Cancers in Childhood.,2016
+input,228,0.024112,31792080,Occupational radiation exposure and excess additive risk of cataract incidence in a cohort of US radiologic technologists.,2020
+input,229,0.023986,28253201,A multiple methods approach: radiation associated cataracts and occupational radiation safety practices in interventionalists in South Africa.,2017
+input,230,0.023949,3338915,The potential for irradiation of the lens and cataract induction by incorporated alpha-emitting radionuclides.,1988
+input,231,0.023631,2704794,Accelerated heavy particles and the lens. III. Cataract enhancement by dose fractionation.,1989
+input,232,0.023585,38195763,Exceeding radiation thresholds for cataract induction in diagnostic imaging: a paediatric case report.,2024
+input,233,0.02357,34826455,Cataract-causing mutation R48C increases γA-crystallin susceptibility to oxidative stress and ultraviolet radiation.,2022
+input,234,0.023498,22608271,Interventional cardiologists and risk of radiation-induced cataract: results of a French multicenter observational study.,2013
+input,235,0.023453,39456460,Exploring Angiotensin II and Oxidative Stress in Radiation-Induced Cataract Formation: Potential for Therapeutic Intervention.,2024
+input,236,0.023136,6568982,Cataracts and photochemical damage in the lens.,1984
+input,237,0.022964,19580502,Radiation cataractogenesis: a review of recent studies.,2009
+input,238,0.022928,14634019,2-ammonio-6-(3-oxidopyridinium-1-yl)hexanoate (OP-lysine) is a newly identified advanced glycation end product in cataractous and aged human lenses.,2004
+input,239,0.022893,39150372,Lens Fragmentation with Picosecond Laser Pulses After Artificial Cataract Induction with Microwaves.,2024
+input,240,0.022678,38014578,"Assessment of Cataract Risk after Diagnostic Head CT Scan Radiation Exposure in Ontario, Canada.",2024
+input,241,0.022616,2784389,Stationary radiation cataracts: an animal model.,1989
+input,242,0.022417,19989366,Two Cases of Irradiation Cataract.,1933
+input,243,0.022291,7997522,Inhibition of radiation cataractogenesis by WR-77913.,1995
+input,244,0.021988,32845990,Analysis of Cataract in Relationship to Occupational Radiation Dose Accounting for Dosimetric Uncertainties in a Cohort of U.S. Radiologic Technologists.,2020
+input,245,0.021823,27919335,Cataractogenesis following high-LET radiation exposure.,2016
+input,246,0.021591,27732059,Effect of Geranylgeranylacetone on Ultraviolet Radiation Type B-Induced Cataract in Heat-Shock Transcription Factor 1 Heterozygous Mouse.,2017
+input,247,0.021266,20438020,Evaluation of the Calhoun Vision UV Light Adjustable Lens implanted following cataract removal.,2010
+input,248,0.020873,26814168,Fitness costs of increased cataract frequency and cumulative radiation dose in natural mammalian populations from Chernobyl.,2016
+input,249,0.020746,25860848,"The effects of Nigella sativa oil, thymoquinone, propolis, and caffeic acid phenethyl ester on radiation-induced cataract.",2016
+input,250,0.020666,6289940,"[Crystalline lens ""tumor immunity""].",1982
+input,251,0.020518,16087845,Cosmic radiation increases the risk of nuclear cataract in airline pilots: a population-based case-control study.,2005
+input,252,0.020312,37565958,"Retinopathy, Optic Neuropathy, and Cataract in Childhood Cancer Survivors Treated With Radiation Therapy: A PENTEC Comprehensive Review.",2024
+input,253,0.020253,11542748,Cataractogenesis from high-LET radiation and the Casarett model.,1983
+input,254,0.019678,30522249,"Radiation Dose Responses, Thresholds, and False Negative Rates in a Series of Cataract Surgery Prevalence Studies among Atomic Bomb Survivors.",2013
+input,255,0.0196,21872939,Clinical evaluation of an ultraviolet light adjustable intraocular lens implanted after cataract removal: eighteen months follow-up.,2011
+input,256,0.019533,32017666,"Cataract Formation and Low-Dose Radiation Exposure from Head Computed Tomography (CT) Scans in Ontario, Canada, 1994-2015.",2020
+input,257,0.018984,39220446,Ferroptosis: a new perspective on the pathogenesis of radiation-induced cataracts.,2024
+input,258,0.018816,5892324,[Experimental study on neutron induced cataract. 3. Histological changes in crystalline lens of rabbits following fast neutron irradiation].,1964
+input,259,0.018501,14924025,Cataract formation following whole body irradiation.,1952
+input,260,0.018481,24022010,UV-B-induced DNA damage and repair in the mouse lens.,2013
+input,261,0.018337,9492757,Lens epithelium: a primary target of UVB irradiation.,1994
+input,262,0.018227,6431351,Mechanisms of senile cataract formation.,1984
+input,263,0.018198,39186870,A novel cataract-related mutation R10P in γA-crystallin increases susceptibility to thermal shock and ultraviolet radiation of γA-crystallin.,2024
+input,264,0.018197,8239248,Cataract formation after bone marrow transplantation.,1993
+input,265,0.018109,3821762,Radiation-induced forward and reverse specific locus mutations and dominant cataract mutations in treated strain BALB/c and DBA/2 male mice.,1987
+input,266,0.017979,38423352,Refractive index adjustable intraocular lens design to achieve diopter control for improving the treatment of ametropia after cataract surgery.,2024
+input,267,0.01792,10656384,Cataract incidence after total-body irradiation.,2000
+input,268,0.017811,8216017,Bone marrow transplantation and cataract development.,1993
+input,269,0.017703,6118668,Cataract--the ultraviolet risk factor.,1981
+input,270,0.017663,20095851,Effects of estrogen and gender on cataractogenesis induced by high-LET radiation.,2010
+input,271,0.017602,9019906,[Immunological studies on cataracts under conditions of exposure to low-dose radiation].,1996
+input,272,0.017519,3959814,[Dose-effect relationship based on frequency of occurrence of radiation cataracts].,1986
+input,273,0.017496,22052681,A novel mutation impairing the tertiary structure and stability of γC-crystallin (CRYGC) leads to cataract formation in humans and zebrafish lens.,2012
+input,274,0.017393,37410087,"Electron, Photon, and Neutron Dose Conversion Coefficients of Lens and Non-Lens Tissues Using a Multi-Tissue Eye Model to Assess Risk of Cataracts and Retinitis.",2023
+input,275,0.017167,11020578,Cataract-free interval and severity of cataract after total body irradiation and bone marrow transplantation: influence of treatment parameters.,2000
+input,276,0.017013,9865182,[The characteristics of the clinical course in individual types of radiation-induced cataracts].,1998
+input,277,0.016894,15465651,Surfactant and UV-B-induced damage of the cultured bovine lens.,2004
+input,278,0.016873,23348192,Phacoemulsification of irradiation cataract after brachytherapy.,2013
+input,279,0.016814,20574934,[Adjustment of sphero-cylindrical refractive errors in hyperopic eyes: 6-month results after cataract surgery and implantation of a light-adjustable intraocular lens].,2010
+input,280,0.016748,8992503,Structural and functional changes in catalase induced by near-UV radiation.,1996
+input,281,0.016657,9509305,Location and severity of UVB irradiation damage in the rat lens.,1997
+input,282,0.016655,4636858,[Today's significance of irradiation cataract].,1972
+input,283,0.016636,17474785,Dosimetry for a study of low-dose radiation cataracts among Chernobyl clean-up workers.,2007
+input,284,0.01653,19255148,Ovarian hormone modulation of radiation-induced cataractogenesis: dose-response studies.,2009
+input,285,0.016246,29621062,Radiation-induced Cataracts in Children With Brain Tumors Receiving Craniospinal Irradiation.,2018
+input,286,0.016033,2193848,Irradiation cataract in children after bone marrow transplantation.,1990
+input,287,0.015933,6965642,Hypophysectomy exerts a radioprotective effect on frog lens.,1980
+input,288,0.015553,25445170,The mechanism of UVB irradiation induced-apoptosis in cataract.,2015
+input,289,0.015304,24261552,"The role of age, sex and steroid sex hormones in radiation cataractogenesis.",2013
+input,290,0.015212,31841490,CLINICAL TYPES OF CATARACTS IN A LONG-TERM PERIOD AFTER ACUTE RADIATION SICKNESS.,2019
+input,291,0.015168,18334943,Radiation cataracts: mechanisms involved in their long delayed occurrence but then rapid progression.,2008
+input,292,0.015145,3941031,Accelerated heavy particles and the lens II. Cytopathological changes.,1986
+input,293,0.014688,14155864,CATARACT DEVELOPMENT AFTER EMBRYONIC AND FETAL X-IRRADIATION.,1964
+input,294,0.014554,35917999,The role of oxygen and the Goldilocks range in the development of cataracts induced by space radiation in US astronauts.,2022
+input,295,0.01436,17337065,Incidence of cataract and outcomes after cataract surgery in the first 5 years after iodine 125 brachytherapy in the Collaborative Ocular Melanoma Study: COMS Report No. 27.,2007
+input,296,0.013874,39850981,Occupational exposures and age-related cataract: A review.,2024
+input,297,0.013817,14301192,HEREDITARY CATARACT INDUCED BY X-IRRADIATION OF YOUNG RATS.,1965
+input,298,0.013766,9229855,[Anti-cataract activity of a vitamin E analog].,1996
+input,299,0.013479,11723804,Photooxidation of lens proteins with xanthurenic acid: a putative chromophore for cataractogenesis.,2001
+input,300,0.01347,13984089,The regeneration of the contents of the lens capsules of rabbits after removal of cataracts induced by x-irradiation.,1962
+input,301,0.013392,2622606,[A structural study of crystallins in the normal and cataractous crystalline lens by x-ray diffraction].,1989
+input,302,0.013373,1483339,Effects of 2-mercaptopropionylglycine on the development of X-ray-induced cataract in rats.,1992
+input,303,0.013263,108401,Acute microwave irradiation and cataract formation in rabbits and monkeys.,1978
+input,304,0.013183,19901216,Risk of cataract extraction among adult retinoblastoma survivors.,2009
+input,305,0.013117,10948406,[Probability of lens opacity and mature cataracts due to irradiation at various LET values].,2000
+input,306,0.012684,5756761,[Galactose cataract of young rats following whole-body irradiation].,1968
+input,307,0.012442,10873989,Radiotherapy for age related macular degeneration causes transient lens transparency changes.,2000
+input,308,0.012411,29120717,Cataract surgery after proton-beam irradiation for uveal tumors.,2017
+input,309,0.012337,24858487,Timing of cisplatin administration for chemoradiotherapy in transgenic mice bearing lens tumors.,2014
+input,310,0.012323,41074164,Drug loaded cerium oxide nanozymes prevent radiation-Induced cataracts via suppressing the cGAS-STING pathway.,2025
+input,311,0.012317,29049739,Cataract Avoidance With Proton Therapy in Ocular Melanomas.,2017
+input,312,0.012314,35550196,The protective mechanism of Grx2 in ultraviolet-B (UVB)-induced cataract formation.,2022
+input,313,0.012308,1873589,The development of cataract in children as a late side-effect of bone marrow transplantation.,1991
+input,314,0.012262,3778857,Regression of Labrador keratopathy following cataract extraction.,1986
+input,315,0.012258,23644096,Caffeine eye drops protect against UV-B cataract.,2013
+input,316,0.012134,23222480,Characterization of molecular mechanisms of in vivo UVR induced cataract.,2012
+input,317,0.012132,35014443,Intraocular Lens with Mussel-Inspired Coating for Preventing Posterior Capsule Opacification via Photothermal Effect.,2021
+input,318,0.012109,4048273,"Natural and radiation-induced cataracts in man and mouse, and natural macular degeneration in man: proposed mechanisms.",1985
+input,319,0.012032,7656144,Cataract development in adult bone marrow transplant recipients.,1995
+input,320,0.01198,11835833,[Data analysis on epidemiologic survey of cataract in China].,1999
+input,321,0.011932,12822334,"[""Cataract of metallurgists"" in workers of the oxygen-converter production].",2003
+input,322,0.011779,820860,Proceedings: Acute microwave irradiation and cataract formation in rabbits and monkeys.,1976
+input,323,0.011687,13402549,Experimental investigations on cataract formation following whole-body roentgen irradiation.,1957
+input,324,0.011641,522870,Dominant cataract mutations induced by gamma-irradiation of male mice.,1979
+input,325,0.01159,35244650,A polydopamine-based photodynamic coating on the intraocular lens surface for safer posterior capsule opacification conquering.,2022
+input,326,0.011568,25826324,Outcomes of cataract surgery in graft-versus-host disease.,2015
+input,327,0.011562,8259068,Excessive water drinking and cataract formation: a case report.,1993
+input,328,0.011546,7708963,Risk factors for requiring cataract surgery following total body irradiation.,1994
+input,329,0.011538,3988618,Pterygia as cause of post-cataract with-the-rule astigmatism.,1985
+input,330,0.011413,8435397,Cataract development and outcome of surgery in bone marrow transplanted children.,1993
+input,331,0.011401,33049272,CuInS/ZnS quantum dots modified intraocular lens for photothermal therapy of posterior capsule opacification.,2021
+input,332,0.011347,11952491,Cataract in children after bone marrow transplantation: relation to conditioning regimen.,2002
+input,333,0.011074,3019964,Radioprotection against cataract formation by WR-77913 in gamma-irradiated rats.,1986
+input,334,0.011074,6416762,Cataract incidence in mice surviving lethal irradiation and bone marrow transplantation.,1983
+input,335,0.011063,1562251,Cataract extraction after proton beam irradiation for malignant melanoma of the eye.,1992
+input,336,0.010988,4248420,[Cataract due to accidental acute total atomic irradiation in Yugoslavia in 1958].,1970
+input,337,0.010897,27094070,[Impact of age-related cataract on regulation of circadian rhythm in elderly].,2016
+input,338,0.010873,21850160,Role of pirenoxine in the effects of catalin on in vitro ultraviolet-induced lens protein turbidity and selenite-induced cataractogenesis in vivo.,2011
+input,339,0.010868,30721686,The Lens Opacities Classification System III Grading in Irradiated Uveal Melanomas to Characterize Proton Therapy-Induced Cataracts.,2019
+input,340,0.010861,6183901,A retrospective study of cataract formation in 96 patients treated with PUVA.,1982
+input,341,0.010744,34071808,Cataract Development by Exposure to Ultraviolet and Blue Visible Light in Porcine Lenses.,2021
+input,342,0.0107,11955752,Cataract after total body irradiation and bone marrow transplantation: degree of visual impairment.,2002
+input,343,0.010697,2828097,Inhibition of phase separation by reagents that prevent X-irradiation cataract in vivo.,1987
+input,344,0.010661,39395618,FYCO1 regulates autophagy and senescence via PAK1/p21 in cataract.,2024
+input,345,0.010577,33631790,"On the Nature of Murine Radiation-Induced Subcapsular Cataracts: Optical Coherence Tomography-Based Fine Classification, In Vivo Dynamics and Impact on Visual Acuity.",2022
+input,346,0.010544,27116211,Cataract development in patients treated with proton beam therapy for uveal melanoma.,2016
+input,347,0.010366,38281322,Polydopamine based photothermal/photodynamic synchronous coating modified intraocular lens for efficient and safer posterior capsule opacification prevention.,2024
+input,348,0.010335,25668941,[Deceleration of cataract development in rats under the action of N-acetylcarnosine and D-pantethine mixture].,2014
+input,349,0.01033,8276648,Total-body irradiation and cataract incidence: a randomized comparison of two instantaneous dose rates.,1994
+input,350,0.010324,11989353,"[Cataract in children after autologous bone marrow transplantation. A common, but curable complication].",2002
+input,351,0.010215,9603298,Experimentally induced steroid cataract in the rat: a scanning electron microscopic study.,1997
+input,352,0.010072,21508010,Exploring the possibility of early cataract diagnostics based on tryptophan fluorescence.,2011
+input,353,0.009986,36255103,Spin-Coating-Based Facile Annular Photodynamic Intraocular Lens Fabrication for Efficient and Safer Posterior Capsular Opacification Prevention.,2022
+input,354,0.009969,15638096,Protective role of intramuscularly administered vitamin E on the levels of lipid peroxidation and the activities of antioxidant enzymes in the lens of rats made cataractous with gamma-irradiation.,2004
+input,355,0.009969,28221656,Protective role of intramuscularly administered vitamin E on the levels of lipid peroxidation and the activitiesof antioxidant enzymes in the lens of rats made cataractous with gamma-irradiation.,2004
+input,356,0.009944,6669360,Scanning electron microscopy of X-ray-induced cataract in mice on normal and galactose diet.,1983
+input,357,0.009841,1850851,Late cataractogenesis in rhesus monkeys irradiated with protons and radiogenic cataract in other species.,1991
+input,358,0.009688,8927308,Glucocorticoid-induced cataract of the developing chick embryo-prevention by propylene glycol.,1995
+input,359,0.009673,8449022,Glutathione isopropyl ester (YM737) inhibits the progression of X-ray-induced cataract in rats.,1993
+input,360,0.009669,9224462,Neovascular glaucoma developing after uncomplicated cataract surgery for heavily irradiated eyes.,1997
+input,361,0.009529,11557311,In vitro photochemical cataract in mice lacking copper-zinc superoxide dismutase.,2001
+input,362,0.009526,8752314,Cataract in atomic bomb survivors based on a threshold model and the occurrence of severe epilation.,1996
+input,363,0.009513,33564635,Evaluating Dose-response of Cataract Induction in Radiotherapy of Head and Neck Cancers Patients.,2021
+input,364,0.009431,3343574,"Thyroid carcinoma, cataract and hearing loss in a patient after irradiation for facial hemangioma.",1988
+input,365,0.009402,35743984,"Influence of Visible Violet, Blue and Red Light on the Development of Cataract in Porcine Lenses.",2022
+input,366,0.009368,30833006,[Rapidly progressing cataract in contact with ciliary body melanoma after proton-beam irradiation].,2019
+input,367,0.009305,2715676,Testing a possible cocataractogenic potential of befunolol (Glauconex) with animal cataract models.,1989
+input,368,0.009287,13967391,Development of x-ray-induced lamellar cataract in the newborn mouse in relation to age at time of irradiation.,1962
+input,369,0.009257,3142804,"Effect of an aldose reductase inhibitor, AL-1576, on the development of UV-B and X-ray cataract.",1988
+input,370,0.009124,39046354,A role for YAP/FOXM1/Nrf2 axis in oxidative stress and apoptosis of cataract induced by UVB irradiation.,2024
+input,371,0.00912,29436594,UVB induces apoptosis via downregulation of CALML3-dependent JNK1/2 and ERK1/2 pathways in cataract.,2018
+input,372,0.009021,2591500,"Structural conversions of crystallins under senile cataract, dehydration and UV-irradiation studied by X-ray diffraction.",1989
+input,373,0.008998,30690025,Topical administration of a ROCK inhibitor prevents anterior subcapsular cataract induced by UV-B irradiation.,2019
+input,374,0.008988,28528950,"Effects of cataract-causing mutations W59C and W151C on βB2-crystallin structure, stability and folding.",2017
+input,375,0.008988,3979452,In vitro studies of microwave-induced cataract: reciprocity between exposure duration and dose rate for pulsed microwaves.,1985
+input,376,0.008924,5759754,[Cataract of secondary atomic origin due to accidental acute total irradiation occurring in Yugoslavia in 1958].,1968
+input,377,0.008885,37238733,Insight into Pathogenic Mechanism Underlying the Hereditary Cataract Caused by βB2-G149V Mutation.,2023
+input,378,0.008785,11258123,[Vitamins C and E protect cultures of bovine lens epithelium from the damaging effects of blue light (430 nm) and UVA light (300-400 nm)].,2001
+input,379,0.008778,35513103,A novel cataract-causing mutation Ile82Met of γA crystallin trends to aggregate with unfolding intermediate.,2022
+input,380,0.008775,36110318,Two-dimensional ultrathin Ti(3)C(2) MXene nanosheets coated intraocular lens for synergistic photothermal and NIR-controllable rapamycin releasing therapy against posterior capsule opacification.,2022
+input,381,0.0087,19661349,Induction of severe cataract and late renal dysfunction following total body irradiation: dose-effect relationships.,2009
+input,382,0.008698,8883095,A new steroid-induced cataract model in the rat: long-term prednisolone applications with a minimum of X-irradiation.,1996
+input,383,0.00863,21670697,Role of ultraviolet irradiation and oxidative stress in cataract formation-medical prevention by nutritional antioxidants and metabolic agonists.,2011
+input,384,0.00859,11955751,Dose-effect relationship for cataract induction after single-dose total body irradiation and bone marrow transplantation for acute leukemia.,2002
+input,385,0.008589,31470943,Quantification of residual ophthalmic viscosurgical device after irrigation/aspiration in experimental cataract surgery in vitro.,2019
+input,386,0.008583,1748172,[Marked difference in sensitivity to gamma-ray-induced cataract between BALB/c and CBA-C3H strain mice].,1991
+input,387,0.008543,8883090,UV-b-induced cataract model in brown-Norway rat eyes combined with preadministration of buthionine sulfoximine.,1996
+input,388,0.008542,21031598,A novel CRYGD mutation (p.Trp43Arg) causing autosomal dominant congenital cataract in a Chinese family.,2011
+input,389,0.008542,11133865,Characterization of a 1-bp deletion in the gammaE-crystallin gene leading to a nuclear and zonular cataract in the mouse.,2001
+input,390,0.008489,11294009,Effect of He-Ne laser treatment on the level of lipid peroxidation products in experimental cataract of rabbit eyes.,2000
+input,391,0.008476,8469731,[The occurrence of cataract in rats as one of the factors worsening the quality of their lives in the late periods after whole-body and partial irradiation].,1993
+input,392,0.008463,21599457,Polymorphisms of the DNA repair genes XPD and XRCC1 and the risk of age-related cataract development in Han Chinese.,2011
+input,393,0.008452,29857103,The cataract-causing mutation G75V promotes γS-crystallin aggregation by modifying and destabilizing the native structure.,2018
+input,394,0.008441,9810149,Correlation between UVB irradiation and the proportion of cataract--an epidemiological study based on a nationwide patient survey in Japan.,1998
+input,395,0.008378,3666062,In vitro studies of microwave-induced cataract. II. Comparison of damage observed for continuous wave and pulsed microwaves.,1987
+input,396,0.008322,23236454,The congenital cataract-linked A2V mutation impairs tetramer formation and promotes aggregation of βB2-crystallin.,2012
+input,397,0.008309,27023263,The Risk of Cataract among Survivors of Childhood and Adolescent Cancer: A Report from the Childhood Cancer Survivor Study.,2016
+input,398,0.008168,13846786,[Cataract as a sequel of the irradiation of peri-ocular angiomas by means of close-focus roentgen rays in children].,1960
+input,399,0.008131,35994266,Zebrafish (Danio rerio) Is an Economical and Efficient Animal Model for Screening Potential Anti-cataract Compounds.,2022
+input,400,0.008015,30854967,Glucose Oxidase- and UVA-Induced Changes in the Expression Patterns of Seven De-sumoylation Enzymes (SENPs) Are Associated with Cataract Development.,2019
+input,401,0.008005,37739288,Cataract-causing mutations S78F and S78P of γD-crystallin decrease protein conformational stability and drive aggregation.,2023
+input,402,0.007933,40368151,Grx2 maintains GSH/GSSG homeostasis to enhance GPX4-mediated ferroptosis defense in UVB irradiation induced cataract.,2025
+input,403,0.007898,18588875,Mitochondrial function and redox control in the aging eye: role of MsrA and other repair systems in cataract and macular degenerations.,2009
+input,404,0.007881,24116693,Prevalence and risk factors of cataract after chemotherapy with or without central nervous system irradiation for childhood acute lymphoblastic leukaemia: an LEA study.,2014
+input,405,0.007725,20806081,"X-ray induced cataract is preceded by LEC loss, and coincident with accumulation of cortical DNA, and ROS; similarities with age-related cataracts.",2010
+input,406,0.007716,21541328,Orally active multi-functional antioxidants delay cataract formation in streptozotocin (type 1) diabetic and gamma-irradiated rats.,2011
+input,407,0.007683,14558926,Severe Graves' ophthalmopathy after retrobulbar anesthesia for cataract extraction in a patient with mild stable thyroid eye disease.,2003
+input,408,0.00768,31282110,lncRNA H19 contributes to oxidative damage repair in the early age-related cataract by regulating miR-29a/TDG axis.,2019
+input,409,0.007667,23927022,Glutathione S-transferase omega-2 polymorphism Asn142Asp modifies the risk of age-related cataract in smokers and subjects exposed to ultraviolet irradiation.,2014
+input,410,0.007624,38360245,Cataract-related variant R114C increases βA3-crystallin susceptibility to environmental stresses by disrupting the protein senior structure.,2024
+input,411,0.00759,37148932,Cataract-causing variant Q70P damages structural stability of βB1-crystallin and increases its tendency to form insoluble aggregates.,2023
+input,412,0.007508,5481461,[Influence of irradiation dosage on latency time in rabbit cataract. Determination of relative biological efficacity of 14 MeV neutrons].,1970
+input,413,0.00749,23908569,Risk potentiality of frontline radiotherapy associated cataract in primary ocular adnexal mucosa-associated lymphoid tissue lymphoma.,2013
+input,414,0.007462,9439574,"Cat3vl and Cat3vao cataract mutations on mouse chromosome 10: phenotypic characterization, linkage studies and analysis of candidate genes.",1997
+input,415,0.00741,15486777,Effects of oral Ginkgo biloba supplementation on cataract formation and oxidative stress occurring in lenses of rats exposed to total cranium radiotherapy.,2004
+input,416,0.00741,29037024,Treatment outcome and risk analysis for cataract after radiotherapy of localized ocular adnexal mucosa-associated lymphoid tissue (MALT) lymphoma.,2017
+input,417,0.007307,32234236,The cataract-related S39C variant increases γS-crystallin sensitivity to environmental stress by destroying the intermolecular disulfide cross-links.,2020
+input,418,0.007216,4544403,[Investigations on the latency period of galactose cataract of rats. Influence of x-irradiation and time of diet application with animals of different age (author's transl)].,1974
+input,419,0.007128,22072936,"Anti-UVC irradiation and metal chelation properties of 6-benzoyl-5,7-dihydroxy-4-phenyl-chromen-2-one: an implications for anti-cataract agent.",2011
+input,420,0.006693,33278449,Cataract-causing mutations L45P and Y46D promote γC-crystallin aggregation by disturbing hydrogen bonds network in the second Greek key motif.,2021
+input,421,0.006629,14194875,"[CHROMATOGRAPHIC EXAMINATION OF AMINO ACIDS, SUGAR AND CARBOXYLIC ACIDS IN THE AQUEOUS HUMOR OF THE HEALTHY EYE, AFTER ROENTGEN IRRADIATION AND IN TRAUMATIC CATARACT IN RABBITS].",1964
+input,422,0.006394,37466812,"Modified Technique of Setting Capsulotomy Thickness in Reducing Capsulotomy-Related Complications During Femtosecond Laser-Assisted Cataract Surgery: A Prospective, Comparative Cohort Study.",2023
+input,423,0.0,10943964,Cataracts after autologous bone marrow transplantation in children.,2000
+input,424,0.0,112646,Incidence of cataracts in rhesus monkeys treated with whole-body irradiation.,1979
+input,425,0.0,1131350,Laser-phakopuncture in the treatment of soft cataracts.,1975
+input,426,0.0,11537034,Late cataractogenesis in primates and lagomorphs after exposure to particulate radiations.,1992
+input,427,0.0,12035517,[Potentiation of the cataractogenic effect of light by dimethylsulfoxide and adrenaline].,2001
+input,428,0.0,12243552,Evaluation of fractionated total body irradiation and dose rate on cataractogenesis in bone marrow transplantation.,2002
+input,429,0.0,12607815,Glycated proteins can enhance photooxidative stress in aged and diabetic lenses.,2002
+input,430,0.0,16193392,Growth retardation and bilateral cataracts followed by anaplastic meningioma 23 years after high-dose cranial and whole-body irradiation for acute lymphoblastic leukemia: case report and review of the literature.,2005
+input,431,0.0,16434844,Histopathological changes of testes and eyes by neutron irradiation with boron compounds in mice.,2006
+input,432,0.0,16814067,Active oxygen processing for acrylic intraocular lenses to prevent posterior capsule opacification.,2006
+input,433,0.0,16896921,Evaluation of advanced glycation end-products in diabetic and inherited canine cataracts.,2007
+input,434,0.0,17390731,Cataracts among Chernobyl clean-up workers: implications regarding permissible eye exposures.,2007
+input,435,0.0,17900232,Induction of ultraviolet cataracts in vitro: prevention by pyruvate.,2007
+input,436,0.0,2000454,"Relative cataractogenic effects of X rays, fission-spectrum neutrons, and 56Fe particles: a comparison with mitotic effects.",1991
+input,437,0.0,21139685,The effect of phosphorylated Akt inhibition on posterior capsule opacification in an ex vivo canine model.,2010
+input,438,0.0,23935827,Elevated frequency of cataracts in birds from chernobyl.,2013
+input,439,0.0,25196478,Intermediate frequency magnetic field generated by a wireless power transmission device does not cause genotoxicity in vitro.,2014
+input,440,0.0,25951169,New mutation in the mouse Xpd/Ercc2 gene leads to recessive cataracts.,2015
+input,441,0.0,27855397,Inhibition of Cartilage Acidic Protein 1 Reduces Ultraviolet B Irradiation Induced-Apoptosis through P38 Mitogen-Activated Protein Kinase and Jun Amino-Terminal Kinase Pathways.,2016
+input,442,0.0,28454743,Amyloid β-Sheet Secondary Structure Identified in UV-Induced Cataracts of Porcine Lenses using 2D IR Spectroscopy.,2017
+input,443,0.0,3016792,[Evaluation of the cataractogenic effect of 9 GeV protons].,1986
+input,444,0.0,30636603,"Altered Expression Patterns of the Sumoylation Enzymes E1, E2 and E3 Are Associated with Glucose Oxidase- and UVA-Induced Cataractogenesis.",2018
+input,445,0.0,30844644,TRIM69 inhibits cataractogenesis by negatively regulating p53.,2019
+input,446,0.0,32838966,Down-regulation of CRTAC1 attenuates UVB-induced pyroptosis in HLECs through inhibiting ROS production.,2020
+input,447,0.0,34768525,High Incidence of Cataracts in the Follow-Up of Patients Undergoing Percutaneous Coronary Intervention for Chronic Coronary Total Occlusion.,2021
+input,448,0.0,34967856,Mitotic Activation Around Wound Edges and Epithelialization Repair in UVB-Induced Capsular Cataracts.,2021
+input,449,0.0,3588763,A histological study on the cataractogenic effects of heavy charged particles.,1987
+input,450,0.0,36600895,"""NIR-triggered ROS storage"" photodynamic intraocular implant for high-efficient and safe posterior capsular opacification prevention.",2022
+input,451,0.0,3859324,Cataracts in childhood leukaemia.,1985
+input,452,0.0,3867084,Some perspectives on cataractogenesis from heavy charged particles.,1985
+input,453,0.0,39084439,Truncation mutations of CRYGD gene in congenital cataracts cause protein aggregation by disrupting the structural stability of γD-crystallin.,2024
+input,454,0.0,39690481,SMP30 Alleviates Oxidative Stress and Regulates Ca(2+)-ATPase Activity in UVR-B-Induced Cataracts in Rats.,2025
+input,455,0.0,39697884,Biocompatibility of light responsive materials prepared for accommodative intraocular lenses manufacturing.,2024
+input,456,0.0,3978069,Possible cataractogenic effect of radionuclides deposited within the eye from the blood stream.,1985
+input,457,0.0,434085,Anterior polar cataracts associated with bilateral retinoblastoma.,1979
+input,458,0.0,6378850,Cataracts after total body irradiation and marrow transplantation: a sparing effect of dose fractionation.,1984
+input,459,0.0,6493032,"Dystrophic calcification, cataracts, and enamel hypoplasia due to long-standing, privational vitamin D deficiency.",1984
+input,460,0.0,6978307,Effects of heavy ions on rabbit tissues: cataractogenesis.,1982
+input,461,0.0,7217627,[Ophthalmological use of pulsated Neodymium Yag lasers. Preoperative aperture of lenses previous setting in of artificial lenses and opening of secondary cataracts behind implants (author's transl)].,1981
+input,462,0.0,7307535,Cataractogenesis in the X-irradiated rabbit eye.,1981
+input,463,0.0,7634990,A review of the evidence that ultraviolet irradiation is a risk factor in cataractogenesis.,1994
+input,464,0.0,7634992,UV-mediated cataractogenesis: a radical perspective.,1994
+input,465,0.0,7790252,Cataracts after bone marrow transplantation: long-term follow-up of adults treated with fractionated total body irradiation.,1995
+input,466,0.0,8241982,Incidence of cataracts after single fraction total body irradiation: the role of steroids and graft versus host disease.,1993
+input,467,0.0,8330992,Cataractogenesis after Cobalt-60 eye plaque radiotherapy.,1993
+input,468,0.0,8641927,Cataractogenesis after total body irradiation.,1996
+input,469,0.0,904285,[Cataractogenic effect of protons with energies of 25 and 50 MeV].,1977
+input,470,0.0,9312319,[Endogenous porphyrins for photodynamic therapy of cataracts in vitro].,1997
+input,471,0.0,9635717,Cataracts after total body irradiation and bone marrow transplantation in patients with acute leukemia in complete remission: a study of the European Group for Blood and Marrow Transplantation.,1998
+cellular,1,0.501877,28746371,Ionizing radiation response of primary normal human lens epithelial cells.,2017
+cellular,2,0.452251,4896381,[Ionizing radiation cataract].,1969
+cellular,3,0.392153,13215755,Ionizing radiation cataracts.,1954
+cellular,4,0.355978,38802452,The impact of dose rate on responses of human lens epithelial cells to ionizing irradiation.,2024
+cellular,5,0.348971,29235993,Raman micro-spectroscopy analysis of human lens epithelial cells exposed to a low-dose-range of ionizing radiation.,2018
+cellular,6,0.336748,18234258,Phototoxicity and cytotoxicity of fullerol in human lens epithelial cells.,2008
+cellular,7,0.323718,33984857,Lens Epithelial Cell Proliferation in Response to Ionizing Radiation.,2022
+cellular,8,0.304954,35592532,Ferulic Acid Protects Human Lens Epithelial Cells against Ionizing Radiation-Induced Oxidative Damage by Activating Nrf2/HO-1 Signal Pathway.,2022
+cellular,9,0.292053,10900425,Ionizing radiation-induced death in bovine lens epithelial cells: mechanisms and influence of irradiation dose rate.,2000
+cellular,10,0.291335,23453985,Hypericin-mediated photooxidative damage of α-crystallin in human lens epithelial cells.,2013
+cellular,11,0.291109,12717744,Ultraviolet radiation modulates nuclear factor kappa B activation in human lens epithelial cells.,2003
+cellular,12,0.287034,32236567,Protective effects of calbindin‑D28K on the UVB radiation‑induced apoptosis of human lens epithelial cells.,2020
+cellular,13,0.286413,10342377,DNA repair and survival in human lens epithelial cells with extended lifespan.,1999
+cellular,14,0.282758,38289679,Phenotypic and transcriptional changes in lens epithelial cells following acute and fractionated ionizing radiation exposure.,2024
+cellular,15,0.278132,18784447,Protective effects of epigallocatechin gallate after UV irradiation of cultured human lens epithelial cells.,2008
+cellular,16,0.27534,12882796,The effect of up- and downregulation of MnSOD enzyme on oxidative stress in human lens epithelial cells.,2003
+cellular,17,0.271715,29667481,Effects of ionizing radiation on telomere length and telomerase activity in cultured human lens epithelium cells.,2019
+cellular,18,0.266219,11857775,Selective induction of mitogen-activated protein kinases in human lens epithelial cells by ultraviolet radiation.,2002
+cellular,19,0.26391,30395761,The use of in vitro transcriptional data to identify thresholds of effects in a human lens epithelial cell-line exposed to ionizing radiation.,2019
+cellular,20,0.257159,37188435,Low-dose ionizing radiation: Effects on the proliferation and migration of lens epithelial cells via activation of the Wnt/β-catenin pathway.,2023
+cellular,21,0.254838,15938814,[The effect of UV-irradiation on telomerase activity and other stress-related proteins in human lens epithelial cells].,2005
+cellular,22,0.254419,29141388,[Effects of SMP-30 overexpression on apoptosis of human lens epithelial cells induced by ultraviolet B irradiation].,2017
+cellular,23,0.251945,41369736,TRIM69 alleviates ultraviolet B irradiation-induced ferroptosis by regulating p53 in human lens epithelial cells.,2026
+cellular,24,0.249563,29431545,Oxidative and nitrative stress-related changes in human lens epithelial cells following exposure to X-rays.,2018
+cellular,25,0.245393,34624334,Short-wavelength blue light contributes to the pyroptosis of human lens epithelial cells (hLECs).,2021
+cellular,26,0.238933,30343544,[IONIZING RADIATION AND THE RISK FOR CATARACT AND LENS OPACITIES].,2018
+cellular,27,0.238645,21245963,Ultraviolet B-induced expression of amphiregulin and growth differentiation factor 15 in human lens epithelial cells.,2011
+cellular,28,0.234749,31999475,NF-κB/Cartilage Acidic Protein 1 Promotes Ultraviolet B Irradiation-Induced Apoptosis of Human Lens Epithelial Cells.,2020
+cellular,29,0.234557,17415965,[DNA damage and repair induced by acute exposure of microwave from mobile phone on cultured human lens epithelial cells].,2006
+cellular,30,0.232223,34324666,Early Responses to Low-Dose Ionizing Radiation in Cellular Lens Epithelial Models.,2022
+cellular,31,0.228829,25059545,UVB irradiation enhances TiO2 nanoparticle-induced disruption of calcium homeostasis in human lens epithelial cells.,2014
+cellular,32,0.227791,3068822,Cataracts induced by microwave and ionizing radiation.,1988
+cellular,33,0.224619,16978512,[Effect of acute exposure to microwave from mobile phone on DNA damage and repair of cultured human lens epithelial cells in vitro].,2006
+cellular,34,0.224081,24060544,Zinc oxide nanoparticles inhibit Ca2+-ATPase expression in human lens epithelial cells under UVB irradiation.,2013
+cellular,35,0.216656,11992383,Lens epithelial cell protection by aminothiol WR-1065 and anetholedithiolethione from ionizing radiation.,2001
+cellular,36,0.215247,15570017,Xanthophylls and alpha-tocopherol decrease UVB-induced lipid peroxidation and stress signaling in human lens epithelial cells.,2004
+cellular,37,0.211907,2095321,Effect of ultraviolet-B radiation on protein synthesis in cultured lens epithelial cells.,1990
+cellular,38,0.210937,28632030,Ultraviolet B Radiation Stimulates the Interaction between Nuclear Factor of Activated T Cells 5 (NFAT5) and Nuclear Factor-Kappa B (NF-κB) in Human Lens Epithelial Cells.,2017
+cellular,39,0.204986,15811753,Cellular death mediated by nuclear factor kappa B (NF-kappaB) translocation in cultured human lens epithelial cells after ultraviolet-B irradiation.,2005
+cellular,40,0.204443,17011595,Effects of 1.8 GHz radiofrequency field on DNA damage and expression of heat shock protein 70 in human lens epithelial cells.,2006
+cellular,41,0.202034,23321930,Are mouse lens epithelial cells more sensitive to γ-irradiation than lymphocytes?,2013
+cellular,42,0.201533,30717701,Evaluation of the antioxidant effects of different histone deacetylase inhibitors (HDACis) on human lens epithelial cells (HLECs) after UVB exposure.,2019
+cellular,43,0.199509,15552534,[Occupational exposure to ionizing radiation and the occurrence of cataract].,2004
+cellular,44,0.199052,33164603,In vitro exposure of human lens epithelial cells to X-rays at varied dose-rates leads to protein-level changes relevant to cataractogenesis.,2021
+cellular,45,0.198993,23817774,UVB irradiation-induced dysregulation of plasma membrane calcium ATPase1 and intracellular calcium homeostasis in human lens epithelial cells.,2013
+cellular,46,0.198808,19281132,Difference in phototoxicity of cyclodextrin complexed fullerene [(gamma-CyD)2/C60] and its aggregated derivatives toward human lens epithelial cells.,2009
+cellular,47,0.198232,40449868,Inhibiting effect of LIPUS on epithelial-mesenchymal transition in lens epithelial cells.,2025
+cellular,48,0.198048,17386139,[UV-induced DNA damage and protective effects of antioxidants on DNA damage in human lens epithelial cells studied with comet assay].,2006
+cellular,49,0.196145,15644493,The xenobiotic-metabolizing enzymes arylamine N-acetyltransferases in human lens epithelial cells: inactivation by cellular oxidants and UVB-induced oxidative stress.,2005
+cellular,50,0.191349,3666064,Recovery of rat lens epithelial cells after total or partial X-irradiation.,1987
+cellular,51,0.191046,8221906,Near-UV radiation disrupts filamentous actin in lens epithelial cells.,1993
+cellular,52,0.190434,9028105,[DNA damage and the mechanism following UV-B irradiation in lens epithelial cells].,1997
+cellular,53,0.190142,40980982,Action Spectrum of Visible Light for Human Lens Epithelial Cell Migration In Vitro.,2025
+cellular,54,0.189699,32305986,Up-Regulation of GATA4 Regulates Human Lens Epithelial Cell Function in Age-Related Cataract.,2020
+cellular,55,0.18895,24840866,Ionizing irradiation not only inactivates clonogenic potential in primary normal human diploid lens epithelial cells but also stimulates cell proliferation in a subset of this population.,2014
+cellular,56,0.185913,4036251,[Aging of lens epithelial cells and their possible effect on lens opacity (senile cataract)].,1985
+cellular,57,0.184174,25789258,Ionizing radiation-induced cataract in interventional cardiology staff.,2015
+cellular,58,0.183992,21175345,Age and hormonal status as determinants of cataractogenesis induced by ionizing radiation. I. Densely ionizing (high-LET) radiation.,2011
+cellular,59,0.182986,2091898,Ultraviolet light induced DNA damage and repair in bovine lens epithelial cells.,1990
+cellular,60,0.181494,30718229,Ultraviolet B-induced Otx2 expression in lens epithelial cells promotes epithelial-mesenchymal transition.,2019
+cellular,61,0.17636,16939468,Ultraviolet irradiation up-regulates telomerase transcription and activity in lens epithelial cells.,2006
+cellular,62,0.174715,20374575,Coenzyme Q10 prevents human lens epithelial cells from light-induced apoptotic cell death by reducing oxidative stress and stabilizing BAX / Bcl-2 ratio.,2010
+cellular,63,0.174366,22880623,Age and hormonal status as determinants of cataractogenesis induced by ionizing radiation. II. Sparsely ionizing (low-LET) radiation.,2012
+cellular,64,0.174067,33652474,Radiation-induced DNA Damage and Repair in Lens Epithelial Cells of both Ptch1(+/-) and Ercc2(+/-) Mutated Mice.,2022
+cellular,65,0.173734,30186472,Effects of UV on apoptotic factors in lens epithelial cells of an animal model.,2018
+cellular,66,0.172347,33357724,Ganoderic acid A protects lens epithelial cells from UVB irradiation and delays lens opacity.,2020
+cellular,67,0.172037,35049738,"Radiation-Induced Alterations in Proliferation, Migration, and Adhesion in Lens Epithelial Cells and Implications for Cataract Development.",2022
+cellular,68,0.170512,33376855,Comprehensive Profiling of Proteome and Ubiquitome Changes in Human Lens Epithelial Cell Line after Ultraviolet-B Irradiation.,2020
+cellular,69,0.167522,25207034,The Protective Effect of Curcumin on Ionizing Radiation-induced Cataractogenesis in Rats.,2012
+cellular,70,0.165708,10333767,Ultraviolet irradiation (UVB) interrupts calcium cell signaling in lens epithelial cells.,1999
+cellular,71,0.165271,21270970,"In vitro ultraviolet-induced damage in human corneal, lens, and retinal pigment epithelial cells.",2011
+cellular,72,0.164025,40951443,SMP30 Attenuates Lens Epithelial Cells Pyroptosis of Cataract via the Downregulation of p-STAT3.,2025
+cellular,73,0.163296,35039875,Epigallocatechin gallate enhances human lens epithelial cell survival after UVB irradiation via the mitochondrial signaling pathway.,2022
+cellular,74,0.161607,11025644,Particle irradiation induces FGF2 expression in normal human lens cells.,2000
+cellular,75,0.161482,16044219,[The influence of ionizing radiation on the development of posterior capsule opacification in vitro].,2005
+cellular,76,0.161158,11095913,Morphological observation on cell death and phagocytosis induced by ultraviolet irradiation in a cultured human lens epithelial cell line.,2000
+cellular,77,0.157715,39756815,Down-regulation of E2F1 attenuates UVB-induced human lens epithelial cell oxidative stress and pyroptosis through inhibiting NLRP3.,2025
+cellular,78,0.157001,40226868,In Vivo Dose-Response Effect of 300 nm UV Radiation on the Ocular Lens Epithelial Cells Count.,2025
+cellular,79,0.155703,16915402,The effect of L-carnitine in the prevention of ionizing radiation-induced cataracts: a rat model.,2007
+cellular,80,0.150852,17531698,Low-intensity ultraviolet A irradiation of the lens capsule to remove lens epithelial cells during cataract surgery. Effectiveness and safety.,2007
+cellular,81,0.150566,38158484,NDRG2 Promotes Lens Epithelial Cells Senescence via NLRP3/Caspase1-Mediated Pyroptosis.,2024
+cellular,82,0.150547,3375443,Recovery of murine lens epithelial cells from single and fractionated doses of X rays and neutrons.,1988
+cellular,83,0.149993,35334159,SYVN1-mediated ubiquitination and degradation of MSH3 promotes the apoptosis of lens epithelial cells.,2022
+cellular,84,0.149117,31442279,A biologically based mathematical model for spontaneous and ionizing radiation cataractogenesis.,2019
+cellular,85,0.148646,1436982,X-ray induced DNA strand break induction and rejoining in cultured bovine lens epithelial cells.,1992
+cellular,86,0.148453,36173547,miR-125a-3p regulates apoptosis by suppressing TMBIM4 in lens epithelial cells.,2023
+cellular,87,0.147095,33487044,Epigallocatechin gallate protects the human lens epithelial cell survival against UVB irradiation through AIF/endo G signalling pathways in vitro.,2021
+cellular,88,0.145783,12971414,Induction and repair of DNA strand breaks in bovine lens epithelial cells after high LET irradiation.,2003
+cellular,89,0.145605,9134319,Comparative response to UV irradiation of cytoskeletal elements in rabbit and skate lens epithelial cells.,1997
+cellular,90,0.145336,25924630,"Nonlinear ionizing radiation-induced changes in eye lens cell proliferation, cyclin D1 expression and lens shape.",2015
+cellular,91,0.143524,19578788,UVB radiation induces human lens epithelial cell migration via NADPH oxidase-mediated generation of reactive oxygen species and up-regulation of matrix metalloproteinases.,2009
+cellular,92,0.14347,33303795,DNA damage in lens epithelial cells exposed to occupationally-relevant X-ray doses and role in cataract formation.,2020
+cellular,93,0.142854,39117137,The role of the SIRT1/NF-κB/NLRP3 pathway in the pyroptosis of lens epithelial cells under shortwave blue light radiation.,2024
+cellular,94,0.142184,12826669,Hyperproliferation and p53 status of lens epithelial cells derived from alphaB-crystallin knockout mice.,2003
+cellular,95,0.141862,15051481,The effects of sub-solar levels of UV-A and UV-B on rabbit corneal and lens epithelial cells.,2004
+cellular,96,0.141591,25687882,Role of carcinogenesis related mechanisms in cataractogenesis and its implications for ionizing radiation cataractogenesis.,2015
+cellular,97,0.140251,31097153,Cataractogenic load - A concept to study the contribution of ionizing radiation to accelerated aging in the eye lens.,2019
+cellular,98,0.139189,11431434,Overexpression of H- and L-ferritin subunits in lens epithelial cells: Fe metabolism and cellular response to UVB irradiation.,2001
+cellular,99,0.137497,27706730,Cytogenetic evaluation of cataract patients occupationally exposed to ionizing radiation in northeast China.,2016
+cellular,100,0.134316,32869764,Risk of cataract in health care workers exposed to ionizing radiation: a systematic review.,2020
+cellular,101,0.132321,39804629,Targeted Activation of OGG1 Inhibits Paraptosis in Lens Epithelial Cells of Early Age-Related Cortical Cataract.,2025
+cellular,102,0.130202,33464160,Posterior subcapsular cataracts are a late effect after acute exposure to 0.5 Gy ionizing radiation in mice.,2021
+cellular,103,0.130111,36727354,In vitro assessment of the severity of deoxyribonucleic acid damage in different types of cataracts directly in lens epithelial cells.,2023
+cellular,104,0.129598,7253715,"Evolution of the distribution, proliferation and ultraviolet repair capacity of rat lens epithelial cells as a function of maturation and aging.",1981
+cellular,105,0.128975,38042221,Glycine recalibrates iron homeostasis of lens epithelial cells by blocking lysosome-dependent ferritin degradation.,2024
+cellular,106,0.128512,3496288,Heavy ion effects on cellular DNA: strand break induction and repair in cultured diploid lens epithelial cells.,1987
+cellular,107,0.125137,33508783,CircMRE11A_013 binds to UBXN1 and integrates ATM activation enhancing lens epithelial cells senescence in age-related cataract.,2021
+cellular,108,0.124363,27919334,Ionizing radiation induced cataracts: Recent biological and mechanistic developments and perspectives for future research.,2016
+cellular,109,0.123033,35047350,Effect of nano-selenium loaded with lycium barbarum polysaccharide on the proliferation of lens epithelial cells after UVB damage in vitro.,2022
+cellular,110,0.122867,3872820,[Immunologic characteristics of cataracts in persons having occupational contacts with sources of ionizing radiation].,1985
+cellular,111,0.122677,41347801,HMGB1 mediates low-dose ionizing radiation-induced Wnt/β-catenin activation in SRA01/04 cells: Mechanistic clues to early cataractogenesis.,2026
+cellular,112,0.121987,16187763,"Effects of iron ions, protons and X rays on human lens cell differentiation.",2005
+cellular,113,0.119308,27820653,LETTER-TO-THE-EDITOR Cytogenetic evaluation of cataract patients occupationally exposed to ionizing radiation in northeast China.,2016
+cellular,114,0.117574,21283534,Carteolol hydrochloride suppresses the generation of reactive oxygen species and rescues cell death after ultraviolet irradiation of cultured lens epithelial cells.,2010
+cellular,115,0.116074,12733656,"The effect of UVB irradiation on ferritin subunit synthesis, ferritin assembly and Fe metabolism in cultured canine lens epithelial cells.",2003
+cellular,116,0.115124,8550317,Enhanced prostaglandin synthesis after ultraviolet-B exposure modulates DNA synthesis of lens epithelial cells and lowers intraocular pressure in vivo.,1996
+cellular,117,0.114911,30306422,Risk of various types of cataracts in a cohort of Mayak workers following chronic occupational exposure to ionizing radiation.,2018
+cellular,118,0.114244,23807741,Occupational exposure to low doses of ionizing radiation and cataract development: a systematic literature review and perspectives on future studies.,2013
+cellular,119,0.114024,30879144,Risk of cataract removal surgery in Mayak PA workers occupationally exposed to ionizing radiation over prolonged periods.,2019
+cellular,120,0.112649,32897800,"Etiology of posterior subcapsular cataracts based on a review of risk factors including aging, diabetes, and ionizing radiation.",2020
+cellular,121,0.110882,29327260,Lifetime study in mice after acute low-dose ionizing radiation: a multifactorial study with special focus on cataract risk.,2018
+cellular,122,0.110573,18664497,Risk of cataract after exposure to low doses of ionizing radiation: a 20-year prospective cohort study among US radiologic technologists.,2008
+cellular,123,0.10785,10359347,Effects of UV-A radiation on lens epithelial NaK-ATPase in organ culture.,1999
+cellular,124,0.106922,13730577,[Studies on the changes of the ultra structure in epithelial cells of lens and ciliary body at experimental beta irradiation cataract].,1961
+cellular,125,0.103917,12539596,Expression of P53 during lens epithelial cell apoptosis induced by ultraviolet.,2001
+cellular,126,0.102702,37626928,The Radiobiological Characterization of Human and Porcine Lens Cells Suggests the Importance of the ATM Kinase in Radiation-Induced Cataractogenesis.,2023
+cellular,127,0.098003,39967394,Occupational Exposure to Low Dose Ionizing Radiation and the Incidence of Surgically Removed Cataracts and Glaucoma in a Cohort of Ontario Nuclear Power Plant Workers.,2025
+cellular,128,0.094433,34652259,Circular RNA erythrocyte membrane protein band 4.1 assuages ultraviolet irradiation-induced apoptosis of lens epithelial cells by stimulating 5'-bisphosphate nucleotidase 1 in a miR-24-3p-dependent manner.,2021
+cellular,129,0.092367,8720900,Lens epithelial cell apoptosis is an early event in the development of UVB-induced cataract.,1996
+cellular,130,0.089281,24798334,UVA light-excited kynurenines oxidize ascorbate and modify lens proteins through the formation of advanced glycation end products: implications for human lens aging and cataract formation.,2014
+cellular,131,0.083243,8112984,Modulation of lens epithelial cell proliferation by enhanced prostaglandin synthesis after UVB exposure.,1994
+cellular,132,0.076653,8478231,Radiation dose to the lens and cataract formation.,1993
+cellular,133,0.076456,25312242,MicroRNA-125b inhibits lens epithelial cell apoptosis by targeting p53 in age-related cataract.,2014
+cellular,134,0.074328,2703312,In vitro inhibition of lens epithelial cell growth by continuous wave Nd:YAG laser.,1989
+cellular,135,0.071371,6979729,Radiation cataractogenesis in the amphibian lens.,1982
+cellular,136,0.070709,9813033,The molecular chaperone alphaA-crystallin enhances lens epithelial cell growth and resistance to UVA stress.,1998
+cellular,137,0.068293,28392351,TUG1 promotes lens epithelial cell apoptosis by regulating miR-421/caspase-3 axis in age-related cataract.,2017
+cellular,138,0.06592,10872925,Ultraviolet radiation and cataract.,2000
+cellular,139,0.064679,7924406,Degradation of native and oxidized beta- and gamma-crystallin using bovine lens epithelial cell and rabbit reticulocyte extracts.,1994
+cellular,140,0.062789,6980428,The lens epithelium and radiation cataract. III. The influence of age on the nuclear fragmentation of the meridional row cells following X irradiation.,1982
+cellular,141,0.062514,11172965,Low-dose-rate ionizing irradiation for inhibition of secondary cataract formation.,2001
+cellular,142,0.058317,938288,Lens epithelium and radiation cataract. I. Preliminary studies.,1976
+cellular,143,0.054817,19522371,Radiation health: mechanisms of radiation-induced cataracts in astronauts.,2009
+cellular,144,0.053021,27179410,MicroRNA let-7b induces lens epithelial cell apoptosis by targeting leucine-rich repeat containing G protein-coupled receptor 4 (Lgr4) in age-related cataract.,2016
+cellular,145,0.050748,1585540,[Formation of radiation and involution cataracts in man exposed to radiation].,1992
+cellular,146,0.048472,33045089,The Protective Effect of Estrogen Against Radiation Cataractogenesis is Dependent Upon the Type of Radiation.,2020
+cellular,147,0.048273,34065666,UV Effect on Human Anterior Lens Capsule Macro-Molecular Composition Studied by Synchrotron-Based FTIR Micro-Spectroscopy.,2021
+cellular,148,0.048151,30537543,Lens Dose-Response Prediction Modeling and Cataract Incidence in Patients With Retinoblastoma After Lens-Sparing or Whole-Eye Radiation Therapy.,2019
+cellular,149,0.047657,19517034,Non-thermal electromagnetic radiation damage to lens epithelium.,2008
+cellular,150,0.046729,22879736,Phase contrast microscopy of living cells within the whole lens: spatial correlations and morphological dynamics.,2012
+cellular,151,0.045876,5428968,[Delayed effect of irradiation of baby mice with gamma radiation. I. Radiation cataract].,1970
+cellular,152,0.044165,19998718,Metabolic changes during cataract formation by ultraviolet radiation in the incubated rabbit lens.,2009
+cellular,153,0.044161,28707381,Radiation-associated lens changes in the cardiac catheterization laboratory: Results from the IC-CATARACT (CATaracts Attributed to RAdiation in the CaTh lab) study.,2018
+cellular,154,0.043415,3956604,Morphological and cell volume changes in the rat lens during the formation of radiation cataracts.,1986
+cellular,155,0.042196,2080428,Radiation cataractogenesis induced by neutron or gamma irradiation in the rat lens is reduced by vitamin E.,1990
+cellular,156,0.041757,20825640,Occupational cataracts and lens opacities in interventional cardiology (O'CLOC study): are X-Rays involved? Radiation-induced cataracts and lens opacities.,2010
+cellular,157,0.039584,13091536,Experimental radiation cataract. III. Further experimental studies on X-ray and neutron irradiation of the lens.,1953
+cellular,158,0.038974,31222558,Lens Identification to Prevent Radiation-Induced Cataracts Using Convolutional Neural Networks.,2019
+cellular,159,0.038971,6634051,Scanning electron microscopic analysis of radiation cataracts in rat lenses. I. X-radiation cataractogenesis as a function of dose.,1983
+cellular,160,0.038711,8311772,Anterior segment complications after helium ion radiation therapy for uveal melanoma. Radiation cataract.,1994
+cellular,161,0.037867,1893134,[Increase of accessibility of murine lens protein fluorophores to water in the development of radiation-induced cataract].,1991
+cellular,162,0.037613,25452120,The Patched 1 tumor-suppressor gene protects the mouse lens from spontaneous and radiation-induced cataract.,2015
+cellular,163,0.037592,13579233,Radiation dose to the lens in treatment of tumors of the eye and adjacent structures: possibilities of cataract formation.,1958
+cellular,164,0.037527,33732307,Effects of neutron radiation on Nrf2-regulated antioxidant defense systems in rat lens.,2021
+cellular,165,0.037365,32858158,Human cataractous lenses contain cross-links produced by crystallin-derived tryptophanyl and tyrosyl radicals.,2020
+cellular,166,0.037356,16392957,Effect of estrogen on radiation-induced cataractogenesis.,2006
+cellular,167,0.037261,26991007,Aggregation of Trp > Glu point mutants of human gamma-D crystallin provides a model for hereditary or UV-induced cataract.,2016
+cellular,168,0.037025,24964170,The radioprotective effect of Nigella sativa on nitrosative stress in lens tissue in radiation-induced cataract in rat.,2015
+cellular,169,0.036491,6123181,The lens epithelium and radiation cataract. IV. Ultrastructural studies of interphase death in the meridional rows.,1982
+cellular,170,0.035941,9215051,A clinical study of radiation cataract formation in adult life following gamma irradiation of the lens in early childhood.,1997
+cellular,171,0.035757,19580515,Effect of gender on radiation-induced cataractogenesis.,2009
+cellular,172,0.035433,7968568,"Estimates of the radiation-induced mutation frequencies to recessive visible, dominant cataract and enzyme-activity alleles in germ cells of AKR, BALB/c, DBA/2 and (102xC3H)F1 mice.",1994
+cellular,173,0.035331,12136284,Radiation-induced cataract in astronauts and cosmonauts.,2002
+cellular,174,0.035298,33984859,Radiation-Induced Lens Opacity and Cataractogenesis: A Lifetime Study Using Mice of Varying Genetic Backgrounds.,2022
+cellular,175,0.03487,19138041,Estrogen protects against radiation-induced cataractogenesis.,2008
+cellular,176,0.034747,15336502,"Human alphaA- and alphaB-crystallins prevent UVA-induced apoptosis through regulation of PKCalpha, RAF/MEK/ERK and AKT signaling pathways.",2004
+cellular,177,0.034747,15669141,"Human alphaA- and alphaB-crystallins prevent UVA-induced apoptosis through regulation of PKCalpha, RAF/MEK/ERK and AKT signaling pathways.",2004
+cellular,178,0.034107,8880954,Use of subjective and nonsubjective methodologies to evaluate lens radiation damage in exposed populations--an overview.,1996
+cellular,179,0.033547,14556319,"Sequential effects of ultraviolet radiation on the histomorphology, cell density and antioxidative status of the lens epithelium--an in vivo study.",2003
+cellular,180,0.033277,28253201,A multiple methods approach: radiation associated cataracts and occupational radiation safety practices in interventionalists in South Africa.,2017
+cellular,181,0.032653,37991619,Association of nuclear cataract prevalence with UV radiation and heat load in lens of older people -five city study.,2023
+cellular,182,0.032098,6568982,Cataracts and photochemical damage in the lens.,1984
+cellular,183,0.031859,19580502,Radiation cataractogenesis: a review of recent studies.,2009
+cellular,184,0.03181,14634019,2-ammonio-6-(3-oxidopyridinium-1-yl)hexanoate (OP-lysine) is a newly identified advanced glycation end product in cataractous and aged human lenses.,2004
+cellular,185,0.031801,10078648,The effect of verapamil in the prevention of radiation-induced cataract.,1999
+cellular,186,0.031429,26489128,[Triggering factors and pathogenesis of radiation cataract].,2015
+cellular,187,0.031376,2784389,Stationary radiation cataracts: an animal model.,1989
+cellular,188,0.031338,22078820,[The occupational radiation-induced cataract in five industrial radiographers].,2012
+cellular,189,0.031191,15988147,Radioprotective effects of melatonin on radiation-induced cataract.,2005
+cellular,190,0.030926,7997522,Inhibition of radiation cataractogenesis by WR-77913.,1995
+cellular,191,0.030276,27919335,Cataractogenesis following high-LET radiation exposure.,2016
+cellular,192,0.029253,8725056,In vitro UVB irradiation of bovine crystalline lens causes cell damage and reduction in leucine aminopeptidase activity in lens epithelium.,1996
+cellular,193,0.029134,19601402,Risk of occupational radiation-induced cataract in medical workers.,2009
+cellular,194,0.028988,20726724,Radiation cataract risk in interventional cardiology personnel.,2010
+cellular,195,0.028672,6289940,"[Crystalline lens ""tumor immunity""].",1982
+cellular,196,0.028448,12657602,Impact of age and sex in ultraviolet radiation cataract in the rat.,2003
+cellular,197,0.028098,11542748,Cataractogenesis from high-LET radiation and the Casarett model.,1983
+cellular,198,0.027616,979041,[Aging of the lens and cataract (author's transl)].,1976
+cellular,199,0.026684,9196392,Effects of UV-B radiation on a hereditary suture cataract in mice.,1997
+cellular,200,0.026338,39220446,Ferroptosis: a new perspective on the pathogenesis of radiation-induced cataracts.,2024
+cellular,201,0.026149,23319254,[Radiation dose and cataract surgery incidence in survivors of the atomic bomb].,2013
+cellular,202,0.026136,11525197,"[Radiation-induced cataract: physiopathologic, radiobiologic and clinical aspects].",2001
+cellular,203,0.025639,24022010,UV-B-induced DNA damage and repair in the mouse lens.,2013
+cellular,204,0.025441,9492757,Lens epithelium: a primary target of UVB irradiation.,1994
+cellular,205,0.025365,6852139,Radiation cataract formation diminished by vitamin E in rat lenses in vitro.,1983
+cellular,206,0.025356,20288982,Cancer of the eyelid treated by radiation; with consideration of irradiation cataract.,1947
+cellular,207,0.025264,8317362,[A case of radiation cataract resulting from accidental irradiation of radioisotope].,1993
+cellular,208,0.025143,569963,Ultrastructural lens changes in X-ray induced cataract of the rat.,1978
+cellular,209,0.024506,20095851,Effects of estrogen and gender on cataractogenesis induced by high-LET radiation.,2010
+cellular,210,0.02442,9019906,[Immunological studies on cataracts under conditions of exposure to low-dose radiation].,1996
+cellular,211,0.024306,3959814,[Dose-effect relationship based on frequency of occurrence of radiation cataracts].,1986
+cellular,212,0.02413,37410087,"Electron, Photon, and Neutron Dose Conversion Coefficients of Lens and Non-Lens Tissues Using a Multi-Tissue Eye Model to Assess Risk of Cataracts and Retinitis.",2023
+cellular,213,0.02377,5587709,[On the problem of radiation cataract in beta irradiation of the anterior eye segment].,1967
+cellular,214,0.023604,9865182,[The characteristics of the clinical course in individual types of radiation-induced cataracts].,1998
+cellular,215,0.023439,15465651,Surfactant and UV-B-induced damage of the cultured bovine lens.,2004
+cellular,216,0.023407,9565041,Cataract surgery and intraocular lens implantation in patients with retinoblastoma.,1998
+cellular,217,0.023366,21353590,UV radiation may explain intercity difference for cataract in A-bomb survivors.,2011
+cellular,218,0.023235,8992503,Structural and functional changes in catalase induced by near-UV radiation.,1996
+cellular,219,0.023109,9509305,Location and severity of UVB irradiation damage in the rat lens.,1997
+cellular,220,0.02308,17474785,Dosimetry for a study of low-dose radiation cataracts among Chernobyl clean-up workers.,2007
+cellular,221,0.022933,19255148,Ovarian hormone modulation of radiation-induced cataractogenesis: dose-response studies.,2009
+cellular,222,0.022771,27541824,Nonlinear Radiation-Induced Cataract Using the Radiosensitive Ptch1(+/-) Mouse Model.,2016
+cellular,223,0.02254,29621062,Radiation-induced Cataracts in Children With Brain Tumors Receiving Craniospinal Irradiation.,2018
+cellular,224,0.022422,14487936,Ray cataract in the lens of the eye caused by wounding after x-irradiation.,1962
+cellular,225,0.022323,39208296,Comparison of dosimetric parameters for predicting radiation-induced cataract in paediatric patients.,2024
+cellular,226,0.022105,6965642,Hypophysectomy exerts a radioprotective effect on frog lens.,1980
+cellular,227,0.022023,37543314,Evaluation of cataract formation in fish exposed to environmental radiation at Chernobyl and Fukushima.,2023
+cellular,228,0.021905,22875798,"Radiation dose and cataract surgery incidence in atomic bomb survivors, 1986-2005.",2012
+cellular,229,0.021858,1325894,Mechanisms involved in cataract development following near-ultraviolet radiation of cultured lenses.,1992
+cellular,230,0.021665,27919333,Radiation and cataract risk: Impact of recent epidemiologic studies on ICRP judgments.,2016
+cellular,231,0.021569,38245354,Radiation cataract in Heterogeneous Stock mice after γ-ray or HZE ion exposure.,2024
+cellular,232,0.021337,17903036,Postoperative cataract cases among atomic bomb survivors: radiation dose response and threshold.,2007
+cellular,233,0.021232,24261552,"The role of age, sex and steroid sex hormones in radiation cataractogenesis.",2013
+cellular,234,0.021105,31841490,CLINICAL TYPES OF CATARACTS IN A LONG-TERM PERIOD AFTER ACUTE RADIATION SICKNESS.,2019
+cellular,235,0.021074,1762117,A review of forty-five years study of Hiroshima and Nagasaki atomic bomb survivors. Radiation cataract.,1991
+cellular,236,0.021043,18334943,Radiation cataracts: mechanisms involved in their long delayed occurrence but then rapid progression.,2008
+cellular,237,0.021012,3941031,Accelerated heavy particles and the lens II. Cytopathological changes.,1986
+cellular,238,0.020923,26163545,Protracted low-dose radiation exposure and cataract in a cohort of Chinese industry radiographers.,2015
+cellular,239,0.020511,26868620,Association of Radiation Dose to the Eyes With the Risk for Cataract After Nonretinoblastoma Solid Cancers in Childhood.,2016
+cellular,240,0.020444,11776988,Modulation of lens cell adhesion molecules by particle beams.,2001
+cellular,241,0.020198,31792080,Occupational radiation exposure and excess additive risk of cataract incidence in a cohort of US radiologic technologists.,2020
+cellular,242,0.020192,35917999,The role of oxygen and the Goldilocks range in the development of cataracts induced by space radiation in US astronauts.,2022
+cellular,243,0.019937,3699106,Effects of bendazac L-lysine salt on X-ray-induced cataract in the rabbit lens.,1986
+cellular,244,0.019911,25227496,Dose response for radiation cataractogenesis: a meta-regression of hematopoietic stem cell transplantation regimens.,2015
+cellular,245,0.019757,38195763,Exceeding radiation thresholds for cataract induction in diagnostic imaging: a paediatric case report.,2024
+cellular,246,0.019745,34826455,Cataract-causing mutation R48C increases γA-crystallin susceptibility to oxidative stress and ultraviolet radiation.,2022
+cellular,247,0.019684,22608271,Interventional cardiologists and risk of radiation-induced cataract: results of a French multicenter observational study.,2013
+cellular,248,0.019647,39456460,Exploring Angiotensin II and Oxidative Stress in Radiation-Induced Cataract Formation: Potential for Therapeutic Intervention.,2024
+cellular,249,0.01951,22994213,DNA damage in lens epithelium of cataract patients in vivo and ex vivo.,2013
+cellular,250,0.019025,2653453,[The fluorescence of mouse crystalline lenses at different stages of radiation cataract studied by synchronous scanning].,1989
+cellular,251,0.018998,38014578,"Assessment of Cataract Risk after Diagnostic Head CT Scan Radiation Exposure in Ontario, Canada.",2024
+cellular,252,0.018933,3338915,The potential for irradiation of the lens and cataract induction by incorporated alpha-emitting radionuclides.,1988
+cellular,253,0.018701,11723804,Photooxidation of lens proteins with xanthurenic acid: a putative chromophore for cataractogenesis.,2001
+cellular,254,0.018688,13984089,The regeneration of the contents of the lens capsules of rabbits after removal of cataracts induced by x-irradiation.,1962
+cellular,255,0.018682,2704794,Accelerated heavy particles and the lens. III. Cataract enhancement by dose fractionation.,1989
+cellular,256,0.01858,2622606,[A structural study of crystallins in the normal and cataractous crystalline lens by x-ray diffraction].,1989
+cellular,257,0.01842,32845990,Analysis of Cataract in Relationship to Occupational Radiation Dose Accounting for Dosimetric Uncertainties in a Cohort of U.S. Radiologic Technologists.,2020
+cellular,258,0.018197,10948406,[Probability of lens opacity and mature cataracts due to irradiation at various LET values].,2000
+cellular,259,0.018098,39150372,Lens Fragmentation with Picosecond Laser Pulses After Artificial Cataract Induction with Microwaves.,2024
+cellular,260,0.018087,27732059,Effect of Geranylgeranylacetone on Ultraviolet Radiation Type B-Induced Cataract in Heat-Shock Transcription Factor 1 Heterozygous Mouse.,2017
+cellular,261,0.017486,26814168,Fitness costs of increased cataract frequency and cumulative radiation dose in natural mammalian populations from Chernobyl.,2016
+cellular,262,0.017379,25860848,"The effects of Nigella sativa oil, thymoquinone, propolis, and caffeic acid phenethyl ester on radiation-induced cataract.",2016
+cellular,263,0.017262,10873989,Radiotherapy for age related macular degeneration causes transient lens transparency changes.,2000
+cellular,264,0.017188,16087845,Cosmic radiation increases the risk of nuclear cataract in airline pilots: a population-based case-control study.,2005
+cellular,265,0.017115,24858487,Timing of cisplatin administration for chemoradiotherapy in transgenic mice bearing lens tumors.,2014
+cellular,266,0.017097,41074164,Drug loaded cerium oxide nanozymes prevent radiation-Induced cataracts via suppressing the cGAS-STING pathway.,2025
+cellular,267,0.017016,37565958,"Retinopathy, Optic Neuropathy, and Cataract in Childhood Cancer Survivors Treated With Radiation Therapy: A PENTEC Comprehensive Review.",2024
+cellular,268,0.016848,32132563,"Effects of chronic low-dose radiation on cataract prevalence and characterization in wild boar (Sus scrofa) from Fukushima, Japan.",2020
+cellular,269,0.016832,35014443,Intraocular Lens with Mussel-Inspired Coating for Preventing Posterior Capsule Opacification via Photothermal Effect.,2021
+cellular,270,0.016812,20438020,Evaluation of the Calhoun Vision UV Light Adjustable Lens implanted following cataract removal.,2010
+cellular,271,0.016799,4048273,"Natural and radiation-induced cataracts in man and mouse, and natural macular degeneration in man: proposed mechanisms.",1985
+cellular,272,0.016485,30522249,"Radiation Dose Responses, Thresholds, and False Negative Rates in a Series of Cataract Surgery Prevalence Studies among Atomic Bomb Survivors.",2013
+cellular,273,0.016363,32017666,"Cataract Formation and Low-Dose Radiation Exposure from Head Computed Tomography (CT) Scans in Ontario, Canada, 1994-2015.",2020
+cellular,274,0.01608,35244650,A polydopamine-based photodynamic coating on the intraocular lens surface for safer posterior capsule opacification conquering.,2022
+cellular,275,0.015818,33049272,CuInS/ZnS quantum dots modified intraocular lens for photothermal therapy of posterior capsule opacification.,2021
+cellular,276,0.015495,21872939,Clinical evaluation of an ultraviolet light adjustable intraocular lens implanted after cataract removal: eighteen months follow-up.,2011
+cellular,277,0.015245,39186870,A novel cataract-related mutation R10P in γA-crystallin increases susceptibility to thermal shock and ultraviolet radiation of γA-crystallin.,2024
+cellular,278,0.01517,3821762,Radiation-induced forward and reverse specific locus mutations and dominant cataract mutations in treated strain BALB/c and DBA/2 male mice.,1987
+cellular,279,0.015085,21850160,Role of pirenoxine in the effects of catalin on in vitro ultraviolet-induced lens protein turbidity and selenite-induced cataractogenesis in vivo.,2011
+cellular,280,0.015078,30721686,The Lens Opacities Classification System III Grading in Irradiated Uveal Melanomas to Characterize Proton Therapy-Induced Cataracts.,2019
+cellular,281,0.014875,5892324,[Experimental study on neutron induced cataract. 3. Histological changes in crystalline lens of rabbits following fast neutron irradiation].,1964
+cellular,282,0.014675,33631790,"On the Nature of Murine Radiation-Induced Subcapsular Cataracts: Optical Coherence Tomography-Based Fine Classification, In Vivo Dynamics and Impact on Visual Acuity.",2022
+cellular,283,0.014382,38281322,Polydopamine based photothermal/photodynamic synchronous coating modified intraocular lens for efficient and safer posterior capsule opacification prevention.,2024
+cellular,284,0.014213,38423352,Refractive index adjustable intraocular lens design to achieve diopter control for improving the treatment of ametropia after cataract surgery.,2024
+cellular,285,0.013854,36255103,Spin-Coating-Based Facile Annular Photodynamic Intraocular Lens Fabrication for Efficient and Safer Posterior Capsular Opacification Prevention.,2022
+cellular,286,0.013831,22052681,A novel mutation impairing the tertiary structure and stability of γC-crystallin (CRYGC) leads to cataract formation in humans and zebrafish lens.,2012
+cellular,287,0.013831,15638096,Protective role of intramuscularly administered vitamin E on the levels of lipid peroxidation and the activities of antioxidant enzymes in the lens of rats made cataractous with gamma-irradiation.,2004
+cellular,288,0.013831,28221656,Protective role of intramuscularly administered vitamin E on the levels of lipid peroxidation and the activitiesof antioxidant enzymes in the lens of rats made cataractous with gamma-irradiation.,2004
+cellular,289,0.013292,20574934,[Adjustment of sphero-cylindrical refractive errors in hyperopic eyes: 6-month results after cataract surgery and implantation of a light-adjustable intraocular lens].,2010
+cellular,290,0.012188,11258123,[Vitamins C and E protect cultures of bovine lens epithelium from the damaging effects of blue light (430 nm) and UVA light (300-400 nm)].,2001
+cellular,291,0.012174,36110318,Two-dimensional ultrathin Ti(3)C(2) MXene nanosheets coated intraocular lens for synergistic photothermal and NIR-controllable rapamycin releasing therapy against posterior capsule opacification.,2022
+cellular,292,0.0,10396203,Differential induction of proto-oncogene expression and cell death in ocular tissues following ultraviolet irradiation of the rat eye.,1999
+cellular,293,0.0,10656384,Cataract incidence after total-body irradiation.,2000
+cellular,294,0.0,108401,Acute microwave irradiation and cataract formation in rabbits and monkeys.,1978
+cellular,295,0.0,10943964,Cataracts after autologous bone marrow transplantation in children.,2000
+cellular,296,0.0,11020578,Cataract-free interval and severity of cataract after total body irradiation and bone marrow transplantation: influence of treatment parameters.,2000
+cellular,297,0.0,11133865,Characterization of a 1-bp deletion in the gammaE-crystallin gene leading to a nuclear and zonular cataract in the mouse.,2001
+cellular,298,0.0,112646,Incidence of cataracts in rhesus monkeys treated with whole-body irradiation.,1979
+cellular,299,0.0,11294009,Effect of He-Ne laser treatment on the level of lipid peroxidation products in experimental cataract of rabbit eyes.,2000
+cellular,300,0.0,1131350,Laser-phakopuncture in the treatment of soft cataracts.,1975
+cellular,301,0.0,11537034,Late cataractogenesis in primates and lagomorphs after exposure to particulate radiations.,1992
+cellular,302,0.0,11557311,In vitro photochemical cataract in mice lacking copper-zinc superoxide dismutase.,2001
+cellular,303,0.0,11835833,[Data analysis on epidemiologic survey of cataract in China].,1999
+cellular,304,0.0,11952491,Cataract in children after bone marrow transplantation: relation to conditioning regimen.,2002
+cellular,305,0.0,11955751,Dose-effect relationship for cataract induction after single-dose total body irradiation and bone marrow transplantation for acute leukemia.,2002
+cellular,306,0.0,11955752,Cataract after total body irradiation and bone marrow transplantation: degree of visual impairment.,2002
+cellular,307,0.0,11960270,Cataracts in patients receiving stem cell transplantation after conditioning with total body irradiation.,2002
+cellular,308,0.0,11989353,"[Cataract in children after autologous bone marrow transplantation. A common, but curable complication].",2002
+cellular,309,0.0,12035517,[Potentiation of the cataractogenic effect of light by dimethylsulfoxide and adrenaline].,2001
+cellular,310,0.0,12243552,Evaluation of fractionated total body irradiation and dose rate on cataractogenesis in bone marrow transplantation.,2002
+cellular,311,0.0,12607815,Glycated proteins can enhance photooxidative stress in aged and diabetic lenses.,2002
+cellular,312,0.0,12822334,"[""Cataract of metallurgists"" in workers of the oxygen-converter production].",2003
+cellular,313,0.0,13402549,Experimental investigations on cataract formation following whole-body roentgen irradiation.,1957
+cellular,314,0.0,13846786,[Cataract as a sequel of the irradiation of peri-ocular angiomas by means of close-focus roentgen rays in children].,1960
+cellular,315,0.0,13967391,Development of x-ray-induced lamellar cataract in the newborn mouse in relation to age at time of irradiation.,1962
+cellular,316,0.0,14155864,CATARACT DEVELOPMENT AFTER EMBRYONIC AND FETAL X-IRRADIATION.,1964
+cellular,317,0.0,14194875,"[CHROMATOGRAPHIC EXAMINATION OF AMINO ACIDS, SUGAR AND CARBOXYLIC ACIDS IN THE AQUEOUS HUMOR OF THE HEALTHY EYE, AFTER ROENTGEN IRRADIATION AND IN TRAUMATIC CATARACT IN RABBITS].",1964
+cellular,318,0.0,14301192,HEREDITARY CATARACT INDUCED BY X-IRRADIATION OF YOUNG RATS.,1965
+cellular,319,0.0,14558926,Severe Graves' ophthalmopathy after retrobulbar anesthesia for cataract extraction in a patient with mild stable thyroid eye disease.,2003
+cellular,320,0.0,14752105,Cell type-specific activation of intracellular transglutaminase 2 by oxidative stress or ultraviolet irradiation: implications of transglutaminase 2 in age-related cataractogenesis.,2004
+cellular,321,0.0,1483339,Effects of 2-mercaptopropionylglycine on the development of X-ray-induced cataract in rats.,1992
+cellular,322,0.0,14924025,Cataract formation following whole body irradiation.,1952
+cellular,323,0.0,15486777,Effects of oral Ginkgo biloba supplementation on cataract formation and oxidative stress occurring in lenses of rats exposed to total cranium radiotherapy.,2004
+cellular,324,0.0,1562251,Cataract extraction after proton beam irradiation for malignant melanoma of the eye.,1992
+cellular,325,0.0,16193392,Growth retardation and bilateral cataracts followed by anaplastic meningioma 23 years after high-dose cranial and whole-body irradiation for acute lymphoblastic leukemia: case report and review of the literature.,2005
+cellular,326,0.0,16434844,Histopathological changes of testes and eyes by neutron irradiation with boron compounds in mice.,2006
+cellular,327,0.0,16814067,Active oxygen processing for acrylic intraocular lenses to prevent posterior capsule opacification.,2006
+cellular,328,0.0,16896921,Evaluation of advanced glycation end-products in diabetic and inherited canine cataracts.,2007
+cellular,329,0.0,17337065,Incidence of cataract and outcomes after cataract surgery in the first 5 years after iodine 125 brachytherapy in the Collaborative Ocular Melanoma Study: COMS Report No. 27.,2007
+cellular,330,0.0,17390731,Cataracts among Chernobyl clean-up workers: implications regarding permissible eye exposures.,2007
+cellular,331,0.0,1748172,[Marked difference in sensitivity to gamma-ray-induced cataract between BALB/c and CBA-C3H strain mice].,1991
+cellular,332,0.0,17725615,Visual outcome and cataract development after allogeneic stem-cell transplantation in children.,2007
+cellular,333,0.0,17900232,Induction of ultraviolet cataracts in vitro: prevention by pyruvate.,2007
+cellular,334,0.0,18169222,IRRADIATION CATARACT.,1934
+cellular,335,0.0,1850851,Late cataractogenesis in rhesus monkeys irradiated with protons and radiogenic cataract in other species.,1991
+cellular,336,0.0,18588875,Mitochondrial function and redox control in the aging eye: role of MsrA and other repair systems in cataract and macular degenerations.,2009
+cellular,337,0.0,1873589,The development of cataract in children as a late side-effect of bone marrow transplantation.,1991
+cellular,338,0.0,19661349,Induction of severe cataract and late renal dysfunction following total body irradiation: dose-effect relationships.,2009
+cellular,339,0.0,19901216,Risk of cataract extraction among adult retinoblastoma survivors.,2009
+cellular,340,0.0,19989366,Two Cases of Irradiation Cataract.,1933
+cellular,341,0.0,2000454,"Relative cataractogenic effects of X rays, fission-spectrum neutrons, and 56Fe particles: a comparison with mitotic effects.",1991
+cellular,342,0.0,20806081,"X-ray induced cataract is preceded by LEC loss, and coincident with accumulation of cortical DNA, and ROS; similarities with age-related cataracts.",2010
+cellular,343,0.0,21031598,A novel CRYGD mutation (p.Trp43Arg) causing autosomal dominant congenital cataract in a Chinese family.,2011
+cellular,344,0.0,21139685,The effect of phosphorylated Akt inhibition on posterior capsule opacification in an ex vivo canine model.,2010
+cellular,345,0.0,21508010,Exploring the possibility of early cataract diagnostics based on tryptophan fluorescence.,2011
+cellular,346,0.0,21541328,Orally active multi-functional antioxidants delay cataract formation in streptozotocin (type 1) diabetic and gamma-irradiated rats.,2011
+cellular,347,0.0,21599457,Polymorphisms of the DNA repair genes XPD and XRCC1 and the risk of age-related cataract development in Han Chinese.,2011
+cellular,348,0.0,21670697,Role of ultraviolet irradiation and oxidative stress in cataract formation-medical prevention by nutritional antioxidants and metabolic agonists.,2011
+cellular,349,0.0,2193848,Irradiation cataract in children after bone marrow transplantation.,1990
+cellular,350,0.0,22072936,"Anti-UVC irradiation and metal chelation properties of 6-benzoyl-5,7-dihydroxy-4-phenyl-chromen-2-one: an implications for anti-cataract agent.",2011
+cellular,351,0.0,23222480,Characterization of molecular mechanisms of in vivo UVR induced cataract.,2012
+cellular,352,0.0,23236454,The congenital cataract-linked A2V mutation impairs tetramer formation and promotes aggregation of βB2-crystallin.,2012
+cellular,353,0.0,23348192,Phacoemulsification of irradiation cataract after brachytherapy.,2013
+cellular,354,0.0,23644096,Caffeine eye drops protect against UV-B cataract.,2013
+cellular,355,0.0,23908569,Risk potentiality of frontline radiotherapy associated cataract in primary ocular adnexal mucosa-associated lymphoid tissue lymphoma.,2013
+cellular,356,0.0,23927022,Glutathione S-transferase omega-2 polymorphism Asn142Asp modifies the risk of age-related cataract in smokers and subjects exposed to ultraviolet irradiation.,2014
+cellular,357,0.0,23935827,Elevated frequency of cataracts in birds from chernobyl.,2013
+cellular,358,0.0,24116693,Prevalence and risk factors of cataract after chemotherapy with or without central nervous system irradiation for childhood acute lymphoblastic leukaemia: an LEA study.,2014
+cellular,359,0.0,25196478,Intermediate frequency magnetic field generated by a wireless power transmission device does not cause genotoxicity in vitro.,2014
+cellular,360,0.0,25284463,Incidence and risk factors for cataract after haematopoietic stem cell transplantation for childhood leukaemia: an LEA study.,2015
+cellular,361,0.0,25445170,The mechanism of UVB irradiation induced-apoptosis in cataract.,2015
+cellular,362,0.0,25668941,[Deceleration of cataract development in rats under the action of N-acetylcarnosine and D-pantethine mixture].,2014
+cellular,363,0.0,25826324,Outcomes of cataract surgery in graft-versus-host disease.,2015
+cellular,364,0.0,2591500,"Structural conversions of crystallins under senile cataract, dehydration and UV-irradiation studied by X-ray diffraction.",1989
+cellular,365,0.0,25951169,New mutation in the mouse Xpd/Ercc2 gene leads to recessive cataracts.,2015
+cellular,366,0.0,26331596,Cataract after allogeneic hematopoietic stem cell transplantation in childhood.,2016
+cellular,367,0.0,27023263,The Risk of Cataract among Survivors of Childhood and Adolescent Cancer: A Report from the Childhood Cancer Survivor Study.,2016
+cellular,368,0.0,27094070,[Impact of age-related cataract on regulation of circadian rhythm in elderly].,2016
+cellular,369,0.0,27116211,Cataract development in patients treated with proton beam therapy for uveal melanoma.,2016
+cellular,370,0.0,2715676,Testing a possible cocataractogenic potential of befunolol (Glauconex) with animal cataract models.,1989
+cellular,371,0.0,27855397,Inhibition of Cartilage Acidic Protein 1 Reduces Ultraviolet B Irradiation Induced-Apoptosis through P38 Mitogen-Activated Protein Kinase and Jun Amino-Terminal Kinase Pathways.,2016
+cellular,372,0.0,2828097,Inhibition of phase separation by reagents that prevent X-irradiation cataract in vivo.,1987
+cellular,373,0.0,28454743,Amyloid β-Sheet Secondary Structure Identified in UV-Induced Cataracts of Porcine Lenses using 2D IR Spectroscopy.,2017
+cellular,374,0.0,28528950,"Effects of cataract-causing mutations W59C and W151C on βB2-crystallin structure, stability and folding.",2017
+cellular,375,0.0,29037024,Treatment outcome and risk analysis for cataract after radiotherapy of localized ocular adnexal mucosa-associated lymphoid tissue (MALT) lymphoma.,2017
+cellular,376,0.0,29049739,Cataract Avoidance With Proton Therapy in Ocular Melanomas.,2017
+cellular,377,0.0,29120717,Cataract surgery after proton-beam irradiation for uveal tumors.,2017
+cellular,378,0.0,29436594,UVB induces apoptosis via downregulation of CALML3-dependent JNK1/2 and ERK1/2 pathways in cataract.,2018
+cellular,379,0.0,29857103,The cataract-causing mutation G75V promotes γS-crystallin aggregation by modifying and destabilizing the native structure.,2018
+cellular,380,0.0,3016792,[Evaluation of the cataractogenic effect of 9 GeV protons].,1986
+cellular,381,0.0,3019964,Radioprotection against cataract formation by WR-77913 in gamma-irradiated rats.,1986
+cellular,382,0.0,30227115,BLM can regulate cataract progression by influencing cell vitality and apoptosis.,2019
+cellular,383,0.0,30636603,"Altered Expression Patterns of the Sumoylation Enzymes E1, E2 and E3 Are Associated with Glucose Oxidase- and UVA-Induced Cataractogenesis.",2018
+cellular,384,0.0,30690025,Topical administration of a ROCK inhibitor prevents anterior subcapsular cataract induced by UV-B irradiation.,2019
+cellular,385,0.0,30833006,[Rapidly progressing cataract in contact with ciliary body melanoma after proton-beam irradiation].,2019
+cellular,386,0.0,30844644,TRIM69 inhibits cataractogenesis by negatively regulating p53.,2019
+cellular,387,0.0,30854967,Glucose Oxidase- and UVA-Induced Changes in the Expression Patterns of Seven De-sumoylation Enzymes (SENPs) Are Associated with Cataract Development.,2019
+cellular,388,0.0,31282110,lncRNA H19 contributes to oxidative damage repair in the early age-related cataract by regulating miR-29a/TDG axis.,2019
+cellular,389,0.0,3142804,"Effect of an aldose reductase inhibitor, AL-1576, on the development of UV-B and X-ray cataract.",1988
+cellular,390,0.0,31470943,Quantification of residual ophthalmic viscosurgical device after irrigation/aspiration in experimental cataract surgery in vitro.,2019
+cellular,391,0.0,32234236,The cataract-related S39C variant increases γS-crystallin sensitivity to environmental stress by destroying the intermolecular disulfide cross-links.,2020
+cellular,392,0.0,32838966,Down-regulation of CRTAC1 attenuates UVB-induced pyroptosis in HLECs through inhibiting ROS production.,2020
+cellular,393,0.0,33278449,Cataract-causing mutations L45P and Y46D promote γC-crystallin aggregation by disturbing hydrogen bonds network in the second Greek key motif.,2021
+cellular,394,0.0,3343574,"Thyroid carcinoma, cataract and hearing loss in a patient after irradiation for facial hemangioma.",1988
+cellular,395,0.0,33564635,Evaluating Dose-response of Cataract Induction in Radiotherapy of Head and Neck Cancers Patients.,2021
+cellular,396,0.0,34071808,Cataract Development by Exposure to Ultraviolet and Blue Visible Light in Porcine Lenses.,2021
+cellular,397,0.0,34768525,High Incidence of Cataracts in the Follow-Up of Patients Undergoing Percutaneous Coronary Intervention for Chronic Coronary Total Occlusion.,2021
+cellular,398,0.0,34967856,Mitotic Activation Around Wound Edges and Epithelialization Repair in UVB-Induced Capsular Cataracts.,2021
+cellular,399,0.0,35359596,Cataract-Causing S93R Mutant Destabilized Structural Conformation of βB1 Crystallin Linking With Aggregates Formation and Cellular Viability.,2022
+cellular,400,0.0,35513103,A novel cataract-causing mutation Ile82Met of γA crystallin trends to aggregate with unfolding intermediate.,2022
+cellular,401,0.0,35550196,The protective mechanism of Grx2 in ultraviolet-B (UVB)-induced cataract formation.,2022
+cellular,402,0.0,35743984,"Influence of Visible Violet, Blue and Red Light on the Development of Cataract in Porcine Lenses.",2022
+cellular,403,0.0,3588763,A histological study on the cataractogenic effects of heavy charged particles.,1987
+cellular,404,0.0,35994266,Zebrafish (Danio rerio) Is an Economical and Efficient Animal Model for Screening Potential Anti-cataract Compounds.,2022
+cellular,405,0.0,36600895,"""NIR-triggered ROS storage"" photodynamic intraocular implant for high-efficient and safe posterior capsular opacification prevention.",2022
+cellular,406,0.0,3666062,In vitro studies of microwave-induced cataract. II. Comparison of damage observed for continuous wave and pulsed microwaves.,1987
+cellular,407,0.0,37148932,Cataract-causing variant Q70P damages structural stability of βB1-crystallin and increases its tendency to form insoluble aggregates.,2023
+cellular,408,0.0,37238733,Insight into Pathogenic Mechanism Underlying the Hereditary Cataract Caused by βB2-G149V Mutation.,2023
+cellular,409,0.0,37466812,"Modified Technique of Setting Capsulotomy Thickness in Reducing Capsulotomy-Related Complications During Femtosecond Laser-Assisted Cataract Surgery: A Prospective, Comparative Cohort Study.",2023
+cellular,410,0.0,37739288,Cataract-causing mutations S78F and S78P of γD-crystallin decrease protein conformational stability and drive aggregation.,2023
+cellular,411,0.0,3778857,Regression of Labrador keratopathy following cataract extraction.,1986
+cellular,412,0.0,38360245,Cataract-related variant R114C increases βA3-crystallin susceptibility to environmental stresses by disrupting the protein senior structure.,2024
+cellular,413,0.0,3859324,Cataracts in childhood leukaemia.,1985
+cellular,414,0.0,3867084,Some perspectives on cataractogenesis from heavy charged particles.,1985
+cellular,415,0.0,39046354,A role for YAP/FOXM1/Nrf2 axis in oxidative stress and apoptosis of cataract induced by UVB irradiation.,2024
+cellular,416,0.0,39084439,Truncation mutations of CRYGD gene in congenital cataracts cause protein aggregation by disrupting the structural stability of γD-crystallin.,2024
+cellular,417,0.0,39395618,FYCO1 regulates autophagy and senescence via PAK1/p21 in cataract.,2024
+cellular,418,0.0,39690481,SMP30 Alleviates Oxidative Stress and Regulates Ca(2+)-ATPase Activity in UVR-B-Induced Cataracts in Rats.,2025
+cellular,419,0.0,39697884,Biocompatibility of light responsive materials prepared for accommodative intraocular lenses manufacturing.,2024
+cellular,420,0.0,3978069,Possible cataractogenic effect of radionuclides deposited within the eye from the blood stream.,1985
+cellular,421,0.0,3979452,In vitro studies of microwave-induced cataract: reciprocity between exposure duration and dose rate for pulsed microwaves.,1985
+cellular,422,0.0,39850981,Occupational exposures and age-related cataract: A review.,2024
+cellular,423,0.0,3988618,Pterygia as cause of post-cataract with-the-rule astigmatism.,1985
+cellular,424,0.0,40368151,Grx2 maintains GSH/GSSG homeostasis to enhance GPX4-mediated ferroptosis defense in UVB irradiation induced cataract.,2025
+cellular,425,0.0,4248420,[Cataract due to accidental acute total atomic irradiation in Yugoslavia in 1958].,1970
+cellular,426,0.0,434085,Anterior polar cataracts associated with bilateral retinoblastoma.,1979
+cellular,427,0.0,4544403,[Investigations on the latency period of galactose cataract of rats. Influence of x-irradiation and time of diet application with animals of different age (author's transl)].,1974
+cellular,428,0.0,4636858,[Today's significance of irradiation cataract].,1972
+cellular,429,0.0,522870,Dominant cataract mutations induced by gamma-irradiation of male mice.,1979
+cellular,430,0.0,5481461,[Influence of irradiation dosage on latency time in rabbit cataract. Determination of relative biological efficacity of 14 MeV neutrons].,1970
+cellular,431,0.0,5756761,[Galactose cataract of young rats following whole-body irradiation].,1968
+cellular,432,0.0,5759754,[Cataract of secondary atomic origin due to accidental acute total irradiation occurring in Yugoslavia in 1958].,1968
+cellular,433,0.0,6118668,Cataract--the ultraviolet risk factor.,1981
+cellular,434,0.0,6183901,A retrospective study of cataract formation in 96 patients treated with PUVA.,1982
+cellular,435,0.0,6378850,Cataracts after total body irradiation and marrow transplantation: a sparing effect of dose fractionation.,1984
+cellular,436,0.0,6416762,Cataract incidence in mice surviving lethal irradiation and bone marrow transplantation.,1983
+cellular,437,0.0,6431351,Mechanisms of senile cataract formation.,1984
+cellular,438,0.0,6493032,"Dystrophic calcification, cataracts, and enamel hypoplasia due to long-standing, privational vitamin D deficiency.",1984
+cellular,439,0.0,6669360,Scanning electron microscopy of X-ray-induced cataract in mice on normal and galactose diet.,1983
+cellular,440,0.0,6978307,Effects of heavy ions on rabbit tissues: cataractogenesis.,1982
+cellular,441,0.0,7217627,[Ophthalmological use of pulsated Neodymium Yag lasers. Preoperative aperture of lenses previous setting in of artificial lenses and opening of secondary cataracts behind implants (author's transl)].,1981
+cellular,442,0.0,7307535,Cataractogenesis in the X-irradiated rabbit eye.,1981
+cellular,443,0.0,7634990,A review of the evidence that ultraviolet irradiation is a risk factor in cataractogenesis.,1994
+cellular,444,0.0,7634992,UV-mediated cataractogenesis: a radical perspective.,1994
+cellular,445,0.0,7656144,Cataract development in adult bone marrow transplant recipients.,1995
+cellular,446,0.0,7708963,Risk factors for requiring cataract surgery following total body irradiation.,1994
+cellular,447,0.0,7790252,Cataracts after bone marrow transplantation: long-term follow-up of adults treated with fractionated total body irradiation.,1995
+cellular,448,0.0,820860,Proceedings: Acute microwave irradiation and cataract formation in rabbits and monkeys.,1976
+cellular,449,0.0,8216017,Bone marrow transplantation and cataract development.,1993
+cellular,450,0.0,8239248,Cataract formation after bone marrow transplantation.,1993
+cellular,451,0.0,8241982,Incidence of cataracts after single fraction total body irradiation: the role of steroids and graft versus host disease.,1993
+cellular,452,0.0,8259068,Excessive water drinking and cataract formation: a case report.,1993
+cellular,453,0.0,8276648,Total-body irradiation and cataract incidence: a randomized comparison of two instantaneous dose rates.,1994
+cellular,454,0.0,8330992,Cataractogenesis after Cobalt-60 eye plaque radiotherapy.,1993
+cellular,455,0.0,8435397,Cataract development and outcome of surgery in bone marrow transplanted children.,1993
+cellular,456,0.0,8449022,Glutathione isopropyl ester (YM737) inhibits the progression of X-ray-induced cataract in rats.,1993
+cellular,457,0.0,8469731,[The occurrence of cataract in rats as one of the factors worsening the quality of their lives in the late periods after whole-body and partial irradiation].,1993
+cellular,458,0.0,8641927,Cataractogenesis after total body irradiation.,1996
+cellular,459,0.0,8752314,Cataract in atomic bomb survivors based on a threshold model and the occurrence of severe epilation.,1996
+cellular,460,0.0,8883090,UV-b-induced cataract model in brown-Norway rat eyes combined with preadministration of buthionine sulfoximine.,1996
+cellular,461,0.0,8883095,A new steroid-induced cataract model in the rat: long-term prednisolone applications with a minimum of X-irradiation.,1996
+cellular,462,0.0,8927308,Glucocorticoid-induced cataract of the developing chick embryo-prevention by propylene glycol.,1995
+cellular,463,0.0,904285,[Cataractogenic effect of protons with energies of 25 and 50 MeV].,1977
+cellular,464,0.0,9224462,Neovascular glaucoma developing after uncomplicated cataract surgery for heavily irradiated eyes.,1997
+cellular,465,0.0,9229855,[Anti-cataract activity of a vitamin E analog].,1996
+cellular,466,0.0,9305537,Antioxidants and cataract: (cataract induction in space environment and application to terrestrial aging cataract).,1997
+cellular,467,0.0,9312319,[Endogenous porphyrins for photodynamic therapy of cataracts in vitro].,1997
+cellular,468,0.0,9439574,"Cat3vl and Cat3vao cataract mutations on mouse chromosome 10: phenotypic characterization, linkage studies and analysis of candidate genes.",1997
+cellular,469,0.0,9603298,Experimentally induced steroid cataract in the rat: a scanning electron microscopic study.,1997
+cellular,470,0.0,9635717,Cataracts after total body irradiation and bone marrow transplantation in patients with acute leukemia in complete remission: a study of the European Group for Blood and Marrow Transplantation.,1998
+cellular,471,0.0,9810149,Correlation between UVB irradiation and the proportion of cataract--an epidemiological study based on a nationwide patient survey in Japan.,1998
+clinical,1,0.343729,23319254,[Radiation dose and cataract surgery incidence in survivors of the atomic bomb].,2013
+clinical,2,0.28794,22875798,"Radiation dose and cataract surgery incidence in atomic bomb survivors, 1986-2005.",2012
+clinical,3,0.184403,23908569,Risk potentiality of frontline radiotherapy associated cataract in primary ocular adnexal mucosa-associated lymphoid tissue lymphoma.,2013
+clinical,4,0.182054,27919335,Cataractogenesis following high-LET radiation exposure.,2016
+clinical,5,0.181585,31792080,Occupational radiation exposure and excess additive risk of cataract incidence in a cohort of US radiologic technologists.,2020
+clinical,6,0.142351,9565041,Cataract surgery and intraocular lens implantation in patients with retinoblastoma.,1998
+clinical,7,0.141532,30854967,Glucose Oxidase- and UVA-Induced Changes in the Expression Patterns of Seven De-sumoylation Enzymes (SENPs) Are Associated with Cataract Development.,2019
+clinical,8,0.138708,29120717,Cataract surgery after proton-beam irradiation for uveal tumors.,2017
+clinical,9,0.133548,26163545,Protracted low-dose radiation exposure and cataract in a cohort of Chinese industry radiographers.,2015
+clinical,10,0.129286,25826324,Outcomes of cataract surgery in graft-versus-host disease.,2015
+clinical,11,0.129047,7708963,Risk factors for requiring cataract surgery following total body irradiation.,1994
+clinical,12,0.127413,38289679,Phenotypic and transcriptional changes in lens epithelial cells following acute and fractionated ionizing radiation exposure.,2024
+clinical,13,0.12544,17337065,Incidence of cataract and outcomes after cataract surgery in the first 5 years after iodine 125 brachytherapy in the Collaborative Ocular Melanoma Study: COMS Report No. 27.,2007
+clinical,14,0.121262,38014578,"Assessment of Cataract Risk after Diagnostic Head CT Scan Radiation Exposure in Ontario, Canada.",2024
+clinical,15,0.112797,10656384,Cataract incidence after total-body irradiation.,2000
+clinical,16,0.108071,9224462,Neovascular glaucoma developing after uncomplicated cataract surgery for heavily irradiated eyes.,1997
+clinical,17,0.104445,32017666,"Cataract Formation and Low-Dose Radiation Exposure from Head Computed Tomography (CT) Scans in Ontario, Canada, 1994-2015.",2020
+clinical,18,0.100312,17531698,Low-intensity ultraviolet A irradiation of the lens capsule to remove lens epithelial cells during cataract surgery. Effectiveness and safety.,2007
+clinical,19,0.096428,30522249,"Radiation Dose Responses, Thresholds, and False Negative Rates in a Series of Cataract Surgery Prevalence Studies among Atomic Bomb Survivors.",2013
+clinical,20,0.095999,31470943,Quantification of residual ophthalmic viscosurgical device after irrigation/aspiration in experimental cataract surgery in vitro.,2019
+clinical,21,0.092817,15552534,[Occupational exposure to ionizing radiation and the occurrence of cataract].,2004
+clinical,22,0.090811,22052681,A novel mutation impairing the tertiary structure and stability of γC-crystallin (CRYGC) leads to cataract formation in humans and zebrafish lens.,2012
+clinical,23,0.08644,38423352,Refractive index adjustable intraocular lens design to achieve diopter control for improving the treatment of ametropia after cataract surgery.,2024
+clinical,24,0.083462,434085,Anterior polar cataracts associated with bilateral retinoblastoma.,1979
+clinical,25,0.080837,20574934,[Adjustment of sphero-cylindrical refractive errors in hyperopic eyes: 6-month results after cataract surgery and implantation of a light-adjustable intraocular lens].,2010
+clinical,26,0.080594,39967394,Occupational Exposure to Low Dose Ionizing Radiation and the Incidence of Surgically Removed Cataracts and Glaucoma in a Cohort of Ontario Nuclear Power Plant Workers.,2025
+clinical,27,0.07373,28707381,Radiation-associated lens changes in the cardiac catheterization laboratory: Results from the IC-CATARACT (CATaracts Attributed to RAdiation in the CaTh lab) study.,2018
+clinical,28,0.073549,28253201,A multiple methods approach: radiation associated cataracts and occupational radiation safety practices in interventionalists in South Africa.,2017
+clinical,29,0.071465,37466812,"Modified Technique of Setting Capsulotomy Thickness in Reducing Capsulotomy-Related Complications During Femtosecond Laser-Assisted Cataract Surgery: A Prospective, Comparative Cohort Study.",2023
+clinical,30,0.069706,6416762,Cataract incidence in mice surviving lethal irradiation and bone marrow transplantation.,1983
+clinical,31,0.06824,112646,Incidence of cataracts in rhesus monkeys treated with whole-body irradiation.,1979
+clinical,32,0.067394,4896381,[Ionizing radiation cataract].,1969
+clinical,33,0.066546,8435397,Cataract development and outcome of surgery in bone marrow transplanted children.,1993
+clinical,34,0.065023,8276648,Total-body irradiation and cataract incidence: a randomized comparison of two instantaneous dose rates.,1994
+clinical,35,0.062861,38245354,Radiation cataract in Heterogeneous Stock mice after γ-ray or HZE ion exposure.,2024
+clinical,36,0.06226,30537543,Lens Dose-Response Prediction Modeling and Cataract Incidence in Patients With Retinoblastoma After Lens-Sparing or Whole-Eye Radiation Therapy.,2019
+clinical,37,0.062139,9019906,[Immunological studies on cataracts under conditions of exposure to low-dose radiation].,1996
+clinical,38,0.061538,10872925,Ultraviolet radiation and cataract.,2000
+clinical,39,0.060455,30879144,Risk of cataract removal surgery in Mayak PA workers occupationally exposed to ionizing radiation over prolonged periods.,2019
+clinical,40,0.057387,29037024,Treatment outcome and risk analysis for cataract after radiotherapy of localized ocular adnexal mucosa-associated lymphoid tissue (MALT) lymphoma.,2017
+clinical,41,0.056949,25284463,Incidence and risk factors for cataract after haematopoietic stem cell transplantation for childhood leukaemia: an LEA study.,2015
+clinical,42,0.053592,30636603,"Altered Expression Patterns of the Sumoylation Enzymes E1, E2 and E3 Are Associated with Glucose Oxidase- and UVA-Induced Cataractogenesis.",2018
+clinical,43,0.053405,34071808,Cataract Development by Exposure to Ultraviolet and Blue Visible Light in Porcine Lenses.,2021
+clinical,44,0.053149,23807741,Occupational exposure to low doses of ionizing radiation and cataract development: a systematic literature review and perspectives on future studies.,2013
+clinical,45,0.052886,33464160,Posterior subcapsular cataracts are a late effect after acute exposure to 0.5 Gy ionizing radiation in mice.,2021
+clinical,46,0.051442,18664497,Risk of cataract after exposure to low doses of ionizing radiation: a 20-year prospective cohort study among US radiologic technologists.,2008
+clinical,47,0.046675,30306422,Risk of various types of cataracts in a cohort of Mayak workers following chronic occupational exposure to ionizing radiation.,2018
+clinical,48,0.046177,8241982,Incidence of cataracts after single fraction total body irradiation: the role of steroids and graft versus host disease.,1993
+clinical,49,0.045382,11537034,Late cataractogenesis in primates and lagomorphs after exposure to particulate radiations.,1992
+clinical,50,0.044675,3979452,In vitro studies of microwave-induced cataract: reciprocity between exposure duration and dose rate for pulsed microwaves.,1985
+clinical,51,0.043944,8112984,Modulation of lens epithelial cell proliferation by enhanced prostaglandin synthesis after UVB exposure.,1994
+clinical,52,0.042168,29431545,Oxidative and nitrative stress-related changes in human lens epithelial cells following exposure to X-rays.,2018
+clinical,53,0.041224,34768525,High Incidence of Cataracts in the Follow-Up of Patients Undergoing Percutaneous Coronary Intervention for Chronic Coronary Total Occlusion.,2021
+clinical,54,0.039633,17415965,[DNA damage and repair induced by acute exposure of microwave from mobile phone on cultured human lens epithelial cells].,2006
+clinical,55,0.038284,8478231,Radiation dose to the lens and cataract formation.,1993
+clinical,56,0.037953,16978512,[Effect of acute exposure to microwave from mobile phone on DNA damage and repair of cultured human lens epithelial cells in vitro].,2006
+clinical,57,0.035286,13215755,Ionizing radiation cataracts.,1954
+clinical,58,0.034343,5428968,[Delayed effect of irradiation of baby mice with gamma radiation. I. Radiation cataract].,1970
+clinical,59,0.034053,30717701,Evaluation of the antioxidant effects of different histone deacetylase inhibitors (HDACis) on human lens epithelial cells (HLECs) after UVB exposure.,2019
+clinical,60,0.033634,33164603,In vitro exposure of human lens epithelial cells to X-rays at varied dose-rates leads to protein-level changes relevant to cataractogenesis.,2021
+clinical,61,0.033056,18169222,IRRADIATION CATARACT.,1934
+clinical,62,0.032983,12136284,Radiation-induced cataract in astronauts and cosmonauts.,2002
+clinical,63,0.032211,8550317,Enhanced prostaglandin synthesis after ultraviolet-B exposure modulates DNA synthesis of lens epithelial cells and lowers intraocular pressure in vivo.,1996
+clinical,64,0.031267,30343544,[IONIZING RADIATION AND THE RISK FOR CATARACT AND LENS OPACITIES].,2018
+clinical,65,0.030899,19522371,Radiation health: mechanisms of radiation-induced cataracts in astronauts.,2009
+clinical,66,0.029688,10078648,The effect of verapamil in the prevention of radiation-induced cataract.,1999
+clinical,67,0.02934,26489128,[Triggering factors and pathogenesis of radiation cataract].,2015
+clinical,68,0.029255,22078820,[The occupational radiation-induced cataract in five industrial radiographers].,2012
+clinical,69,0.029126,938288,Lens epithelium and radiation cataract. I. Preliminary studies.,1976
+clinical,70,0.029118,15988147,Radioprotective effects of melatonin on radiation-induced cataract.,2005
+clinical,71,0.028979,8311772,Anterior segment complications after helium ion radiation therapy for uveal melanoma. Radiation cataract.,1994
+clinical,72,0.028606,1585540,[Formation of radiation and involution cataracts in man exposed to radiation].,1992
+clinical,73,0.027445,25789258,Ionizing radiation-induced cataract in interventional cardiology staff.,2015
+clinical,74,0.027322,33045089,The Protective Effect of Estrogen Against Radiation Cataractogenesis is Dependent Upon the Type of Radiation.,2020
+clinical,75,0.027198,19601402,Risk of occupational radiation-induced cataract in medical workers.,2009
+clinical,76,0.027061,20726724,Radiation cataract risk in interventional cardiology personnel.,2010
+clinical,77,0.026558,12657602,Impact of age and sex in ultraviolet radiation cataract in the rat.,2003
+clinical,78,0.02491,9196392,Effects of UV-B radiation on a hereditary suture cataract in mice.,1997
+clinical,79,0.024399,11525197,"[Radiation-induced cataract: physiopathologic, radiobiologic and clinical aspects].",2001
+clinical,80,0.023679,6852139,Radiation cataract formation diminished by vitamin E in rat lenses in vitro.,1983
+clinical,81,0.02367,20288982,Cancer of the eyelid treated by radiation; with consideration of irradiation cataract.,1947
+clinical,82,0.023584,8317362,[A case of radiation cataract resulting from accidental irradiation of radioisotope].,1993
+clinical,83,0.02219,5587709,[On the problem of radiation cataract in beta irradiation of the anterior eye segment].,1967
+clinical,84,0.022159,9305537,Antioxidants and cataract: (cataract induction in space environment and application to terrestrial aging cataract).,1997
+clinical,85,0.022058,19998718,Metabolic changes during cataract formation by ultraviolet radiation in the incubated rabbit lens.,2009
+clinical,86,0.021967,6634051,Scanning electron microscopic analysis of radiation cataracts in rat lenses. I. X-radiation cataractogenesis as a function of dose.,1983
+clinical,87,0.021813,21353590,UV radiation may explain intercity difference for cataract in A-bomb survivors.,2011
+clinical,88,0.021523,6979729,Radiation cataractogenesis in the amphibian lens.,1982
+clinical,89,0.021257,27541824,Nonlinear Radiation-Induced Cataract Using the Radiosensitive Ptch1(+/-) Mouse Model.,2016
+clinical,90,0.021075,21175345,Age and hormonal status as determinants of cataractogenesis induced by ionizing radiation. I. Densely ionizing (high-LET) radiation.,2011
+clinical,91,0.021057,16392957,Effect of estrogen on radiation-induced cataractogenesis.,2006
+clinical,92,0.020839,39208296,Comparison of dosimetric parameters for predicting radiation-induced cataract in paediatric patients.,2024
+clinical,93,0.020559,37543314,Evaluation of cataract formation in fish exposed to environmental radiation at Chernobyl and Fukushima.,2023
+clinical,94,0.020496,3068822,Cataracts induced by microwave and ionizing radiation.,1988
+clinical,95,0.02049,27706730,Cytogenetic evaluation of cataract patients occupationally exposed to ionizing radiation in northeast China.,2016
+clinical,96,0.020405,1325894,Mechanisms involved in cataract development following near-ultraviolet radiation of cultured lenses.,1992
+clinical,97,0.020225,27919333,Radiation and cataract risk: Impact of recent epidemiologic studies on ICRP judgments.,2016
+clinical,98,0.020155,19580515,Effect of gender on radiation-induced cataractogenesis.,2009
+clinical,99,0.020016,32869764,Risk of cataract in health care workers exposed to ionizing radiation: a systematic review.,2020
+clinical,100,0.019972,22880623,Age and hormonal status as determinants of cataractogenesis induced by ionizing radiation. II. Sparsely ionizing (low-LET) radiation.,2012
+clinical,101,0.019919,17903036,Postoperative cataract cases among atomic bomb survivors: radiation dose response and threshold.,2007
+clinical,102,0.019877,35049738,"Radiation-Induced Alterations in Proliferation, Migration, and Adhesion in Lens Epithelial Cells and Implications for Cataract Development.",2022
+clinical,103,0.01977,13091536,Experimental radiation cataract. III. Further experimental studies on X-ray and neutron irradiation of the lens.,1953
+clinical,104,0.019673,1762117,A review of forty-five years study of Hiroshima and Nagasaki atomic bomb survivors. Radiation cataract.,1991
+clinical,105,0.019655,19138041,Estrogen protects against radiation-induced cataractogenesis.,2008
+clinical,106,0.019148,26868620,Association of Radiation Dose to the Eyes With the Risk for Cataract After Nonretinoblastoma Solid Cancers in Childhood.,2016
+clinical,107,0.018912,1893134,[Increase of accessibility of murine lens protein fluorophores to water in the development of radiation-induced cataract].,1991
+clinical,108,0.018786,25452120,The Patched 1 tumor-suppressor gene protects the mouse lens from spontaneous and radiation-induced cataract.,2015
+clinical,109,0.018775,13579233,Radiation dose to the lens in treatment of tumors of the eye and adjacent structures: possibilities of cataract formation.,1958
+clinical,110,0.018492,24964170,The radioprotective effect of Nigella sativa on nitrosative stress in lens tissue in radiation-induced cataract in rat.,2015
+clinical,111,0.018444,38195763,Exceeding radiation thresholds for cataract induction in diagnostic imaging: a paediatric case report.,2024
+clinical,112,0.018432,34826455,Cataract-causing mutation R48C increases γA-crystallin susceptibility to oxidative stress and ultraviolet radiation.,2022
+clinical,113,0.018376,22608271,Interventional cardiologists and risk of radiation-induced cataract: results of a French multicenter observational study.,2013
+clinical,114,0.018341,39456460,Exploring Angiotensin II and Oxidative Stress in Radiation-Induced Cataract Formation: Potential for Therapeutic Intervention.,2024
+clinical,115,0.018225,6123181,The lens epithelium and radiation cataract. IV. Ultrastructural studies of interphase death in the meridional rows.,1982
+clinical,116,0.018216,33984857,Lens Epithelial Cell Proliferation in Response to Ionizing Radiation.,2022
+clinical,117,0.017958,19580502,Radiation cataractogenesis: a review of recent studies.,2009
+clinical,118,0.017951,9215051,A clinical study of radiation cataract formation in adult life following gamma irradiation of the lens in early childhood.,1997
+clinical,119,0.017779,27820653,LETTER-TO-THE-EDITOR Cytogenetic evaluation of cataract patients occupationally exposed to ionizing radiation in northeast China.,2016
+clinical,120,0.017761,2653453,[The fluorescence of mouse crystalline lenses at different stages of radiation cataract studied by synchronous scanning].,1989
+clinical,121,0.017686,2784389,Stationary radiation cataracts: an animal model.,1989
+clinical,122,0.017531,19989366,Two Cases of Irradiation Cataract.,1933
+clinical,123,0.017432,7997522,Inhibition of radiation cataractogenesis by WR-77913.,1995
+clinical,124,0.017195,32845990,Analysis of Cataract in Relationship to Occupational Radiation Dose Accounting for Dosimetric Uncertainties in a Cohort of U.S. Radiologic Technologists.,2020
+clinical,125,0.016885,27732059,Effect of Geranylgeranylacetone on Ultraviolet Radiation Type B-Induced Cataract in Heat-Shock Transcription Factor 1 Heterozygous Mouse.,2017
+clinical,126,0.016831,6980428,The lens epithelium and radiation cataract. III. The influence of age on the nuclear fragmentation of the meridional row cells following X irradiation.,1982
+clinical,127,0.016523,29327260,Lifetime study in mice after acute low-dose ionizing radiation: a multifactorial study with special focus on cataract risk.,2018
+clinical,128,0.016323,26814168,Fitness costs of increased cataract frequency and cumulative radiation dose in natural mammalian populations from Chernobyl.,2016
+clinical,129,0.016308,37991619,Association of nuclear cataract prevalence with UV radiation and heat load in lens of older people -five city study.,2023
+clinical,130,0.016224,25860848,"The effects of Nigella sativa oil, thymoquinone, propolis, and caffeic acid phenethyl ester on radiation-induced cataract.",2016
+clinical,131,0.016046,16087845,Cosmic radiation increases the risk of nuclear cataract in airline pilots: a population-based case-control study.,2005
+clinical,132,0.015885,37565958,"Retinopathy, Optic Neuropathy, and Cataract in Childhood Cancer Survivors Treated With Radiation Therapy: A PENTEC Comprehensive Review.",2024
+clinical,133,0.015838,11542748,Cataractogenesis from high-LET radiation and the Casarett model.,1983
+clinical,134,0.015729,32132563,"Effects of chronic low-dose radiation on cataract prevalence and characterization in wild boar (Sus scrofa) from Fukushima, Japan.",2020
+clinical,135,0.015727,28746371,Ionizing radiation response of primary normal human lens epithelial cells.,2017
+clinical,136,0.015073,25207034,The Protective Effect of Curcumin on Ionizing Radiation-induced Cataractogenesis in Rats.,2012
+clinical,137,0.014846,39220446,Ferroptosis: a new perspective on the pathogenesis of radiation-induced cataracts.,2024
+clinical,138,0.014783,2095321,Effect of ultraviolet-B radiation on protein synthesis in cultured lens epithelial cells.,1990
+clinical,139,0.01453,16044219,[The influence of ionizing radiation on the development of posterior capsule opacification in vitro].,2005
+clinical,140,0.014468,14924025,Cataract formation following whole body irradiation.,1952
+clinical,141,0.014372,19517034,Non-thermal electromagnetic radiation damage to lens epithelium.,2008
+clinical,142,0.014254,6431351,Mechanisms of senile cataract formation.,1984
+clinical,143,0.014232,39186870,A novel cataract-related mutation R10P in γA-crystallin increases susceptibility to thermal shock and ultraviolet radiation of γA-crystallin.,2024
+clinical,144,0.014231,8239248,Cataract formation after bone marrow transplantation.,1993
+clinical,145,0.014162,3821762,Radiation-induced forward and reverse specific locus mutations and dominant cataract mutations in treated strain BALB/c and DBA/2 male mice.,1987
+clinical,146,0.01401,16915402,The effect of L-carnitine in the prevention of ionizing radiation-induced cataracts: a rat model.,2007
+clinical,147,0.013928,8216017,Bone marrow transplantation and cataract development.,1993
+clinical,148,0.013844,6118668,Cataract--the ultraviolet risk factor.,1981
+clinical,149,0.013813,20095851,Effects of estrogen and gender on cataractogenesis induced by high-LET radiation.,2010
+clinical,150,0.013701,3959814,[Dose-effect relationship based on frequency of occurrence of radiation cataracts].,1986
+clinical,151,0.013425,11020578,Cataract-free interval and severity of cataract after total body irradiation and bone marrow transplantation: influence of treatment parameters.,2000
+clinical,152,0.013417,31442279,A biologically based mathematical model for spontaneous and ionizing radiation cataractogenesis.,2019
+clinical,153,0.013328,8221906,Near-UV radiation disrupts filamentous actin in lens epithelial cells.,1993
+clinical,154,0.013305,9865182,[The characteristics of the clinical course in individual types of radiation-induced cataracts].,1998
+clinical,155,0.013195,23348192,Phacoemulsification of irradiation cataract after brachytherapy.,2013
+clinical,156,0.013097,8992503,Structural and functional changes in catalase induced by near-UV radiation.,1996
+clinical,157,0.013092,3956604,Morphological and cell volume changes in the rat lens during the formation of radiation cataracts.,1986
+clinical,158,0.013068,34324666,Early Responses to Low-Dose Ionizing Radiation in Cellular Lens Epithelial Models.,2022
+clinical,159,0.013024,4636858,[Today's significance of irradiation cataract].,1972
+clinical,160,0.01301,17474785,Dosimetry for a study of low-dose radiation cataracts among Chernobyl clean-up workers.,2007
+clinical,161,0.012927,19255148,Ovarian hormone modulation of radiation-induced cataractogenesis: dose-response studies.,2009
+clinical,162,0.012897,12717744,Ultraviolet radiation modulates nuclear factor kappa B activation in human lens epithelial cells.,2003
+clinical,163,0.012792,10359347,Effects of UV-A radiation on lens epithelial NaK-ATPase in organ culture.,1999
+clinical,164,0.01274,25687882,Role of carcinogenesis related mechanisms in cataractogenesis and its implications for ionizing radiation cataractogenesis.,2015
+clinical,165,0.012725,2080428,Radiation cataractogenesis induced by neutron or gamma irradiation in the rat lens is reduced by vitamin E.,1990
+clinical,166,0.012716,32236567,Protective effects of calbindin‑D28K on the UVB radiation‑induced apoptosis of human lens epithelial cells.,2020
+clinical,167,0.012705,29621062,Radiation-induced Cataracts in Children With Brain Tumors Receiving Craniospinal Irradiation.,2018
+clinical,168,0.012657,7968568,"Estimates of the radiation-induced mutation frequencies to recessive visible, dominant cataract and enzyme-activity alleles in germ cells of AKR, BALB/c, DBA/2 and (102xC3H)F1 mice.",1994
+clinical,169,0.012538,2193848,Irradiation cataract in children after bone marrow transplantation.,1990
+clinical,170,0.012337,10900425,Ionizing radiation-induced death in bovine lens epithelial cells: mechanisms and influence of irradiation dose rate.,2000
+clinical,171,0.012192,11992383,Lens epithelial cell protection by aminothiol WR-1065 and anetholedithiolethione from ionizing radiation.,2001
+clinical,172,0.012163,25445170,The mechanism of UVB irradiation induced-apoptosis in cataract.,2015
+clinical,173,0.012144,33652474,Radiation-induced DNA Damage and Repair in Lens Epithelial Cells of both Ptch1(+/-) and Ercc2(+/-) Mutated Mice.,2022
+clinical,174,0.011968,24261552,"The role of age, sex and steroid sex hormones in radiation cataractogenesis.",2013
+clinical,175,0.011896,31841490,CLINICAL TYPES OF CATARACTS IN A LONG-TERM PERIOD AFTER ACUTE RADIATION SICKNESS.,2019
+clinical,176,0.011862,18334943,Radiation cataracts: mechanisms involved in their long delayed occurrence but then rapid progression.,2008
+clinical,177,0.011794,11857775,Selective induction of mitogen-activated protein kinases in human lens epithelial cells by ultraviolet radiation.,2002
+clinical,178,0.011753,31222558,Lens Identification to Prevent Radiation-Induced Cataracts Using Convolutional Neural Networks.,2019
+clinical,179,0.011751,979041,[Aging of the lens and cataract (author's transl)].,1976
+clinical,180,0.011486,14155864,CATARACT DEVELOPMENT AFTER EMBRYONIC AND FETAL X-IRRADIATION.,1964
+clinical,181,0.011438,29667481,Effects of ionizing radiation on telomere length and telomerase activity in cultured human lens epithelium cells.,2019
+clinical,182,0.011381,35917999,The role of oxygen and the Goldilocks range in the development of cataracts induced by space radiation in US astronauts.,2022
+clinical,183,0.011317,33732307,Effects of neutron radiation on Nrf2-regulated antioxidant defense systems in rat lens.,2021
+clinical,184,0.011224,25227496,Dose response for radiation cataractogenesis: a meta-regression of hematopoietic stem cell transplantation regimens.,2015
+clinical,185,0.01119,27919334,Ionizing radiation induced cataracts: Recent biological and mechanistic developments and perspectives for future research.,2016
+clinical,186,0.011082,31097153,Cataractogenic load - A concept to study the contribution of ionizing radiation to accelerated aging in the eye lens.,2019
+clinical,187,0.011055,3872820,[Immunologic characteristics of cataracts in persons having occupational contacts with sources of ionizing radiation].,1985
+clinical,188,0.010953,40226868,In Vivo Dose-Response Effect of 300 nm UV Radiation on the Ocular Lens Epithelial Cells Count.,2025
+clinical,189,0.010935,29235993,Raman micro-spectroscopy analysis of human lens epithelial cells exposed to a low-dose-range of ionizing radiation.,2018
+clinical,190,0.010863,37188435,Low-dose ionizing radiation: Effects on the proliferation and migration of lens epithelial cells via activation of the Wnt/β-catenin pathway.,2023
+clinical,191,0.01085,39850981,Occupational exposures and age-related cataract: A review.,2024
+clinical,192,0.010806,14301192,HEREDITARY CATARACT INDUCED BY X-IRRADIATION OF YOUNG RATS.,1965
+clinical,193,0.010766,9229855,[Anti-cataract activity of a vitamin E analog].,1996
+clinical,194,0.010699,569963,Ultrastructural lens changes in X-ray induced cataract of the rat.,1978
+clinical,195,0.010645,33984859,Radiation-Induced Lens Opacity and Cataractogenesis: A Lifetime Study Using Mice of Varying Genetic Backgrounds.,2022
+clinical,196,0.010458,1483339,Effects of 2-mercaptopropionylglycine on the development of X-ray-induced cataract in rats.,1992
+clinical,197,0.010372,108401,Acute microwave irradiation and cataract formation in rabbits and monkeys.,1978
+clinical,198,0.01031,19901216,Risk of cataract extraction among adult retinoblastoma survivors.,2009
+clinical,199,0.010286,8880954,Use of subjective and nonsubjective methodologies to evaluate lens radiation damage in exposed populations--an overview.,1996
+clinical,200,0.010237,25924630,"Nonlinear ionizing radiation-induced changes in eye lens cell proliferation, cyclin D1 expression and lens shape.",2015
+clinical,201,0.010192,37626928,The Radiobiological Characterization of Human and Porcine Lens Cells Suggests the Importance of the ATM Kinase in Radiation-Induced Cataractogenesis.,2023
+clinical,202,0.010147,30395761,The use of in vitro transcriptional data to identify thresholds of effects in a human lens epithelial cell-line exposed to ionizing radiation.,2019
+clinical,203,0.010136,32897800,"Etiology of posterior subcapsular cataracts based on a review of risk factors including aging, diabetes, and ionizing radiation.",2020
+clinical,204,0.010117,14556319,"Sequential effects of ultraviolet radiation on the histomorphology, cell density and antioxidative status of the lens epithelium--an in vivo study.",2003
+clinical,205,0.009966,39117137,The role of the SIRT1/NF-κB/NLRP3 pathway in the pyroptosis of lens epithelial cells under shortwave blue light radiation.,2024
+clinical,206,0.009919,5756761,[Galactose cataract of young rats following whole-body irradiation].,1968
+clinical,207,0.009637,41074164,Drug loaded cerium oxide nanozymes prevent radiation-Induced cataracts via suppressing the cGAS-STING pathway.,2025
+clinical,208,0.009632,29049739,Cataract Avoidance With Proton Therapy in Ocular Melanomas.,2017
+clinical,209,0.00963,35550196,The protective mechanism of Grx2 in ultraviolet-B (UVB)-induced cataract formation.,2022
+clinical,210,0.009625,1873589,The development of cataract in children as a late side-effect of bone marrow transplantation.,1991
+clinical,211,0.009589,3778857,Regression of Labrador keratopathy following cataract extraction.,1986
+clinical,212,0.009586,23644096,Caffeine eye drops protect against UV-B cataract.,2013
+clinical,213,0.009556,35592532,Ferulic Acid Protects Human Lens Epithelial Cells against Ionizing Radiation-Induced Oxidative Damage by Activating Nrf2/HO-1 Signal Pathway.,2022
+clinical,214,0.009541,14487936,Ray cataract in the lens of the eye caused by wounding after x-irradiation.,1962
+clinical,215,0.009489,23222480,Characterization of molecular mechanisms of in vivo UVR induced cataract.,2012
+clinical,216,0.009481,26331596,Cataract after allogeneic hematopoietic stem cell transplantation in childhood.,2016
+clinical,217,0.009469,4048273,"Natural and radiation-induced cataracts in man and mouse, and natural macular degeneration in man: proposed mechanisms.",1985
+clinical,218,0.009409,7656144,Cataract development in adult bone marrow transplant recipients.,1995
+clinical,219,0.009369,11835833,[Data analysis on epidemiologic survey of cataract in China].,1999
+clinical,220,0.009331,12822334,"[""Cataract of metallurgists"" in workers of the oxygen-converter production].",2003
+clinical,221,0.009211,820860,Proceedings: Acute microwave irradiation and cataract formation in rabbits and monkeys.,1976
+clinical,222,0.009139,13402549,Experimental investigations on cataract formation following whole-body roentgen irradiation.,1957
+clinical,223,0.009104,8720900,Lens epithelial cell apoptosis is an early event in the development of UVB-induced cataract.,1996
+clinical,224,0.009104,522870,Dominant cataract mutations induced by gamma-irradiation of male mice.,1979
+clinical,225,0.009042,8259068,Excessive water drinking and cataract formation: a case report.,1993
+clinical,226,0.009023,3988618,Pterygia as cause of post-cataract with-the-rule astigmatism.,1985
+clinical,227,0.00897,11172965,Low-dose-rate ionizing irradiation for inhibition of secondary cataract formation.,2001
+clinical,228,0.008874,11952491,Cataract in children after bone marrow transplantation: relation to conditioning regimen.,2002
+clinical,229,0.008778,41347801,HMGB1 mediates low-dose ionizing radiation-induced Wnt/β-catenin activation in SRA01/04 cells: Mechanistic clues to early cataractogenesis.,2026
+clinical,230,0.00866,3019964,Radioprotection against cataract formation by WR-77913 in gamma-irradiated rats.,1986
+clinical,231,0.008652,1562251,Cataract extraction after proton beam irradiation for malignant melanoma of the eye.,1992
+clinical,232,0.00865,4036251,[Aging of lens epithelial cells and their possible effect on lens opacity (senile cataract)].,1985
+clinical,233,0.00861,19578788,UVB radiation induces human lens epithelial cell migration via NADPH oxidase-mediated generation of reactive oxygen species and up-regulation of matrix metalloproteinases.,2009
+clinical,234,0.008596,20825640,Occupational cataracts and lens opacities in interventional cardiology (O'CLOC study): are X-Rays involved? Radiation-induced cataracts and lens opacities.,2010
+clinical,235,0.008593,4248420,[Cataract due to accidental acute total atomic irradiation in Yugoslavia in 1958].,1970
+clinical,236,0.008569,40951443,SMP30 Attenuates Lens Epithelial Cells Pyroptosis of Cataract via the Downregulation of p-STAT3.,2025
+clinical,237,0.008522,27094070,[Impact of age-related cataract on regulation of circadian rhythm in elderly].,2016
+clinical,238,0.008493,6183901,A retrospective study of cataract formation in 96 patients treated with PUVA.,1982
+clinical,239,0.008484,3699106,Effects of bendazac L-lysine salt on X-ray-induced cataract in the rabbit lens.,1986
+clinical,240,0.008367,11955752,Cataract after total body irradiation and bone marrow transplantation: degree of visual impairment.,2002
+clinical,241,0.008366,2828097,Inhibition of phase separation by reagents that prevent X-irradiation cataract in vivo.,1987
+clinical,242,0.008356,32305986,Up-Regulation of GATA4 Regulates Human Lens Epithelial Cell Function in Age-Related Cataract.,2020
+clinical,243,0.008337,39395618,FYCO1 regulates autophagy and senescence via PAK1/p21 in cataract.,2024
+clinical,244,0.008313,17725615,Visual outcome and cataract development after allogeneic stem-cell transplantation in children.,2007
+clinical,245,0.008302,22994213,DNA damage in lens epithelium of cataract patients in vivo and ex vivo.,2013
+clinical,246,0.008293,28632030,Ultraviolet B Radiation Stimulates the Interaction between Nuclear Factor of Activated T Cells 5 (NFAT5) and Nuclear Factor-Kappa B (NF-κB) in Human Lens Epithelial Cells.,2017
+clinical,247,0.008272,33631790,"On the Nature of Murine Radiation-Induced Subcapsular Cataracts: Optical Coherence Tomography-Based Fine Classification, In Vivo Dynamics and Impact on Visual Acuity.",2022
+clinical,248,0.008245,27116211,Cataract development in patients treated with proton beam therapy for uveal melanoma.,2016
+clinical,249,0.008082,25668941,[Deceleration of cataract development in rats under the action of N-acetylcarnosine and D-pantethine mixture].,2014
+clinical,250,0.008074,11989353,"[Cataract in children after autologous bone marrow transplantation. A common, but curable complication].",2002
+clinical,251,0.008057,3338915,The potential for irradiation of the lens and cataract induction by incorporated alpha-emitting radionuclides.,1988
+clinical,252,0.00799,30227115,BLM can regulate cataract progression by influencing cell vitality and apoptosis.,2019
+clinical,253,0.007988,9603298,Experimentally induced steroid cataract in the rat: a scanning electron microscopic study.,1997
+clinical,254,0.00795,2704794,Accelerated heavy particles and the lens. III. Cataract enhancement by dose fractionation.,1989
+clinical,255,0.007876,21508010,Exploring the possibility of early cataract diagnostics based on tryptophan fluorescence.,2011
+clinical,256,0.007776,6669360,Scanning electron microscopy of X-ray-induced cataract in mice on normal and galactose diet.,1983
+clinical,257,0.007701,39150372,Lens Fragmentation with Picosecond Laser Pulses After Artificial Cataract Induction with Microwaves.,2024
+clinical,258,0.007696,1850851,Late cataractogenesis in rhesus monkeys irradiated with protons and radiogenic cataract in other species.,1991
+clinical,259,0.007577,8927308,Glucocorticoid-induced cataract of the developing chick embryo-prevention by propylene glycol.,1995
+clinical,260,0.007564,8449022,Glutathione isopropyl ester (YM737) inhibits the progression of X-ray-induced cataract in rats.,1993
+clinical,261,0.007536,25312242,MicroRNA-125b inhibits lens epithelial cell apoptosis by targeting p53 in age-related cataract.,2014
+clinical,262,0.007495,33303795,DNA damage in lens epithelial cells exposed to occupationally-relevant X-ray doses and role in cataract formation.,2020
+clinical,263,0.007452,11557311,In vitro photochemical cataract in mice lacking copper-zinc superoxide dismutase.,2001
+clinical,264,0.007449,8752314,Cataract in atomic bomb survivors based on a threshold model and the occurrence of severe epilation.,1996
+clinical,265,0.007439,33564635,Evaluating Dose-response of Cataract Induction in Radiotherapy of Head and Neck Cancers Patients.,2021
+clinical,266,0.007375,3343574,"Thyroid carcinoma, cataract and hearing loss in a patient after irradiation for facial hemangioma.",1988
+clinical,267,0.007352,35743984,"Influence of Visible Violet, Blue and Red Light on the Development of Cataract in Porcine Lenses.",2022
+clinical,268,0.007326,30833006,[Rapidly progressing cataract in contact with ciliary body melanoma after proton-beam irradiation].,2019
+clinical,269,0.007277,2715676,Testing a possible cocataractogenic potential of befunolol (Glauconex) with animal cataract models.,1989
+clinical,270,0.007263,13967391,Development of x-ray-induced lamellar cataract in the newborn mouse in relation to age at time of irradiation.,1962
+clinical,271,0.007239,3142804,"Effect of an aldose reductase inhibitor, AL-1576, on the development of UV-B and X-ray cataract.",1988
+clinical,272,0.007154,20438020,Evaluation of the Calhoun Vision UV Light Adjustable Lens implanted following cataract removal.,2010
+clinical,273,0.007136,39046354,A role for YAP/FOXM1/Nrf2 axis in oxidative stress and apoptosis of cataract induced by UVB irradiation.,2024
+clinical,274,0.007132,29436594,UVB induces apoptosis via downregulation of CALML3-dependent JNK1/2 and ERK1/2 pathways in cataract.,2018
+clinical,275,0.007054,2591500,"Structural conversions of crystallins under senile cataract, dehydration and UV-irradiation studied by X-ray diffraction.",1989
+clinical,276,0.007036,30690025,Topical administration of a ROCK inhibitor prevents anterior subcapsular cataract induced by UV-B irradiation.,2019
+clinical,277,0.007029,28528950,"Effects of cataract-causing mutations W59C and W151C on βB2-crystallin structure, stability and folding.",2017
+clinical,278,0.007028,13730577,[Studies on the changes of the ultra structure in epithelial cells of lens and ciliary body at experimental beta irradiation cataract].,1961
+clinical,279,0.006978,5759754,[Cataract of secondary atomic origin due to accidental acute total irradiation occurring in Yugoslavia in 1958].,1968
+clinical,280,0.006948,37238733,Insight into Pathogenic Mechanism Underlying the Hereditary Cataract Caused by βB2-G149V Mutation.,2023
+clinical,281,0.006913,39804629,Targeted Activation of OGG1 Inhibits Paraptosis in Lens Epithelial Cells of Early Age-Related Cortical Cataract.,2025
+clinical,282,0.006865,35513103,A novel cataract-causing mutation Ile82Met of γA crystallin trends to aggregate with unfolding intermediate.,2022
+clinical,283,0.006804,19661349,Induction of severe cataract and late renal dysfunction following total body irradiation: dose-effect relationships.,2009
+clinical,284,0.006802,8883095,A new steroid-induced cataract model in the rat: long-term prednisolone applications with a minimum of X-irradiation.,1996
+clinical,285,0.006749,21670697,Role of ultraviolet irradiation and oxidative stress in cataract formation-medical prevention by nutritional antioxidants and metabolic agonists.,2011
+clinical,286,0.006731,28392351,TUG1 promotes lens epithelial cell apoptosis by regulating miR-421/caspase-3 axis in age-related cataract.,2017
+clinical,287,0.006718,11955751,Dose-effect relationship for cataract induction after single-dose total body irradiation and bone marrow transplantation for acute leukemia.,2002
+clinical,288,0.006712,1748172,[Marked difference in sensitivity to gamma-ray-induced cataract between BALB/c and CBA-C3H strain mice].,1991
+clinical,289,0.006681,8883090,UV-b-induced cataract model in brown-Norway rat eyes combined with preadministration of buthionine sulfoximine.,1996
+clinical,290,0.00668,21031598,A novel CRYGD mutation (p.Trp43Arg) causing autosomal dominant congenital cataract in a Chinese family.,2011
+clinical,291,0.00668,11133865,Characterization of a 1-bp deletion in the gammaE-crystallin gene leading to a nuclear and zonular cataract in the mouse.,2001
+clinical,292,0.006639,11294009,Effect of He-Ne laser treatment on the level of lipid peroxidation products in experimental cataract of rabbit eyes.,2000
+clinical,293,0.006629,8469731,[The occurrence of cataract in rats as one of the factors worsening the quality of their lives in the late periods after whole-body and partial irradiation].,1993
+clinical,294,0.006618,21599457,Polymorphisms of the DNA repair genes XPD and XRCC1 and the risk of age-related cataract development in Han Chinese.,2011
+clinical,295,0.006609,29857103,The cataract-causing mutation G75V promotes γS-crystallin aggregation by modifying and destabilizing the native structure.,2018
+clinical,296,0.006601,9810149,Correlation between UVB irradiation and the proportion of cataract--an epidemiological study based on a nationwide patient survey in Japan.,1998
+clinical,297,0.006593,21872939,Clinical evaluation of an ultraviolet light adjustable intraocular lens implanted after cataract removal: eighteen months follow-up.,2011
+clinical,298,0.006552,3666062,In vitro studies of microwave-induced cataract. II. Comparison of damage observed for continuous wave and pulsed microwaves.,1987
+clinical,299,0.006537,33508783,CircMRE11A_013 binds to UBXN1 and integrates ATM activation enhancing lens epithelial cells senescence in age-related cataract.,2021
+clinical,300,0.006508,23236454,The congenital cataract-linked A2V mutation impairs tetramer formation and promotes aggregation of βB2-crystallin.,2012
+clinical,301,0.006498,27023263,The Risk of Cataract among Survivors of Childhood and Adolescent Cancer: A Report from the Childhood Cancer Survivor Study.,2016
+clinical,302,0.006388,13846786,[Cataract as a sequel of the irradiation of peri-ocular angiomas by means of close-focus roentgen rays in children].,1960
+clinical,303,0.006358,35994266,Zebrafish (Danio rerio) Is an Economical and Efficient Animal Model for Screening Potential Anti-cataract Compounds.,2022
+clinical,304,0.00633,5892324,[Experimental study on neutron induced cataract. 3. Histological changes in crystalline lens of rabbits following fast neutron irradiation].,1964
+clinical,305,0.006272,26991007,Aggregation of Trp > Glu point mutants of human gamma-D crystallin provides a model for hereditary or UV-induced cataract.,2016
+clinical,306,0.00626,37739288,Cataract-causing mutations S78F and S78P of γD-crystallin decrease protein conformational stability and drive aggregation.,2023
+clinical,307,0.006204,40368151,Grx2 maintains GSH/GSSG homeostasis to enhance GPX4-mediated ferroptosis defense in UVB irradiation induced cataract.,2025
+clinical,308,0.006177,18588875,Mitochondrial function and redox control in the aging eye: role of MsrA and other repair systems in cataract and macular degenerations.,2009
+clinical,309,0.006163,24116693,Prevalence and risk factors of cataract after chemotherapy with or without central nervous system irradiation for childhood acute lymphoblastic leukaemia: an LEA study.,2014
+clinical,310,0.006041,20806081,"X-ray induced cataract is preceded by LEC loss, and coincident with accumulation of cortical DNA, and ROS; similarities with age-related cataracts.",2010
+clinical,311,0.006034,21541328,Orally active multi-functional antioxidants delay cataract formation in streptozotocin (type 1) diabetic and gamma-irradiated rats.,2011
+clinical,312,0.006009,14558926,Severe Graves' ophthalmopathy after retrobulbar anesthesia for cataract extraction in a patient with mild stable thyroid eye disease.,2003
+clinical,313,0.006006,31282110,lncRNA H19 contributes to oxidative damage repair in the early age-related cataract by regulating miR-29a/TDG axis.,2019
+clinical,314,0.005996,23927022,Glutathione S-transferase omega-2 polymorphism Asn142Asp modifies the risk of age-related cataract in smokers and subjects exposed to ultraviolet irradiation.,2014
+clinical,315,0.005962,38360245,Cataract-related variant R114C increases βA3-crystallin susceptibility to environmental stresses by disrupting the protein senior structure.,2024
+clinical,316,0.005936,37148932,Cataract-causing variant Q70P damages structural stability of βB1-crystallin and increases its tendency to form insoluble aggregates.,2023
+clinical,317,0.005924,35359596,Cataract-Causing S93R Mutant Destabilized Structural Conformation of βB1 Crystallin Linking With Aggregates Formation and Cellular Viability.,2022
+clinical,318,0.005872,5481461,[Influence of irradiation dosage on latency time in rabbit cataract. Determination of relative biological efficacity of 14 MeV neutrons].,1970
+clinical,319,0.005835,9439574,"Cat3vl and Cat3vao cataract mutations on mouse chromosome 10: phenotypic characterization, linkage studies and analysis of candidate genes.",1997
+clinical,320,0.005795,15486777,Effects of oral Ginkgo biloba supplementation on cataract formation and oxidative stress occurring in lenses of rats exposed to total cranium radiotherapy.,2004
+clinical,321,0.005714,32234236,The cataract-related S39C variant increases γS-crystallin sensitivity to environmental stress by destroying the intermolecular disulfide cross-links.,2020
+clinical,322,0.005643,4544403,[Investigations on the latency period of galactose cataract of rats. Influence of x-irradiation and time of diet application with animals of different age (author's transl)].,1974
+clinical,323,0.005575,22072936,"Anti-UVC irradiation and metal chelation properties of 6-benzoyl-5,7-dihydroxy-4-phenyl-chromen-2-one: an implications for anti-cataract agent.",2011
+clinical,324,0.005234,33278449,Cataract-causing mutations L45P and Y46D promote γC-crystallin aggregation by disturbing hydrogen bonds network in the second Greek key motif.,2021
+clinical,325,0.005226,27179410,MicroRNA let-7b induces lens epithelial cell apoptosis by targeting leucine-rich repeat containing G protein-coupled receptor 4 (Lgr4) in age-related cataract.,2016
+clinical,326,0.005184,14194875,"[CHROMATOGRAPHIC EXAMINATION OF AMINO ACIDS, SUGAR AND CARBOXYLIC ACIDS IN THE AQUEOUS HUMOR OF THE HEALTHY EYE, AFTER ROENTGEN IRRADIATION AND IN TRAUMATIC CATARACT IN RABBITS].",1964
+clinical,327,0.005174,24798334,UVA light-excited kynurenines oxidize ascorbate and modify lens proteins through the formation of advanced glycation end products: implications for human lens aging and cataract formation.,2014
+clinical,328,0.0,10333767,Ultraviolet irradiation (UVB) interrupts calcium cell signaling in lens epithelial cells.,1999
+clinical,329,0.0,10342377,DNA repair and survival in human lens epithelial cells with extended lifespan.,1999
+clinical,330,0.0,10396203,Differential induction of proto-oncogene expression and cell death in ocular tissues following ultraviolet irradiation of the rat eye.,1999
+clinical,331,0.0,10873989,Radiotherapy for age related macular degeneration causes transient lens transparency changes.,2000
+clinical,332,0.0,10943964,Cataracts after autologous bone marrow transplantation in children.,2000
+clinical,333,0.0,10948406,[Probability of lens opacity and mature cataracts due to irradiation at various LET values].,2000
+clinical,334,0.0,11025644,Particle irradiation induces FGF2 expression in normal human lens cells.,2000
+clinical,335,0.0,11095913,Morphological observation on cell death and phagocytosis induced by ultraviolet irradiation in a cultured human lens epithelial cell line.,2000
+clinical,336,0.0,11258123,[Vitamins C and E protect cultures of bovine lens epithelium from the damaging effects of blue light (430 nm) and UVA light (300-400 nm)].,2001
+clinical,337,0.0,1131350,Laser-phakopuncture in the treatment of soft cataracts.,1975
+clinical,338,0.0,11431434,Overexpression of H- and L-ferritin subunits in lens epithelial cells: Fe metabolism and cellular response to UVB irradiation.,2001
+clinical,339,0.0,11723804,Photooxidation of lens proteins with xanthurenic acid: a putative chromophore for cataractogenesis.,2001
+clinical,340,0.0,11776988,Modulation of lens cell adhesion molecules by particle beams.,2001
+clinical,341,0.0,11960270,Cataracts in patients receiving stem cell transplantation after conditioning with total body irradiation.,2002
+clinical,342,0.0,12035517,[Potentiation of the cataractogenic effect of light by dimethylsulfoxide and adrenaline].,2001
+clinical,343,0.0,12243552,Evaluation of fractionated total body irradiation and dose rate on cataractogenesis in bone marrow transplantation.,2002
+clinical,344,0.0,12539596,Expression of P53 during lens epithelial cell apoptosis induced by ultraviolet.,2001
+clinical,345,0.0,12607815,Glycated proteins can enhance photooxidative stress in aged and diabetic lenses.,2002
+clinical,346,0.0,12733656,"The effect of UVB irradiation on ferritin subunit synthesis, ferritin assembly and Fe metabolism in cultured canine lens epithelial cells.",2003
+clinical,347,0.0,12826669,Hyperproliferation and p53 status of lens epithelial cells derived from alphaB-crystallin knockout mice.,2003
+clinical,348,0.0,12882796,The effect of up- and downregulation of MnSOD enzyme on oxidative stress in human lens epithelial cells.,2003
+clinical,349,0.0,12971414,Induction and repair of DNA strand breaks in bovine lens epithelial cells after high LET irradiation.,2003
+clinical,350,0.0,13984089,The regeneration of the contents of the lens capsules of rabbits after removal of cataracts induced by x-irradiation.,1962
+clinical,351,0.0,1436982,X-ray induced DNA strand break induction and rejoining in cultured bovine lens epithelial cells.,1992
+clinical,352,0.0,14634019,2-ammonio-6-(3-oxidopyridinium-1-yl)hexanoate (OP-lysine) is a newly identified advanced glycation end product in cataractous and aged human lenses.,2004
+clinical,353,0.0,14752105,Cell type-specific activation of intracellular transglutaminase 2 by oxidative stress or ultraviolet irradiation: implications of transglutaminase 2 in age-related cataractogenesis.,2004
+clinical,354,0.0,15051481,The effects of sub-solar levels of UV-A and UV-B on rabbit corneal and lens epithelial cells.,2004
+clinical,355,0.0,15336502,"Human alphaA- and alphaB-crystallins prevent UVA-induced apoptosis through regulation of PKCalpha, RAF/MEK/ERK and AKT signaling pathways.",2004
+clinical,356,0.0,15465651,Surfactant and UV-B-induced damage of the cultured bovine lens.,2004
+clinical,357,0.0,15570017,Xanthophylls and alpha-tocopherol decrease UVB-induced lipid peroxidation and stress signaling in human lens epithelial cells.,2004
+clinical,358,0.0,15638096,Protective role of intramuscularly administered vitamin E on the levels of lipid peroxidation and the activities of antioxidant enzymes in the lens of rats made cataractous with gamma-irradiation.,2004
+clinical,359,0.0,15644493,The xenobiotic-metabolizing enzymes arylamine N-acetyltransferases in human lens epithelial cells: inactivation by cellular oxidants and UVB-induced oxidative stress.,2005
+clinical,360,0.0,15669141,"Human alphaA- and alphaB-crystallins prevent UVA-induced apoptosis through regulation of PKCalpha, RAF/MEK/ERK and AKT signaling pathways.",2004
+clinical,361,0.0,15811753,Cellular death mediated by nuclear factor kappa B (NF-kappaB) translocation in cultured human lens epithelial cells after ultraviolet-B irradiation.,2005
+clinical,362,0.0,15938814,[The effect of UV-irradiation on telomerase activity and other stress-related proteins in human lens epithelial cells].,2005
+clinical,363,0.0,16187763,"Effects of iron ions, protons and X rays on human lens cell differentiation.",2005
+clinical,364,0.0,16193392,Growth retardation and bilateral cataracts followed by anaplastic meningioma 23 years after high-dose cranial and whole-body irradiation for acute lymphoblastic leukemia: case report and review of the literature.,2005
+clinical,365,0.0,16434844,Histopathological changes of testes and eyes by neutron irradiation with boron compounds in mice.,2006
+clinical,366,0.0,16814067,Active oxygen processing for acrylic intraocular lenses to prevent posterior capsule opacification.,2006
+clinical,367,0.0,16896921,Evaluation of advanced glycation end-products in diabetic and inherited canine cataracts.,2007
+clinical,368,0.0,16939468,Ultraviolet irradiation up-regulates telomerase transcription and activity in lens epithelial cells.,2006
+clinical,369,0.0,17011595,Effects of 1.8 GHz radiofrequency field on DNA damage and expression of heat shock protein 70 in human lens epithelial cells.,2006
+clinical,370,0.0,17386139,[UV-induced DNA damage and protective effects of antioxidants on DNA damage in human lens epithelial cells studied with comet assay].,2006
+clinical,371,0.0,17390731,Cataracts among Chernobyl clean-up workers: implications regarding permissible eye exposures.,2007
+clinical,372,0.0,17900232,Induction of ultraviolet cataracts in vitro: prevention by pyruvate.,2007
+clinical,373,0.0,18234258,Phototoxicity and cytotoxicity of fullerol in human lens epithelial cells.,2008
+clinical,374,0.0,18784447,Protective effects of epigallocatechin gallate after UV irradiation of cultured human lens epithelial cells.,2008
+clinical,375,0.0,19281132,Difference in phototoxicity of cyclodextrin complexed fullerene [(gamma-CyD)2/C60] and its aggregated derivatives toward human lens epithelial cells.,2009
+clinical,376,0.0,2000454,"Relative cataractogenic effects of X rays, fission-spectrum neutrons, and 56Fe particles: a comparison with mitotic effects.",1991
+clinical,377,0.0,20374575,Coenzyme Q10 prevents human lens epithelial cells from light-induced apoptotic cell death by reducing oxidative stress and stabilizing BAX / Bcl-2 ratio.,2010
+clinical,378,0.0,2091898,Ultraviolet light induced DNA damage and repair in bovine lens epithelial cells.,1990
+clinical,379,0.0,21139685,The effect of phosphorylated Akt inhibition on posterior capsule opacification in an ex vivo canine model.,2010
+clinical,380,0.0,21245963,Ultraviolet B-induced expression of amphiregulin and growth differentiation factor 15 in human lens epithelial cells.,2011
+clinical,381,0.0,21270970,"In vitro ultraviolet-induced damage in human corneal, lens, and retinal pigment epithelial cells.",2011
+clinical,382,0.0,21283534,Carteolol hydrochloride suppresses the generation of reactive oxygen species and rescues cell death after ultraviolet irradiation of cultured lens epithelial cells.,2010
+clinical,383,0.0,21850160,Role of pirenoxine in the effects of catalin on in vitro ultraviolet-induced lens protein turbidity and selenite-induced cataractogenesis in vivo.,2011
+clinical,384,0.0,22879736,Phase contrast microscopy of living cells within the whole lens: spatial correlations and morphological dynamics.,2012
+clinical,385,0.0,23321930,Are mouse lens epithelial cells more sensitive to γ-irradiation than lymphocytes?,2013
+clinical,386,0.0,23453985,Hypericin-mediated photooxidative damage of α-crystallin in human lens epithelial cells.,2013
+clinical,387,0.0,23817774,UVB irradiation-induced dysregulation of plasma membrane calcium ATPase1 and intracellular calcium homeostasis in human lens epithelial cells.,2013
+clinical,388,0.0,23935827,Elevated frequency of cataracts in birds from chernobyl.,2013
+clinical,389,0.0,24022010,UV-B-induced DNA damage and repair in the mouse lens.,2013
+clinical,390,0.0,24060544,Zinc oxide nanoparticles inhibit Ca2+-ATPase expression in human lens epithelial cells under UVB irradiation.,2013
+clinical,391,0.0,24840866,Ionizing irradiation not only inactivates clonogenic potential in primary normal human diploid lens epithelial cells but also stimulates cell proliferation in a subset of this population.,2014
+clinical,392,0.0,24858487,Timing of cisplatin administration for chemoradiotherapy in transgenic mice bearing lens tumors.,2014
+clinical,393,0.0,25059545,UVB irradiation enhances TiO2 nanoparticle-induced disruption of calcium homeostasis in human lens epithelial cells.,2014
+clinical,394,0.0,25196478,Intermediate frequency magnetic field generated by a wireless power transmission device does not cause genotoxicity in vitro.,2014
+clinical,395,0.0,25951169,New mutation in the mouse Xpd/Ercc2 gene leads to recessive cataracts.,2015
+clinical,396,0.0,2622606,[A structural study of crystallins in the normal and cataractous crystalline lens by x-ray diffraction].,1989
+clinical,397,0.0,2703312,In vitro inhibition of lens epithelial cell growth by continuous wave Nd:YAG laser.,1989
+clinical,398,0.0,27855397,Inhibition of Cartilage Acidic Protein 1 Reduces Ultraviolet B Irradiation Induced-Apoptosis through P38 Mitogen-Activated Protein Kinase and Jun Amino-Terminal Kinase Pathways.,2016
+clinical,399,0.0,28221656,Protective role of intramuscularly administered vitamin E on the levels of lipid peroxidation and the activitiesof antioxidant enzymes in the lens of rats made cataractous with gamma-irradiation.,2004
+clinical,400,0.0,28454743,Amyloid β-Sheet Secondary Structure Identified in UV-Induced Cataracts of Porcine Lenses using 2D IR Spectroscopy.,2017
+clinical,401,0.0,29141388,[Effects of SMP-30 overexpression on apoptosis of human lens epithelial cells induced by ultraviolet B irradiation].,2017
+clinical,402,0.0,3016792,[Evaluation of the cataractogenic effect of 9 GeV protons].,1986
+clinical,403,0.0,30186472,Effects of UV on apoptotic factors in lens epithelial cells of an animal model.,2018
+clinical,404,0.0,30718229,Ultraviolet B-induced Otx2 expression in lens epithelial cells promotes epithelial-mesenchymal transition.,2019
+clinical,405,0.0,30721686,The Lens Opacities Classification System III Grading in Irradiated Uveal Melanomas to Characterize Proton Therapy-Induced Cataracts.,2019
+clinical,406,0.0,30844644,TRIM69 inhibits cataractogenesis by negatively regulating p53.,2019
+clinical,407,0.0,31999475,NF-κB/Cartilage Acidic Protein 1 Promotes Ultraviolet B Irradiation-Induced Apoptosis of Human Lens Epithelial Cells.,2020
+clinical,408,0.0,32838966,Down-regulation of CRTAC1 attenuates UVB-induced pyroptosis in HLECs through inhibiting ROS production.,2020
+clinical,409,0.0,32858158,Human cataractous lenses contain cross-links produced by crystallin-derived tryptophanyl and tyrosyl radicals.,2020
+clinical,410,0.0,33049272,CuInS/ZnS quantum dots modified intraocular lens for photothermal therapy of posterior capsule opacification.,2021
+clinical,411,0.0,33357724,Ganoderic acid A protects lens epithelial cells from UVB irradiation and delays lens opacity.,2020
+clinical,412,0.0,33376855,Comprehensive Profiling of Proteome and Ubiquitome Changes in Human Lens Epithelial Cell Line after Ultraviolet-B Irradiation.,2020
+clinical,413,0.0,33487044,Epigallocatechin gallate protects the human lens epithelial cell survival against UVB irradiation through AIF/endo G signalling pathways in vitro.,2021
+clinical,414,0.0,3375443,Recovery of murine lens epithelial cells from single and fractionated doses of X rays and neutrons.,1988
+clinical,415,0.0,34065666,UV Effect on Human Anterior Lens Capsule Macro-Molecular Composition Studied by Synchrotron-Based FTIR Micro-Spectroscopy.,2021
+clinical,416,0.0,34624334,Short-wavelength blue light contributes to the pyroptosis of human lens epithelial cells (hLECs).,2021
+clinical,417,0.0,34652259,Circular RNA erythrocyte membrane protein band 4.1 assuages ultraviolet irradiation-induced apoptosis of lens epithelial cells by stimulating 5'-bisphosphate nucleotidase 1 in a miR-24-3p-dependent manner.,2021
+clinical,418,0.0,3496288,Heavy ion effects on cellular DNA: strand break induction and repair in cultured diploid lens epithelial cells.,1987
+clinical,419,0.0,34967856,Mitotic Activation Around Wound Edges and Epithelialization Repair in UVB-Induced Capsular Cataracts.,2021
+clinical,420,0.0,35014443,Intraocular Lens with Mussel-Inspired Coating for Preventing Posterior Capsule Opacification via Photothermal Effect.,2021
+clinical,421,0.0,35039875,Epigallocatechin gallate enhances human lens epithelial cell survival after UVB irradiation via the mitochondrial signaling pathway.,2022
+clinical,422,0.0,35047350,Effect of nano-selenium loaded with lycium barbarum polysaccharide on the proliferation of lens epithelial cells after UVB damage in vitro.,2022
+clinical,423,0.0,35244650,A polydopamine-based photodynamic coating on the intraocular lens surface for safer posterior capsule opacification conquering.,2022
+clinical,424,0.0,35334159,SYVN1-mediated ubiquitination and degradation of MSH3 promotes the apoptosis of lens epithelial cells.,2022
+clinical,425,0.0,3588763,A histological study on the cataractogenic effects of heavy charged particles.,1987
+clinical,426,0.0,36110318,Two-dimensional ultrathin Ti(3)C(2) MXene nanosheets coated intraocular lens for synergistic photothermal and NIR-controllable rapamycin releasing therapy against posterior capsule opacification.,2022
+clinical,427,0.0,36173547,miR-125a-3p regulates apoptosis by suppressing TMBIM4 in lens epithelial cells.,2023
+clinical,428,0.0,36255103,Spin-Coating-Based Facile Annular Photodynamic Intraocular Lens Fabrication for Efficient and Safer Posterior Capsular Opacification Prevention.,2022
+clinical,429,0.0,36600895,"""NIR-triggered ROS storage"" photodynamic intraocular implant for high-efficient and safe posterior capsular opacification prevention.",2022
+clinical,430,0.0,3666064,Recovery of rat lens epithelial cells after total or partial X-irradiation.,1987
+clinical,431,0.0,36727354,In vitro assessment of the severity of deoxyribonucleic acid damage in different types of cataracts directly in lens epithelial cells.,2023
+clinical,432,0.0,37410087,"Electron, Photon, and Neutron Dose Conversion Coefficients of Lens and Non-Lens Tissues Using a Multi-Tissue Eye Model to Assess Risk of Cataracts and Retinitis.",2023
+clinical,433,0.0,38042221,Glycine recalibrates iron homeostasis of lens epithelial cells by blocking lysosome-dependent ferritin degradation.,2024
+clinical,434,0.0,38158484,NDRG2 Promotes Lens Epithelial Cells Senescence via NLRP3/Caspase1-Mediated Pyroptosis.,2024
+clinical,435,0.0,38281322,Polydopamine based photothermal/photodynamic synchronous coating modified intraocular lens for efficient and safer posterior capsule opacification prevention.,2024
+clinical,436,0.0,3859324,Cataracts in childhood leukaemia.,1985
+clinical,437,0.0,3867084,Some perspectives on cataractogenesis from heavy charged particles.,1985
+clinical,438,0.0,38802452,The impact of dose rate on responses of human lens epithelial cells to ionizing irradiation.,2024
+clinical,439,0.0,39084439,Truncation mutations of CRYGD gene in congenital cataracts cause protein aggregation by disrupting the structural stability of γD-crystallin.,2024
+clinical,440,0.0,3941031,Accelerated heavy particles and the lens II. Cytopathological changes.,1986
+clinical,441,0.0,39690481,SMP30 Alleviates Oxidative Stress and Regulates Ca(2+)-ATPase Activity in UVR-B-Induced Cataracts in Rats.,2025
+clinical,442,0.0,39697884,Biocompatibility of light responsive materials prepared for accommodative intraocular lenses manufacturing.,2024
+clinical,443,0.0,39756815,Down-regulation of E2F1 attenuates UVB-induced human lens epithelial cell oxidative stress and pyroptosis through inhibiting NLRP3.,2025
+clinical,444,0.0,3978069,Possible cataractogenic effect of radionuclides deposited within the eye from the blood stream.,1985
+clinical,445,0.0,40449868,Inhibiting effect of LIPUS on epithelial-mesenchymal transition in lens epithelial cells.,2025
+clinical,446,0.0,40980982,Action Spectrum of Visible Light for Human Lens Epithelial Cell Migration In Vitro.,2025
+clinical,447,0.0,41369736,TRIM69 alleviates ultraviolet B irradiation-induced ferroptosis by regulating p53 in human lens epithelial cells.,2026
+clinical,448,0.0,6289940,"[Crystalline lens ""tumor immunity""].",1982
+clinical,449,0.0,6378850,Cataracts after total body irradiation and marrow transplantation: a sparing effect of dose fractionation.,1984
+clinical,450,0.0,6493032,"Dystrophic calcification, cataracts, and enamel hypoplasia due to long-standing, privational vitamin D deficiency.",1984
+clinical,451,0.0,6568982,Cataracts and photochemical damage in the lens.,1984
+clinical,452,0.0,6965642,Hypophysectomy exerts a radioprotective effect on frog lens.,1980
+clinical,453,0.0,6978307,Effects of heavy ions on rabbit tissues: cataractogenesis.,1982
+clinical,454,0.0,7217627,[Ophthalmological use of pulsated Neodymium Yag lasers. Preoperative aperture of lenses previous setting in of artificial lenses and opening of secondary cataracts behind implants (author's transl)].,1981
+clinical,455,0.0,7253715,"Evolution of the distribution, proliferation and ultraviolet repair capacity of rat lens epithelial cells as a function of maturation and aging.",1981
+clinical,456,0.0,7307535,Cataractogenesis in the X-irradiated rabbit eye.,1981
+clinical,457,0.0,7634990,A review of the evidence that ultraviolet irradiation is a risk factor in cataractogenesis.,1994
+clinical,458,0.0,7634992,UV-mediated cataractogenesis: a radical perspective.,1994
+clinical,459,0.0,7790252,Cataracts after bone marrow transplantation: long-term follow-up of adults treated with fractionated total body irradiation.,1995
+clinical,460,0.0,7924406,Degradation of native and oxidized beta- and gamma-crystallin using bovine lens epithelial cell and rabbit reticulocyte extracts.,1994
+clinical,461,0.0,8330992,Cataractogenesis after Cobalt-60 eye plaque radiotherapy.,1993
+clinical,462,0.0,8641927,Cataractogenesis after total body irradiation.,1996
+clinical,463,0.0,8725056,In vitro UVB irradiation of bovine crystalline lens causes cell damage and reduction in leucine aminopeptidase activity in lens epithelium.,1996
+clinical,464,0.0,9028105,[DNA damage and the mechanism following UV-B irradiation in lens epithelial cells].,1997
+clinical,465,0.0,904285,[Cataractogenic effect of protons with energies of 25 and 50 MeV].,1977
+clinical,466,0.0,9134319,Comparative response to UV irradiation of cytoskeletal elements in rabbit and skate lens epithelial cells.,1997
+clinical,467,0.0,9312319,[Endogenous porphyrins for photodynamic therapy of cataracts in vitro].,1997
+clinical,468,0.0,9492757,Lens epithelium: a primary target of UVB irradiation.,1994
+clinical,469,0.0,9509305,Location and severity of UVB irradiation damage in the rat lens.,1997
+clinical,470,0.0,9635717,Cataracts after total body irradiation and bone marrow transplantation in patients with acute leukemia in complete remission: a study of the European Group for Blood and Marrow Transplantation.,1998
+clinical,471,0.0,9813033,The molecular chaperone alphaA-crystallin enhances lens epithelial cell growth and resistance to UVA stress.,1998

@@ -1,0 +1,474 @@
+{
+  "model": "conditional VAE with grouped expression heads and fixed two-stage selector",
+  "source": "GSE120805",
+  "ker_direct_eligible": 0,
+  "ker_loss": 0.0,
+  "overall": {
+    "aop_static": {
+      "panel_mae": 0.05235927225586898,
+      "transcript_mae": 0.14805099591926085,
+      "pcc": 0.13409331901696692,
+      "e2f": 0.048737750265988505,
+      "ros": 0.05598079424574945
+    },
+    "aop_update": {
+      "panel_mae": 0.0474127646607196,
+      "transcript_mae": 0.14444559777351382,
+      "pcc": 0.14942652633312054,
+      "e2f": 0.04301674304867588,
+      "ros": 0.05180878627276333
+    },
+    "flat_static": {
+      "panel_mae": 0.05579803392650449,
+      "transcript_mae": 0.14804440879158284,
+      "pcc": 0.11849712854911279,
+      "e2f": 0.05224195002864454,
+      "ros": 0.05935411782436443
+    },
+    "flat_update": {
+      "panel_mae": 0.05319052761095468,
+      "transcript_mae": 0.14610773419758744,
+      "pcc": 0.1338084023078046,
+      "e2f": 0.04978585859057333,
+      "ros": 0.05659519663133601
+    },
+    "ridge": {
+      "panel_mae": 0.05014655436854839,
+      "transcript_mae": 0.14360674485173344,
+      "pcc": 0.16100290902890213,
+      "e2f": 0.04638981507311021,
+      "ros": 0.05390329366398656
+    },
+    "zero": {
+      "panel_mae": 0.05252494001555945,
+      "transcript_mae": 0.11743082464727517,
+      "pcc": 0.0,
+      "e2f": 0.05597444927766494,
+      "ros": 0.04907543075345394
+    }
+  },
+  "directions": [
+    {
+      "source": "high",
+      "target": "low",
+      "arm": "aop_static",
+      "panel_mae": 0.058168757867573806,
+      "transcript_mae": 0.1567232916606103,
+      "pcc": 0.1292371838773899,
+      "e2f": 0.0571531648957185,
+      "ros": 0.05918435083942911
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "arm": "aop_update",
+      "panel_mae": 0.05057017147627639,
+      "transcript_mae": 0.14965001868148634,
+      "pcc": 0.15553365767638944,
+      "e2f": 0.04713722257359416,
+      "ros": 0.05400312037895862
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "arm": "flat_static",
+      "panel_mae": 0.05881837673091461,
+      "transcript_mae": 0.15650146640001925,
+      "pcc": 0.11066038031762661,
+      "e2f": 0.05723582911497811,
+      "ros": 0.060400924346851105
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "arm": "flat_update",
+      "panel_mae": 0.058023231296061684,
+      "transcript_mae": 0.15492123174237987,
+      "pcc": 0.13715665352323125,
+      "e2f": 0.05489029430545001,
+      "ros": 0.061156168286673356
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "arm": "ridge",
+      "panel_mae": 0.05206199000060072,
+      "transcript_mae": 0.14860862905043817,
+      "pcc": 0.1720137273991628,
+      "e2f": 0.04936141587870773,
+      "ros": 0.05476256412249371
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "arm": "zero",
+      "panel_mae": 0.041163901596125665,
+      "transcript_mae": 0.12424117762144628,
+      "pcc": 0.0,
+      "e2f": 0.04829393552485666,
+      "ros": 0.034033867667394656
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "arm": "aop_static",
+      "panel_mae": 0.04654978664416414,
+      "transcript_mae": 0.13937870017791143,
+      "pcc": 0.13894945415654397,
+      "e2f": 0.04032233563625851,
+      "ros": 0.05277723765206978
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "arm": "aop_update",
+      "panel_mae": 0.04425535784516282,
+      "transcript_mae": 0.1392411768655413,
+      "pcc": 0.14331939498985163,
+      "e2f": 0.0388962635237576,
+      "ros": 0.049614452166568034
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "arm": "flat_static",
+      "panel_mae": 0.052777691122094364,
+      "transcript_mae": 0.13958735118314644,
+      "pcc": 0.12633387678059896,
+      "e2f": 0.04724807094231096,
+      "ros": 0.05830731130187775
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "arm": "flat_update",
+      "panel_mae": 0.048357823925847664,
+      "transcript_mae": 0.13729423665279503,
+      "pcc": 0.13046015109237794,
+      "e2f": 0.04468142287569665,
+      "ros": 0.05203422497599867
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "arm": "ridge",
+      "panel_mae": 0.048231118736496055,
+      "transcript_mae": 0.1386048606530287,
+      "pcc": 0.1499920906586415,
+      "e2f": 0.04341821426751269,
+      "ros": 0.05304402320547941
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "arm": "zero",
+      "panel_mae": 0.06388597843499323,
+      "transcript_mae": 0.11062047167310407,
+      "pcc": 0.0,
+      "e2f": 0.06365496303047323,
+      "ros": 0.06411699383951323
+    }
+  ],
+  "splits": [
+    {
+      "source": "high",
+      "target": "low",
+      "seed": 0,
+      "train": [
+        0.05,
+        0.5,
+        2.0,
+        5.0
+      ],
+      "inner": 0.01,
+      "outer": 0.25,
+      "train_sham": [
+        "GSM3416076",
+        "GSM3416077",
+        "GSM3416078"
+      ],
+      "valid_sham": [
+        "GSM3416079",
+        "GSM3416080"
+      ],
+      "test_sham": [
+        "GSM3416111",
+        "GSM3416112",
+        "GSM3416113",
+        "GSM3416114",
+        "GSM3416115"
+      ],
+      "genes": 12646
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "seed": 1,
+      "train": [
+        0.01,
+        0.25,
+        2.0,
+        5.0
+      ],
+      "inner": 0.05,
+      "outer": 0.5,
+      "train_sham": [
+        "GSM3416077",
+        "GSM3416078",
+        "GSM3416079"
+      ],
+      "valid_sham": [
+        "GSM3416080",
+        "GSM3416076"
+      ],
+      "test_sham": [
+        "GSM3416111",
+        "GSM3416112",
+        "GSM3416113",
+        "GSM3416114",
+        "GSM3416115"
+      ],
+      "genes": 12633
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "seed": 2,
+      "train": [
+        0.01,
+        0.05,
+        0.5,
+        5.0
+      ],
+      "inner": 0.25,
+      "outer": 2.0,
+      "train_sham": [
+        "GSM3416078",
+        "GSM3416079",
+        "GSM3416080"
+      ],
+      "valid_sham": [
+        "GSM3416076",
+        "GSM3416077"
+      ],
+      "test_sham": [
+        "GSM3416111",
+        "GSM3416112",
+        "GSM3416113",
+        "GSM3416114",
+        "GSM3416115"
+      ],
+      "genes": 12622
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "seed": 3,
+      "train": [
+        0.01,
+        0.05,
+        0.25,
+        2.0
+      ],
+      "inner": 0.5,
+      "outer": 5.0,
+      "train_sham": [
+        "GSM3416079",
+        "GSM3416080",
+        "GSM3416076"
+      ],
+      "valid_sham": [
+        "GSM3416077",
+        "GSM3416078"
+      ],
+      "test_sham": [
+        "GSM3416111",
+        "GSM3416112",
+        "GSM3416113",
+        "GSM3416114",
+        "GSM3416115"
+      ],
+      "genes": 12642
+    },
+    {
+      "source": "high",
+      "target": "low",
+      "seed": 42,
+      "train": [
+        0.05,
+        0.25,
+        0.5,
+        5.0
+      ],
+      "inner": 2.0,
+      "outer": 0.01,
+      "train_sham": [
+        "GSM3416080",
+        "GSM3416076",
+        "GSM3416077"
+      ],
+      "valid_sham": [
+        "GSM3416078",
+        "GSM3416079"
+      ],
+      "test_sham": [
+        "GSM3416111",
+        "GSM3416112",
+        "GSM3416113",
+        "GSM3416114",
+        "GSM3416115"
+      ],
+      "genes": 12683
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "seed": 0,
+      "train": [
+        0.05,
+        0.5,
+        2.0,
+        5.0
+      ],
+      "inner": 0.01,
+      "outer": 0.25,
+      "train_sham": [
+        "GSM3416111",
+        "GSM3416112",
+        "GSM3416113"
+      ],
+      "valid_sham": [
+        "GSM3416114",
+        "GSM3416115"
+      ],
+      "test_sham": [
+        "GSM3416076",
+        "GSM3416077",
+        "GSM3416078",
+        "GSM3416079",
+        "GSM3416080"
+      ],
+      "genes": 12723
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "seed": 1,
+      "train": [
+        0.01,
+        0.25,
+        2.0,
+        5.0
+      ],
+      "inner": 0.05,
+      "outer": 0.5,
+      "train_sham": [
+        "GSM3416112",
+        "GSM3416113",
+        "GSM3416114"
+      ],
+      "valid_sham": [
+        "GSM3416115",
+        "GSM3416111"
+      ],
+      "test_sham": [
+        "GSM3416076",
+        "GSM3416077",
+        "GSM3416078",
+        "GSM3416079",
+        "GSM3416080"
+      ],
+      "genes": 12709
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "seed": 2,
+      "train": [
+        0.01,
+        0.05,
+        0.5,
+        5.0
+      ],
+      "inner": 0.25,
+      "outer": 2.0,
+      "train_sham": [
+        "GSM3416113",
+        "GSM3416114",
+        "GSM3416115"
+      ],
+      "valid_sham": [
+        "GSM3416111",
+        "GSM3416112"
+      ],
+      "test_sham": [
+        "GSM3416076",
+        "GSM3416077",
+        "GSM3416078",
+        "GSM3416079",
+        "GSM3416080"
+      ],
+      "genes": 12702
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "seed": 3,
+      "train": [
+        0.01,
+        0.05,
+        0.25,
+        2.0
+      ],
+      "inner": 0.5,
+      "outer": 5.0,
+      "train_sham": [
+        "GSM3416114",
+        "GSM3416115",
+        "GSM3416111"
+      ],
+      "valid_sham": [
+        "GSM3416112",
+        "GSM3416113"
+      ],
+      "test_sham": [
+        "GSM3416076",
+        "GSM3416077",
+        "GSM3416078",
+        "GSM3416079",
+        "GSM3416080"
+      ],
+      "genes": 12665
+    },
+    {
+      "source": "low",
+      "target": "high",
+      "seed": 42,
+      "train": [
+        0.05,
+        0.25,
+        0.5,
+        5.0
+      ],
+      "inner": 2.0,
+      "outer": 0.01,
+      "train_sham": [
+        "GSM3416115",
+        "GSM3416111",
+        "GSM3416112"
+      ],
+      "valid_sham": [
+        "GSM3416113",
+        "GSM3416114"
+      ],
+      "test_sham": [
+        "GSM3416076",
+        "GSM3416077",
+        "GSM3416078",
+        "GSM3416079",
+        "GSM3416080"
+      ],
+      "genes": 12731
+    }
+  ]
+}

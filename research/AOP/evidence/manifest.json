@@ -1,0 +1,20 @@
+[
+  {
+    "name": "counts.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120805/suppl/GSE120805_2016HLECountTable.txt.gz",
+    "bytes": 3107005,
+    "sha256": "da48b362e56d3042e4374b8f21de05eeb6dbd1e51b047f525ad56cdbfa86e5ee"
+  },
+  {
+    "name": "series.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE120nnn/GSE120805/matrix/GSE120805_series_matrix.txt.gz",
+    "bytes": 7736,
+    "sha256": "dc2e4bd5f5b2e14b46ca9949b7b0ced1d6e9370cbe572fb62353d8eac6172a96"
+  },
+  {
+    "name": "aop478.html",
+    "url": "https://aopwiki.org/aops/478",
+    "bytes": 168185,
+    "sha256": "442f471b35970d641aa62ebaa1edddde5b9b7573d655b1ff02a8abd62c9a289e"
+  }
+]

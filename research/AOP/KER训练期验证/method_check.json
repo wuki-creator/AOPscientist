@@ -1,0 +1,31 @@
+{
+  "purpose": "Numerical checks using synthetic values",
+  "loss_check": {
+    "loss": 3.0,
+    "gradient": [
+      -1.0,
+      0.0,
+      2.0,
+      0.0
+    ],
+    "empty_mask_loss": 0.0
+  },
+  "risk_check": [
+    {
+      "scenario": "valid_prior",
+      "assumed_sign": 1,
+      "true_slope": 0.2,
+      "baseline_mse": 0.1218818308409803,
+      "projected_mse": 0.07500586804365628,
+      "draws": 200000
+    },
+    {
+      "scenario": "wrong_prior",
+      "assumed_sign": 1,
+      "true_slope": -0.45,
+      "baseline_mse": 0.1218818308409803,
+      "projected_mse": 0.2217942283270622,
+      "draws": 200000
+    }
+  ]
+}

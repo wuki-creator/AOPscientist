@@ -1,0 +1,754 @@
+{
+  "model_ref": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+  "snapshot_sha256": "317c591d24427f2772fee434d77f0bfa8f918edf4f69f3e44d5218ab6564c70b",
+  "candidate_count": 249,
+  "registered_candidate_count": 126,
+  "unambiguous_adjacent": 92,
+  "description": {
+    "families": [
+      "cardiac_bioenergetics",
+      "energy_response",
+      "fish_reproduction",
+      "liver_fibrosis",
+      "skin_sensitisation",
+      "thyroid_development"
+    ],
+    "queries": 85,
+    "comparisons": [
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "whole_sentence",
+        "n": 2,
+        "rr": 0.41666666666666663,
+        "at1": 0.0,
+        "at5": 1.0,
+        "direction": 0.5,
+        "gap": -0.0034887895884387343
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "fixed_mixed",
+        "n": 2,
+        "rr": 0.75,
+        "at1": 0.5,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.1467178625450709
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "fixed_slots",
+        "n": 2,
+        "rr": 0.75,
+        "at1": 0.5,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.2969245146785806
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "round_one",
+        "n": 2,
+        "rr": 0.75,
+        "at1": 0.5,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.2969245146785806
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "heldout_adaptive",
+        "n": 2,
+        "rr": 0.75,
+        "at1": 0.5,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.27107379858865643
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "random_candidate_expectation",
+        "n": 2,
+        "rr": 0.75,
+        "at1": 0.5,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.17815678198155724
+      },
+      {
+        "family": "energy_response",
+        "arm": "whole_sentence",
+        "n": 36,
+        "rr": 0.7263888888888889,
+        "at1": 0.5555555555555556,
+        "at5": 0.9722222222222222,
+        "direction": 0.6666666666666666,
+        "gap": 0.0036229982035350366
+      },
+      {
+        "family": "energy_response",
+        "arm": "fixed_mixed",
+        "n": 36,
+        "rr": 0.9861111111111112,
+        "at1": 0.9722222222222222,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.17900113796122175
+      },
+      {
+        "family": "energy_response",
+        "arm": "fixed_slots",
+        "n": 36,
+        "rr": 0.9861111111111112,
+        "at1": 0.9722222222222222,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.3543792777189085
+      },
+      {
+        "family": "energy_response",
+        "arm": "round_one",
+        "n": 36,
+        "rr": 0.9861111111111112,
+        "at1": 0.9722222222222222,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.3543792777189085
+      },
+      {
+        "family": "energy_response",
+        "arm": "heldout_adaptive",
+        "n": 36,
+        "rr": 0.9861111111111112,
+        "at1": 0.9722222222222222,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.3544776605353909
+      },
+      {
+        "family": "energy_response",
+        "arm": "random_candidate_expectation",
+        "n": 36,
+        "rr": 0.9837962962962963,
+        "at1": 0.9675925925925927,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.22265648107187955
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "whole_sentence",
+        "n": 10,
+        "rr": 0.4625,
+        "at1": 0.2,
+        "at5": 0.7,
+        "direction": 0.3,
+        "gap": -0.0032957194713079453
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "fixed_mixed",
+        "n": 10,
+        "rr": 0.7583333333333333,
+        "at1": 0.6,
+        "at5": 1.0,
+        "direction": 0.8,
+        "gap": 0.10362592088207863
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "fixed_slots",
+        "n": 10,
+        "rr": 0.8083333333333332,
+        "at1": 0.7,
+        "at5": 1.0,
+        "direction": 0.8,
+        "gap": 0.21054756123546517
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "round_one",
+        "n": 10,
+        "rr": 0.8083333333333332,
+        "at1": 0.7,
+        "at5": 1.0,
+        "direction": 0.8,
+        "gap": 0.21054756123546517
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "heldout_adaptive",
+        "n": 10,
+        "rr": 0.7666666666666666,
+        "at1": 0.6,
+        "at5": 1.0,
+        "direction": 0.8,
+        "gap": 0.2140709287385792
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "random_candidate_expectation",
+        "n": 10,
+        "rr": 0.7840277777777777,
+        "at1": 0.6583333333333334,
+        "at5": 0.9916666666666666,
+        "direction": 0.8,
+        "gap": 0.12817273092573137
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "whole_sentence",
+        "n": 11,
+        "rr": 0.6818181818181818,
+        "at1": 0.45454545454545453,
+        "at5": 0.9090909090909091,
+        "direction": 0.5454545454545454,
+        "gap": -0.0007156729834551058
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "fixed_mixed",
+        "n": 11,
+        "rr": 0.8636363636363636,
+        "at1": 0.7272727272727273,
+        "at5": 1.0,
+        "direction": 0.9090909090909091,
+        "gap": 0.15689477989661782
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "fixed_slots",
+        "n": 11,
+        "rr": 0.9090909090909091,
+        "at1": 0.8181818181818182,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.3145052327766908
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "round_one",
+        "n": 11,
+        "rr": 0.9090909090909091,
+        "at1": 0.8181818181818182,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.3145052327766908
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "heldout_adaptive",
+        "n": 11,
+        "rr": 0.9545454545454546,
+        "at1": 0.9090909090909091,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.3224490568471822
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "random_candidate_expectation",
+        "n": 11,
+        "rr": 0.9128787878787878,
+        "at1": 0.8257575757575758,
+        "at5": 1.0,
+        "direction": 0.9393939393939394,
+        "gap": 0.19952741010183353
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "whole_sentence",
+        "n": 5,
+        "rr": 0.85,
+        "at1": 0.8,
+        "at5": 1.0,
+        "direction": 0.8,
+        "gap": -0.004224675320843363
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "fixed_mixed",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.13261942429893542
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "fixed_slots",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.2694635239187142
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "round_one",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.2694635239187142
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "heldout_adaptive",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.2694635239187142
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "random_candidate_expectation",
+        "n": 5,
+        "rr": 0.9472222222222222,
+        "at1": 0.9,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.16375679122159592
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "whole_sentence",
+        "n": 21,
+        "rr": 0.4204029304029304,
+        "at1": 0.14285714285714285,
+        "at5": 0.8571428571428571,
+        "direction": 0.5238095238095238,
+        "gap": -0.0008129379688933046
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "fixed_mixed",
+        "n": 21,
+        "rr": 0.6487877202162915,
+        "at1": 0.42857142857142855,
+        "at5": 0.8571428571428571,
+        "direction": 0.9047619047619048,
+        "gap": 0.09841876104680129
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "fixed_slots",
+        "n": 21,
+        "rr": 0.6886243386243386,
+        "at1": 0.5238095238095238,
+        "at5": 0.8571428571428571,
+        "direction": 0.9047619047619048,
+        "gap": 0.19765046006249584
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "round_one",
+        "n": 21,
+        "rr": 0.6886243386243386,
+        "at1": 0.5238095238095238,
+        "at5": 0.8571428571428571,
+        "direction": 0.9047619047619048,
+        "gap": 0.19765046006249584
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "heldout_adaptive",
+        "n": 21,
+        "rr": 0.7372637944066516,
+        "at1": 0.6190476190476191,
+        "at5": 0.8571428571428571,
+        "direction": 0.9523809523809523,
+        "gap": 0.22018312203390983
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "random_candidate_expectation",
+        "n": 21,
+        "rr": 0.6933565401923798,
+        "at1": 0.5357142857142857,
+        "at5": 0.8492063492063493,
+        "direction": 0.9365079365079365,
+        "gap": 0.14046813509177403
+      }
+    ]
+  },
+  "short": {
+    "families": [
+      "cardiac_bioenergetics",
+      "energy_response",
+      "fish_reproduction",
+      "liver_fibrosis",
+      "skin_sensitisation",
+      "thyroid_development"
+    ],
+    "queries": 92,
+    "comparisons": [
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "whole_sentence",
+        "n": 6,
+        "rr": 0.8333333333333334,
+        "at1": 0.6666666666666666,
+        "at5": 1.0,
+        "direction": 0.6666666666666666,
+        "gap": 0.007185873703713319
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "fixed_mixed",
+        "n": 6,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.23741908753851182
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "fixed_slots",
+        "n": 6,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.4676523013733103
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "round_one",
+        "n": 6,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.4676523013733103
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "heldout_adaptive",
+        "n": 6,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.4676523013733103
+      },
+      {
+        "family": "cardiac_bioenergetics",
+        "arm": "random_candidate_expectation",
+        "n": 6,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.327331430634894
+      },
+      {
+        "family": "energy_response",
+        "arm": "whole_sentence",
+        "n": 36,
+        "rr": 0.8888888888888888,
+        "at1": 0.7777777777777778,
+        "at5": 1.0,
+        "direction": 0.7777777777777778,
+        "gap": 0.0095622587250151
+      },
+      {
+        "family": "energy_response",
+        "arm": "fixed_mixed",
+        "n": 36,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.31719721063929346
+      },
+      {
+        "family": "energy_response",
+        "arm": "fixed_slots",
+        "n": 36,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.6248321625535719
+      },
+      {
+        "family": "energy_response",
+        "arm": "round_one",
+        "n": 36,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.6248321625535719
+      },
+      {
+        "family": "energy_response",
+        "arm": "heldout_adaptive",
+        "n": 36,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.6248321625535719
+      },
+      {
+        "family": "energy_response",
+        "arm": "random_candidate_expectation",
+        "n": 36,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.41654781632877097
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "whole_sentence",
+        "n": 10,
+        "rr": 0.85,
+        "at1": 0.7,
+        "at5": 1.0,
+        "direction": 0.7,
+        "gap": 0.002642375392938623
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "fixed_mixed",
+        "n": 10,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.2649801611943544
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "fixed_slots",
+        "n": 10,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5273179469957702
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "round_one",
+        "n": 10,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5273179469957702
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "heldout_adaptive",
+        "n": 10,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5273179469957702
+      },
+      {
+        "family": "fish_reproduction",
+        "arm": "random_candidate_expectation",
+        "n": 10,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.34913829762432363
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "whole_sentence",
+        "n": 11,
+        "rr": 0.5962566844919786,
+        "at1": 0.36363636363636365,
+        "at5": 0.9090909090909091,
+        "direction": 0.45454545454545453,
+        "gap": 0.0006910043266010242
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "fixed_mixed",
+        "n": 11,
+        "rr": 0.9272727272727272,
+        "at1": 0.9090909090909091,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.2542148637034209
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "fixed_slots",
+        "n": 11,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5077387230802407
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "round_one",
+        "n": 11,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5077387230802407
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "heldout_adaptive",
+        "n": 11,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5077387230802407
+      },
+      {
+        "family": "liver_fibrosis",
+        "arm": "random_candidate_expectation",
+        "n": 11,
+        "rr": 0.9553030303030302,
+        "at1": 0.9393939393939393,
+        "at5": 0.9848484848484849,
+        "direction": 1.0,
+        "gap": 0.3632812483344132
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "whole_sentence",
+        "n": 5,
+        "rr": 0.9,
+        "at1": 0.8,
+        "at5": 1.0,
+        "direction": 0.8,
+        "gap": 0.0006887119099533212
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "fixed_mixed",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.33373578193203857
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "fixed_slots",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.6667828519541239
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "round_one",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.6667828519541239
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "heldout_adaptive",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.6667828519541239
+      },
+      {
+        "family": "skin_sensitisation",
+        "arm": "random_candidate_expectation",
+        "n": 5,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.4308723004000929
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "whole_sentence",
+        "n": 24,
+        "rr": 0.7152777777777777,
+        "at1": 0.5,
+        "at5": 0.9583333333333334,
+        "direction": 0.5,
+        "gap": -0.00323637261798373
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "fixed_mixed",
+        "n": 24,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.27054016182944
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "fixed_slots",
+        "n": 24,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5443166962768637
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "round_one",
+        "n": 24,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5443166962768637
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "heldout_adaptive",
+        "n": 24,
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5443166962768637
+      },
+      {
+        "family": "thyroid_development",
+        "arm": "random_candidate_expectation",
+        "n": 24,
+        "rr": 0.9965277777777777,
+        "at1": 0.9930555555555557,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.37830721913908727
+      }
+    ]
+  }
+}

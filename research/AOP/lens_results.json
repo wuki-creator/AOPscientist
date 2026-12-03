@@ -1,0 +1,76 @@
+{
+  "libraries": 70,
+  "controls": 10,
+  "conditions": 12,
+  "genes_input": 60766,
+  "genes_scored": 12678,
+  "panel_sizes": {
+    "cycling": [
+      199,
+      200
+    ],
+    "oxidative": [
+      44,
+      49
+    ]
+  },
+  "means": {
+    "regression": {
+      "mae": 0.1364500045,
+      "pcc": 0.4290067936,
+      "cycling_ae": 0.0617054576,
+      "oxidative_ae": 0.0499961106
+    },
+    "train_mean": {
+      "mae": 0.1083831685,
+      "pcc": 0.460105713,
+      "cycling_ae": 0.0392001258,
+      "oxidative_ae": 0.0330713408
+    },
+    "zero": {
+      "mae": 0.1175071154,
+      "pcc": null,
+      "cycling_ae": 0.0559744493,
+      "oxidative_ae": 0.0490754308
+    }
+  },
+  "observed": {
+    "cycling": {
+      "range": [
+        -0.017056272888549356,
+        0.12196874113452695
+      ],
+      "above_control": 11
+    },
+    "oxidative": {
+      "range": [
+        -0.012801998120873398,
+        0.09138956531250693
+      ],
+      "above_control": 10
+    }
+  },
+  "sensitivity": {
+    "cycling": {
+      "cycling_obs": {
+        "high": 0.05797,
+        "low": 0.04829
+      },
+      "cycling_pred": {
+        "high": 0.04231,
+        "low": -0.0107
+      }
+    },
+    "oxidative": {
+      "oxidative_obs": {
+        "high": 0.06412,
+        "low": 0.02911
+      },
+      "oxidative_pred": {
+        "high": 0.03194,
+        "low": 0.00101
+      }
+    }
+  },
+  "wins_vs_zero": 7
+}

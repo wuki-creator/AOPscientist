@@ -1,0 +1,678 @@
+{
+  "description": {
+    "n": 85,
+    "families": [
+      "cardiac_bioenergetics",
+      "energy_response",
+      "fish_reproduction",
+      "liver_fibrosis",
+      "skin_sensitisation",
+      "thyroid_development"
+    ],
+    "arms": {
+      "whole_sentence": {
+        "rr": 0.592962777962778,
+        "at1": 0.3588263588263588,
+        "at5": 0.9064093314093313,
+        "direction": 0.555988455988456,
+        "gap": -0.0014857995215672361
+      },
+      "fixed_mixed": {
+        "rr": 0.8344780880495166,
+        "at1": 0.7046777296777297,
+        "at5": 0.9761904761904762,
+        "direction": 0.9356421356421356,
+        "gap": 0.13621298110512098
+      },
+      "fixed_slots": {
+        "rr": 0.8570266153599486,
+        "at1": 0.7523689273689274,
+        "at5": 0.9761904761904762,
+        "direction": 0.9507936507936507,
+        "gap": 0.2739117617318092
+      },
+      "round_one": {
+        "rr": 0.8570266153599486,
+        "at1": 0.7523689273689274,
+        "at5": 0.9761904761904762,
+        "direction": 0.9507936507936507,
+        "gap": 0.2739117617318092
+      },
+      "heldout_adaptive": {
+        "rr": 0.8657645044549807,
+        "at1": 0.7667267917267917,
+        "at5": 0.9761904761904762,
+        "direction": 0.9587301587301588,
+        "gap": 0.2752863484437388
+      },
+      "random_candidate_expectation": {
+        "rr": 0.8452136040612439,
+        "at1": 0.7312329645662979,
+        "at5": 0.973478835978836,
+        "direction": 0.945983645983646,
+        "gap": 0.17212305506572861
+      }
+    },
+    "selected": {
+      "cardiac_bioenergetics": {
+        "1": [
+          1.0,
+          "slots"
+        ],
+        "2": [
+          1.0,
+          "wide_margin"
+        ]
+      },
+      "energy_response": {
+        "1": [
+          1.0,
+          "slots"
+        ],
+        "2": [
+          1.0,
+          "wide_margin"
+        ]
+      },
+      "fish_reproduction": {
+        "1": [
+          1.0,
+          "slots"
+        ],
+        "2": [
+          1.0,
+          "small_margin"
+        ]
+      },
+      "liver_fibrosis": {
+        "1": [
+          1.0,
+          "slots"
+        ],
+        "2": [
+          1.0,
+          "wide_margin"
+        ]
+      },
+      "skin_sensitisation": {
+        "1": [
+          1.0,
+          "slots"
+        ],
+        "2": [
+          1.0,
+          "wide_margin"
+        ]
+      },
+      "thyroid_development": {
+        "1": [
+          1.0,
+          "slots"
+        ],
+        "2": [
+          1.0,
+          "wide_margin"
+        ]
+      }
+    },
+    "aop478": {
+      "whole_sentence": {
+        "n": 14,
+        "true": 0.6874236238922276,
+        "reverse": 0.6831626973740825,
+        "gap": 0.00426092651814497,
+        "direction": 0.6428571428571429
+      },
+      "fixed_slots": {
+        "n": 14,
+        "true": 0.610418534384185,
+        "reverse": 0.23930313480773246,
+        "gap": 0.37111539957645256,
+        "direction": 1.0
+      },
+      "heldout_adaptive": {
+        "n": 14,
+        "true": 0.6019366564220183,
+        "reverse": 0.23140459553408482,
+        "gap": 0.37053206088793345,
+        "direction": 1.0
+      }
+    },
+    "effects": {
+      "whole_sentence": {
+        "rr": {
+          "delta": 0.2728017264922027,
+          "interval": [
+            0.2196759259259259,
+            0.31345829214876836
+          ],
+          "signflip": 0.03125,
+          "wins": 6,
+          "by_family": {
+            "cardiac_bioenergetics": 0.33333333333333337,
+            "energy_response": 0.2597222222222223,
+            "fish_reproduction": 0.3041666666666666,
+            "liver_fibrosis": 0.2727272727272728,
+            "skin_sensitisation": 0.15000000000000002,
+            "thyroid_development": 0.31686086400372115
+          }
+        },
+        "direction": {
+          "delta": 0.40274170274170273,
+          "interval": [
+            0.31031746031746027,
+            0.4805194805194805
+          ],
+          "signflip": 0.03125,
+          "wins": 6,
+          "by_family": {
+            "cardiac_bioenergetics": 0.5,
+            "energy_response": 0.33333333333333337,
+            "fish_reproduction": 0.5,
+            "liver_fibrosis": 0.4545454545454546,
+            "skin_sensitisation": 0.19999999999999996,
+            "thyroid_development": 0.4285714285714285
+          }
+        }
+      },
+      "fixed_mixed": {
+        "rr": {
+          "delta": 0.031286416405464056,
+          "interval": [
+            0.001388888888888884,
+            0.06159375622173239
+          ],
+          "signflip": 0.25,
+          "wins": 3,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.008333333333333304,
+            "liver_fibrosis": 0.09090909090909094,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.08847607419036008
+          }
+        },
+        "direction": {
+          "delta": 0.023088023088023085,
+          "interval": [
+            0.0,
+            0.0533910533910534
+          ],
+          "signflip": 0.5,
+          "wins": 2,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.09090909090909094,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.04761904761904756
+          }
+        }
+      },
+      "fixed_slots": {
+        "rr": {
+          "delta": 0.008737889095031981,
+          "interval": [
+            -0.013888888888888876,
+            0.031895485466914085
+          ],
+          "signflip": 0.5,
+          "wins": 2,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": -0.04166666666666663,
+            "liver_fibrosis": 0.045454545454545525,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.04863945578231299
+          }
+        },
+        "direction": {
+          "delta": 0.007936507936507927,
+          "interval": [
+            0.0,
+            0.02380952380952378
+          ],
+          "signflip": 1.0,
+          "wins": 1,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.0,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.04761904761904756
+          }
+        }
+      },
+      "random_candidate_expectation": {
+        "rr": {
+          "delta": 0.020550900393736693,
+          "interval": [
+            -0.0009768773840410823,
+            0.04067260674808181
+          ],
+          "signflip": 0.1875,
+          "wins": 4,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0023148148148148806,
+            "fish_reproduction": -0.01736111111111105,
+            "liver_fibrosis": 0.04166666666666674,
+            "skin_sensitisation": 0.05277777777777781,
+            "thyroid_development": 0.043907254214271774
+          }
+        },
+        "direction": {
+          "delta": 0.012746512746512728,
+          "interval": [
+            0.0,
+            0.032948532948532915
+          ],
+          "signflip": 0.5,
+          "wins": 2,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.06060606060606055,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.015873015873015817
+          }
+        }
+      },
+      "round_one": {
+        "rr": {
+          "delta": 0.008737889095031981,
+          "interval": [
+            -0.013888888888888876,
+            0.031895485466914085
+          ],
+          "signflip": 0.5,
+          "wins": 2,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": -0.04166666666666663,
+            "liver_fibrosis": 0.045454545454545525,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.04863945578231299
+          }
+        },
+        "direction": {
+          "delta": 0.007936507936507927,
+          "interval": [
+            0.0,
+            0.02380952380952378
+          ],
+          "signflip": 1.0,
+          "wins": 1,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.0,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.04761904761904756
+          }
+        }
+      }
+    }
+  },
+  "short": {
+    "n": 92,
+    "families": [
+      "cardiac_bioenergetics",
+      "energy_response",
+      "fish_reproduction",
+      "liver_fibrosis",
+      "skin_sensitisation",
+      "thyroid_development"
+    ],
+    "arms": {
+      "whole_sentence": {
+        "rr": 0.797292780748663,
+        "at1": 0.6346801346801347,
+        "at5": 0.9779040404040404,
+        "direction": 0.6498316498316499,
+        "gap": 0.002922308573372943
+      },
+      "fixed_mixed": {
+        "rr": 0.9878787878787879,
+        "at1": 0.9848484848484849,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.27968121113950983
+      },
+      "fixed_slots": {
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5564401137056468
+      },
+      "round_one": {
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5564401137056468
+      },
+      "heldout_adaptive": {
+        "rr": 1.0,
+        "at1": 1.0,
+        "at5": 1.0,
+        "direction": 1.0,
+        "gap": 0.5564401137056468
+      },
+      "random_candidate_expectation": {
+        "rr": 0.9919718013468013,
+        "at1": 0.9887415824915825,
+        "at5": 0.9974747474747475,
+        "direction": 1.0,
+        "gap": 0.37757971874359697
+      }
+    },
+    "selected": {
+      "cardiac_bioenergetics": {
+        "1": [
+          1.0,
+          "slots"
+        ]
+      },
+      "energy_response": {
+        "1": [
+          1.0,
+          "slots"
+        ]
+      },
+      "fish_reproduction": {
+        "1": [
+          1.0,
+          "slots"
+        ]
+      },
+      "liver_fibrosis": {
+        "1": [
+          1.0,
+          "slots"
+        ]
+      },
+      "skin_sensitisation": {
+        "1": [
+          1.0,
+          "slots"
+        ]
+      },
+      "thyroid_development": {
+        "1": [
+          1.0,
+          "slots"
+        ]
+      }
+    },
+    "aop478": {
+      "whole_sentence": {
+        "n": 14,
+        "true": 0.8147902454370779,
+        "reverse": 0.805140074054813,
+        "gap": 0.009650171382264847,
+        "direction": 0.7857142857142857
+      },
+      "fixed_slots": {
+        "n": 14,
+        "true": 0.971194669842292,
+        "reverse": 0.36409447772217146,
+        "gap": 0.6071001921201206,
+        "direction": 1.0
+      },
+      "heldout_adaptive": {
+        "n": 14,
+        "true": 0.971194669842292,
+        "reverse": 0.36409447772217146,
+        "gap": 0.6071001921201206,
+        "direction": 1.0
+      }
+    },
+    "effects": {
+      "whole_sentence": {
+        "rr": {
+          "delta": 0.20270721925133692,
+          "interval": [
+            0.12500000000000003,
+            0.2956216577540107
+          ],
+          "signflip": 0.03125,
+          "wins": 6,
+          "by_family": {
+            "cardiac_bioenergetics": 0.16666666666666663,
+            "energy_response": 0.11111111111111116,
+            "fish_reproduction": 0.15000000000000002,
+            "liver_fibrosis": 0.40374331550802145,
+            "skin_sensitisation": 0.09999999999999998,
+            "thyroid_development": 0.2847222222222223
+          }
+        },
+        "direction": {
+          "delta": 0.3501683501683502,
+          "interval": [
+            0.25,
+            0.4575757575757575
+          ],
+          "signflip": 0.03125,
+          "wins": 6,
+          "by_family": {
+            "cardiac_bioenergetics": 0.33333333333333337,
+            "energy_response": 0.2222222222222222,
+            "fish_reproduction": 0.30000000000000004,
+            "liver_fibrosis": 0.5454545454545454,
+            "skin_sensitisation": 0.19999999999999996,
+            "thyroid_development": 0.5
+          }
+        }
+      },
+      "fixed_mixed": {
+        "rr": {
+          "delta": 0.012121212121212125,
+          "interval": [
+            0.0,
+            0.036363636363636376
+          ],
+          "signflip": 1.0,
+          "wins": 1,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.07272727272727275,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.0
+          }
+        },
+        "direction": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "signflip": 1.0,
+          "wins": 0,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.0,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.0
+          }
+        }
+      },
+      "fixed_slots": {
+        "rr": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "signflip": 1.0,
+          "wins": 0,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.0,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.0
+          }
+        },
+        "direction": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "signflip": 1.0,
+          "wins": 0,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.0,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.0
+          }
+        }
+      },
+      "random_candidate_expectation": {
+        "rr": {
+          "delta": 0.008028198653198685,
+          "interval": [
+            0.0,
+            0.022927188552188615
+          ],
+          "signflip": 0.5,
+          "wins": 2,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.04469696969696979,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.003472222222222321
+          }
+        },
+        "direction": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "signflip": 1.0,
+          "wins": 0,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.0,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.0
+          }
+        }
+      },
+      "round_one": {
+        "rr": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "signflip": 1.0,
+          "wins": 0,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.0,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.0
+          }
+        },
+        "direction": {
+          "delta": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ],
+          "signflip": 1.0,
+          "wins": 0,
+          "by_family": {
+            "cardiac_bioenergetics": 0.0,
+            "energy_response": 0.0,
+            "fish_reproduction": 0.0,
+            "liver_fibrosis": 0.0,
+            "skin_sensitisation": 0.0,
+            "thyroid_development": 0.0
+          }
+        }
+      }
+    }
+  },
+  "aop_pairs": {
+    "n": 91,
+    "same": 14,
+    "same_mean": 0.7123969476972973,
+    "different_mean": 0.4942983418711695,
+    "examples": [
+      {
+        "aop_a": "156",
+        "aop_b": "157",
+        "same_family": "True",
+        "ke_semantic_cosine": "0.9942849741802876",
+        "ke_jaccard": "0.5",
+        "ker_jaccard": "0.2"
+      },
+      {
+        "aop_a": "38",
+        "aop_b": "144",
+        "same_family": "True",
+        "ke_semantic_cosine": "0.9072766054591137",
+        "ke_jaccard": "0.45454545454545453",
+        "ker_jaccard": "0.15384615384615385"
+      },
+      {
+        "aop_a": "23",
+        "aop_b": "30",
+        "same_family": "True",
+        "ke_semantic_cosine": "0.8911860475569493",
+        "ke_jaccard": "0.45454545454545453",
+        "ker_jaccard": "0.2857142857142857"
+      },
+      {
+        "aop_a": "470",
+        "aop_b": "483",
+        "same_family": "True",
+        "ke_semantic_cosine": "0.848069422790384",
+        "ke_jaccard": "0.3333333333333333",
+        "ker_jaccard": "0.19230769230769232"
+      },
+      {
+        "aop_a": "482",
+        "aop_b": "483",
+        "same_family": "True",
+        "ke_semantic_cosine": "0.7684992791818219",
+        "ke_jaccard": "0.15384615384615385",
+        "ker_jaccard": "0.04"
+      },
+      {
+        "aop_a": "38",
+        "aop_b": "483",
+        "same_family": "False",
+        "ke_semantic_cosine": "0.7597561307793624",
+        "ke_jaccard": "0.07142857142857142",
+        "ker_jaccard": "0.0"
+      }
+    ]
+  }
+}

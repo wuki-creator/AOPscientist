@@ -1,0 +1,14 @@
+[
+  {
+    "file": "GSE186716.xlsx",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE186nnn/GSE186716/suppl/GSE186716_HPS1_Capsule_24vs0H_Pairwise_Exact_Test_Differential_Expression.xlsx",
+    "sha256": "26e7e4a055edcc0a3867204bb28b0141cf9c48c4e041626559b3d578d9ea7929",
+    "bytes": 14991680
+  },
+  {
+    "file": "GSE267060.xlsx",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE267nnn/GSE267060/suppl/GSE267060_DEGs-0vs72hr.xlsx",
+    "sha256": "d114709745e46a14386af3c6c14983d79817bff9dc9316b9998e6e57d3258a85",
+    "bytes": 7552692
+  }
+]

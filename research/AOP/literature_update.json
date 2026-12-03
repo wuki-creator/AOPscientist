@@ -1,0 +1,227 @@
+{
+  "count": 9,
+  "rankings": {
+    "input": [
+      {
+        "rank": 1,
+        "cosine": 0.181599,
+        "pmid": "41369736",
+        "title": "TRIM69 alleviates ultraviolet B irradiation-induced ferroptosis by regulating p53 in human lens epithelial cells.",
+        "date": "2026 Mar",
+        "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie"
+      },
+      {
+        "rank": 2,
+        "cosine": 0.180335,
+        "pmid": "42787666",
+        "title": "Melatonin alleviates ferroptosis in lens epithelial cells via regulating METTL14 expression.",
+        "date": "2026",
+        "journal": "Iranian journal of basic medical sciences"
+      },
+      {
+        "rank": 3,
+        "cosine": 0.100783,
+        "pmid": "42382431",
+        "title": "Critical Review of Cataractogenesis and Lens Contouring in Radiation Oncology.",
+        "date": "2026 Oct",
+        "journal": "Advances in radiation oncology"
+      },
+      {
+        "rank": 4,
+        "cosine": 0.088424,
+        "pmid": "41347801",
+        "title": "HMGB1 mediates low-dose ionizing radiation-induced Wnt/β-catenin activation in SRA01/04 cells: Mechanistic clues to early cataractogenesis.",
+        "date": "2026 Feb",
+        "journal": "International journal of molecular medicine"
+      },
+      {
+        "rank": 5,
+        "cosine": 0.042153,
+        "pmid": "42508774",
+        "title": "From liver to lens: How low-intensity ultrasound targets diabetic cataract mechanisms.",
+        "date": "2026 Nov",
+        "journal": "Biochimica et biophysica acta. Molecular basis of disease"
+      },
+      {
+        "rank": 6,
+        "cosine": 0.0408,
+        "pmid": "42028922",
+        "title": "LPCAT3 as a Potential Drug Target for Ultraviolet Radiation-Induced Cataract: Insights From Multiomics Analysis.",
+        "date": "2026 Nov",
+        "journal": "The Kaohsiung journal of medical sciences"
+      },
+      {
+        "rank": 7,
+        "cosine": 0.038909,
+        "pmid": "42160518",
+        "title": "Low-dose radiation exposure and risk of self-reported cataract in Fukushima nuclear emergency workers.",
+        "date": "2026 Apr 17",
+        "journal": "International journal of epidemiology"
+      },
+      {
+        "rank": 8,
+        "cosine": 0.037453,
+        "pmid": "42044894",
+        "title": "Space Radiation Effects on the Glutathione Redox Cycle and Cataract Formation.",
+        "date": "2026 May",
+        "journal": "Aerospace medicine and human performance"
+      },
+      {
+        "rank": 9,
+        "cosine": 0.025999,
+        "pmid": "42573242",
+        "title": "Transcriptomic profiling of lentoid bodies highlights potential mechanisms of radiation-induced cataracts.",
+        "date": "2026",
+        "journal": "International journal of radiation biology"
+      }
+    ],
+    "cellular": [
+      {
+        "rank": 1,
+        "cosine": 0.251945,
+        "pmid": "41369736",
+        "title": "TRIM69 alleviates ultraviolet B irradiation-induced ferroptosis by regulating p53 in human lens epithelial cells.",
+        "date": "2026 Mar",
+        "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie"
+      },
+      {
+        "rank": 2,
+        "cosine": 0.250191,
+        "pmid": "42787666",
+        "title": "Melatonin alleviates ferroptosis in lens epithelial cells via regulating METTL14 expression.",
+        "date": "2026",
+        "journal": "Iranian journal of basic medical sciences"
+      },
+      {
+        "rank": 3,
+        "cosine": 0.139824,
+        "pmid": "42382431",
+        "title": "Critical Review of Cataractogenesis and Lens Contouring in Radiation Oncology.",
+        "date": "2026 Oct",
+        "journal": "Advances in radiation oncology"
+      },
+      {
+        "rank": 4,
+        "cosine": 0.122677,
+        "pmid": "41347801",
+        "title": "HMGB1 mediates low-dose ionizing radiation-induced Wnt/β-catenin activation in SRA01/04 cells: Mechanistic clues to early cataractogenesis.",
+        "date": "2026 Feb",
+        "journal": "International journal of molecular medicine"
+      },
+      {
+        "rank": 5,
+        "cosine": 0.03607,
+        "pmid": "42573242",
+        "title": "Transcriptomic profiling of lentoid bodies highlights potential mechanisms of radiation-induced cataracts.",
+        "date": "2026",
+        "journal": "International journal of radiation biology"
+      },
+      {
+        "rank": 6,
+        "cosine": 0.034179,
+        "pmid": "42028922",
+        "title": "LPCAT3 as a Potential Drug Target for Ultraviolet Radiation-Induced Cataract: Insights From Multiomics Analysis.",
+        "date": "2026 Nov",
+        "journal": "The Kaohsiung journal of medical sciences"
+      },
+      {
+        "rank": 7,
+        "cosine": 0.033324,
+        "pmid": "42508774",
+        "title": "From liver to lens: How low-intensity ultrasound targets diabetic cataract mechanisms.",
+        "date": "2026 Nov",
+        "journal": "Biochimica et biophysica acta. Molecular basis of disease"
+      },
+      {
+        "rank": 8,
+        "cosine": 0.032594,
+        "pmid": "42160518",
+        "title": "Low-dose radiation exposure and risk of self-reported cataract in Fukushima nuclear emergency workers.",
+        "date": "2026 Apr 17",
+        "journal": "International journal of epidemiology"
+      },
+      {
+        "rank": 9,
+        "cosine": 0.031375,
+        "pmid": "42044894",
+        "title": "Space Radiation Effects on the Glutathione Redox Cycle and Cataract Formation.",
+        "date": "2026 May",
+        "journal": "Aerospace medicine and human performance"
+      }
+    ],
+    "clinical": [
+      {
+        "rank": 1,
+        "cosine": 0.208047,
+        "pmid": "42160518",
+        "title": "Low-dose radiation exposure and risk of self-reported cataract in Fukushima nuclear emergency workers.",
+        "date": "2026 Apr 17",
+        "journal": "International journal of epidemiology"
+      },
+      {
+        "rank": 2,
+        "cosine": 0.042166,
+        "pmid": "42382431",
+        "title": "Critical Review of Cataractogenesis and Lens Contouring in Radiation Oncology.",
+        "date": "2026 Oct",
+        "journal": "Advances in radiation oncology"
+      },
+      {
+        "rank": 3,
+        "cosine": 0.031907,
+        "pmid": "42028922",
+        "title": "LPCAT3 as a Potential Drug Target for Ultraviolet Radiation-Induced Cataract: Insights From Multiomics Analysis.",
+        "date": "2026 Nov",
+        "journal": "The Kaohsiung journal of medical sciences"
+      },
+      {
+        "rank": 4,
+        "cosine": 0.029289,
+        "pmid": "42044894",
+        "title": "Space Radiation Effects on the Glutathione Redox Cycle and Cataract Formation.",
+        "date": "2026 May",
+        "journal": "Aerospace medicine and human performance"
+      },
+      {
+        "rank": 5,
+        "cosine": 0.020332,
+        "pmid": "42573242",
+        "title": "Transcriptomic profiling of lentoid bodies highlights potential mechanisms of radiation-induced cataracts.",
+        "date": "2026",
+        "journal": "International journal of radiation biology"
+      },
+      {
+        "rank": 6,
+        "cosine": 0.014181,
+        "pmid": "42508774",
+        "title": "From liver to lens: How low-intensity ultrasound targets diabetic cataract mechanisms.",
+        "date": "2026 Nov",
+        "journal": "Biochimica et biophysica acta. Molecular basis of disease"
+      },
+      {
+        "rank": 7,
+        "cosine": 0.008778,
+        "pmid": "41347801",
+        "title": "HMGB1 mediates low-dose ionizing radiation-induced Wnt/β-catenin activation in SRA01/04 cells: Mechanistic clues to early cataractogenesis.",
+        "date": "2026 Feb",
+        "journal": "International journal of molecular medicine"
+      },
+      {
+        "rank": 8,
+        "cosine": 0.0,
+        "pmid": "41369736",
+        "title": "TRIM69 alleviates ultraviolet B irradiation-induced ferroptosis by regulating p53 in human lens epithelial cells.",
+        "date": "2026 Mar",
+        "journal": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie"
+      },
+      {
+        "rank": 9,
+        "cosine": 0.0,
+        "pmid": "42787666",
+        "title": "Melatonin alleviates ferroptosis in lens epithelial cells via regulating METTL14 expression.",
+        "date": "2026",
+        "journal": "Iranian journal of basic medical sciences"
+      }
+    ]
+  }
+}

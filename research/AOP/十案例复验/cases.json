@@ -1,0 +1,150 @@
+[
+  {
+    "id": "C01",
+    "aop": 478,
+    "prompt": "In the cataract pathway after lens energy deposition, can an oxidative imbalance precede loss of transparency through a change in lens proteins?",
+    "slots": [
+      "increase in reactive oxygen burden",
+      "altered lens proteins",
+      "loss of lens transparency"
+    ],
+    "expected": [
+      2812,
+      2816
+    ],
+    "context": "lens_irradiation",
+    "label": "RNA代理"
+  },
+  {
+    "id": "C02",
+    "aop": 478,
+    "prompt": "In the radiation-associated cataract pathway, does excess division of lens epithelial cells precede a clouded lens?",
+    "slots": [
+      "more epithelial cell division",
+      "clouding of the eye lens"
+    ],
+    "expected": [
+      2819
+    ],
+    "context": "lens_irradiation",
+    "label": "RNA代理"
+  },
+  {
+    "id": "C03",
+    "aop": 478,
+    "prompt": "Within the lens radiation cataract pathway, could deficient DNA repair connect to increased cell division through accumulated mutations?",
+    "slots": [
+      "deficient genomic repair",
+      "more acquired genetic mutations",
+      "increased cell division"
+    ],
+    "expected": [
+      164,
+      1978
+    ],
+    "context": "lens_irradiation",
+    "label": "RNA代理"
+  },
+  {
+    "id": "C04",
+    "aop": 478,
+    "prompt": "Does the energy-deposition cataract pathway register lens clouding itself as a cause of modified lens proteins?",
+    "slots": [
+      "clouding in the eye lens",
+      "modified proteins in the lens"
+    ],
+    "expected": [],
+    "context": "lens_irradiation",
+    "label": "无登记方向"
+  },
+  {
+    "id": "C05",
+    "aop": 54,
+    "prompt": "In the thyroid iodide transport pathway leading to learning impairment, can reduced brain thyroxine relate to fewer inhibitory interneurons through lower BDNF?",
+    "slots": [
+      "low thyroxine in neuronal tissue",
+      "lower BDNF protein level",
+      "decrease in inhibitory GABA interneurons"
+    ],
+    "expected": [
+      444,
+      870
+    ],
+    "context": "thyroid_development",
+    "label": "超出模型适用域"
+  },
+  {
+    "id": "C06",
+    "aop": 54,
+    "prompt": "In the iodide transporter and neurodevelopment pathway, is reduced formation of synapses linked to learning problems through weak neuronal networks?",
+    "slots": [
+      "reduced formation of neuronal synapses",
+      "less neuronal network activity",
+      "impaired learning and memory"
+    ],
+    "expected": [
+      358,
+      359
+    ],
+    "context": "thyroid_development",
+    "label": "超出模型适用域"
+  },
+  {
+    "id": "C07",
+    "aop": 40,
+    "prompt": "In the skin sensitisation pathway, does the epidermal keratinocyte response link to T-cell activation through dendritic cells?",
+    "slots": [
+      "activation of epidermal keratinocytes",
+      "activation of antigen presenting dendritic cells",
+      "activation and proliferation of T lymphocytes"
+    ],
+    "expected": [
+      834,
+      379
+    ],
+    "context": "skin",
+    "label": "超出模型适用域"
+  },
+  {
+    "id": "C08",
+    "aop": 479,
+    "prompt": "In the myocardial mitochondrial dysfunction pathway, is reduced heart muscle contraction directly linked to impaired pumping by the left ventricle?",
+    "slots": [
+      "decrease in cardiac contractility",
+      "decline in left ventricle pumping ability"
+    ],
+    "expected": [
+      3176
+    ],
+    "context": "cardiac",
+    "label": "超出模型适用域"
+  },
+  {
+    "id": "C09",
+    "aop": 38,
+    "prompt": "In the liver-fibrosis pathway associated with protein alkylation, is stellate cell activation directly linked to collagen deposition?",
+    "slots": [
+      "increased hepatic stellate cell activation",
+      "increased collagen deposition"
+    ],
+    "expected": [
+      295
+    ],
+    "context": "liver",
+    "label": "超出模型适用域"
+  },
+  {
+    "id": "C10",
+    "aop": 156,
+    "prompt": "In the deiodinase-2 anterior swim-bladder pathway, does reduced inflation of the anterior chamber precede weaker swimming performance?",
+    "slots": [
+      "reduced inflation of the anterior swim bladder",
+      "reduced ability to swim"
+    ],
+    "expected": [
+      1034
+    ],
+    "context": "fish_development",
+    "label": "超出模型适用域"
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "source_sha256": "d26c267ac7f7cd576055f5e2ca1c1a6c9c89e254aa60bd9cc7e0076c5f8a126f",
+  "passed": true,
+  "service": "live.lean-lang.org",
+  "messages": [
+    {
+      "line": 177,
+      "severity": 3,
+      "message": "'RiskEvidence.risk_from_errors' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 178,
+      "severity": 3,
+      "message": "'RiskEvidence.risk_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 179,
+      "severity": 3,
+      "message": "'RiskEvidence.strict_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 180,
+      "severity": 3,
+      "message": "'RiskEvidence.optimal_weight' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 181,
+      "severity": 3,
+      "message": "'RiskEvidence.optimizer_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 182,
+      "severity": 3,
+      "message": "'RiskEvidence.duplicate_no_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 183,
+      "severity": 3,
+      "message": "'RiskEvidence.training_target_identity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 184,
+      "severity": 3,
+      "message": "'RiskEvidence.optimum_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 185,
+      "severity": 3,
+      "message": "'RiskEvidence.independent_label_equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 186,
+      "severity": 3,
+      "message": "'RiskEvidence.effective_sample_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 187,
+      "severity": 3,
+      "message": "'RiskEvidence.training_descent' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 188,
+      "severity": 3,
+      "message": "'RiskEvidence.adoption_sound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 189,
+      "severity": 3,
+      "message": "'RiskEvidence.cumulative_gain' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 190,
+      "severity": 3,
+      "message": "'RiskEvidence.evidence_required' depends on axioms: [propext]"
+    },
+    {
+      "line": 191,
+      "severity": 3,
+      "message": "'RiskEvidence.discovery_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 192,
+      "severity": 3,
+      "message": "'RiskEvidence.observation_insufficient' does not depend on any axioms"
+    },
+    {
+      "line": 193,
+      "severity": 3,
+      "message": "'RiskEvidence.at_least_one_genuine' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 194,
+      "severity": 3,
+      "message": "'RiskEvidence.family_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 195,
+      "severity": 3,
+      "message": "'RiskEvidence.paired_slope_identified' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 196,
+      "severity": 3,
+      "message": "'RiskEvidence.direct_effect_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "line": 198,
+      "severity": 3,
+      "message": "\"4.37.0-rc2\""
+    },
+    {
+      "line": 199,
+      "severity": 3,
+      "message": "True.intro : True"
+    }
+  ]
+}

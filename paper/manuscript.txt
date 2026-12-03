@@ -1,0 +1,314 @@
+# Decomposing adverse outcome pathways into questions a virtual cell can answer
+
+Abstract
+A virtual cell can predict a transcriptional response even when the biological event named in a question requires a different measurement. We tested how far RNA evidence reaches in a curated pathway from energy deposition to cataract. We enumerated ten paths through the registered graph, matched a human lens epithelial RNA-sequencing study to the question, and fitted a population-level expression predictor. Two of eight intermediate events had prespecified transcriptional proxies. They were separated by unmeasured events on every path that contained both. Across 70 libraries, cell-cycle and oxidative-response transcripts showed small average shifts relative to sham controls. Predictive correlations depended strongly on which controls defined those shifts. In an equal-size sensitivity analysis, regression attained a mean held-out correlation of 0.6275 when training and scoring shared controls and −0.0422 with disjoint controls. Independent cell and cohort studies supplied evidence at other scales. In a paired experiment with disjoint controls, neither AOP-guided readout weighting nor its combination with two-level model revision yielded reliable predictive improvement. A zero-change predictor gave the lowest error on both readouts. A ten-question case audit recovered fourteen registered relationships and rejected one reversed question. Refit models improved mean RNA proxy error in a reciprocal within-study transfer, while zero change retained the best transcriptome-wide error. Independent postoperative expression datasets yielded mechanism candidates for review. None established a new causal mechanism.
+
+Research question
+A professional question often links measurements from different biological scales. Consider the question, “Which events linking ionizing radiation to cataract can a virtual cell test in human lens epithelial cells?” A change in messenger RNA can be measured in a culture. A change in cell number requires a functional readout. Loss of lens transparency concerns the intact lens. A prediction system must distinguish these claims even when all three occur in the same published pathway.
+
+Adverse outcome pathways (AOPs) provide event identities, directed relationships and supporting evidence. Virtual-cell predictors supply a conditional response under an observed intervention. We joined these two representations by assigning each event a measurable quantity, an applicable cell context and an evidence grade. The scientific objective was to recover the largest experimentally interpretable portion of the requested chain while exposing every unresolved transition. We evaluated the approach retrospectively using OECD AOP 478, an endorsed pathway with an expert-reviewed event graph and independently published studies at cellular and clinical scales [1–5].
+
+Each decomposed question has a five matching criteria covering species, cell or tissue, intervention, assay and comparator. A compatible source enters model fitting. An incompatible source may still answer a different subquestion, such as whether an association appears in people. The resulting answer gives each event a measurement and each claimed transition an evidence source. Supplementary Table S1 records that decision for all ten events.
+
+---
+## How far does the RNA measurement reach?
+
+We retained the registered molecular initiating event, all eight intermediate key events and the adverse outcome. The graph contains 22 directed relationships. Fifteen are designated adjacent and seven connect nonadjacent events. We enumerated all ten initiating-event-to-outcome paths formed by the adjacent relationships. Keeping nonadjacent associations in a separate register preserved the missing measurements along each mechanistic route [1,2].
+
+@image pathway.png
+@caption Fig. 1. The adjacent-event graph of AOP 478. Arrows represent registered relationships. Green nodes have a prespecified exploratory RNA proxy in this study. Colors describe measurement coverage. They convey no estimate of the causal strength of an arrow. The supplement contains the 22 relationship IDs and the ten ordered paths.
+
+For a path P, assign xᵢ = 1 when event i has an eligible readout at a specified evidence grade. The total coverage of P is the sum of xᵢ over unique events. Its continuous coverage is the length of the longest run of ones along P. An edge counts as experimentally supported only when the design supplies evidence on both endpoints and can distinguish the proposed direction. This additional condition matters even when both endpoints have been measured.
+
+Using two fixed Hallmark gene sets [6], we assigned an oxidative-response RNA proxy to oxidative stress (KE 1392) and a cell-cycle RNA proxy to proliferation (KE 870). Paths containing both passed through additional events involving damage or repair. The maximum number of RNA proxies on any path was two, and the longest contiguous run was one. Across the full graph the prespecified proxies covered 2/8 intermediate events. This RNA experiment directly established 0/15 adjacent relationships. Those counts describe this measurement design and proxy inventory. Other assays could extend the reachable portion of the same graph.
+
+---
+## Matched expression data and held-out prediction
+
+Four candidate data sources were screened using species, cell context, intervention, assay and control design. GSE120805 matched all five fields [3]. The surgery-history cohort GSE295383 shared the human tissue context but studied another intervention [7]. GSE267060 measured postoperative mouse tissue [8]. The Replogle screen studied genetic perturbations in K562 cells [9]. Only the first record entered the lens predictor.
+
+The matched study provided 70 bulk RNA-sequencing libraries, including ten sham controls, at a common 20-hour readout. We fitted a multigene response regression for each of two exposure-rate strata and held out each exposure level in both strata together. Predictions were evaluated on 12 condition means across 12,678 genes. Mean absolute error (MAE) was 0.1365 for regression, 0.1084 for the training-condition mean and 0.1175 for zero change. Mean profile correlations were 0.4290 and 0.4601 for the first two methods. A zero vector has undefined correlation. These within-study predictions describe population-average expression. They provide no information about the distribution of individual cell fates.
+
+@image prediction.png
+@caption Fig. 2. Expression prediction and the choice of reference. A, each point is the mean absolute error for one held-out condition. Black lines mark means over conditions. B, mean Pearson correlations across all two-sham training subsets and equal-size shared or disjoint scoring subsets. The same experimental libraries recur in this sensitivity analysis.
+
+The native contrasts reused a rate-matched sham mean. To check its influence, we kept two sham libraries on each side and varied only their identities. Regression correlations were 0.6275 with identical controls and −0.0422 with disjoint pairs. For the training mean they were 0.7397 and −0.1242. With disjoint pairs, zero change had lower MAE (0.1616) than regression (0.2316) or the training mean (0.2256). These exploratory contrasts show that control reuse materially affected apparent predictability in this dataset. The disjoint libraries still come from one experiment and share a gene filter estimated from all sham libraries. This sensitivity analysis isolates control identity in the contrasts. External validation would also freeze preprocessing on training data.
+
+---
+## Biological findings and comparison with the literature
+
+Among the expressed genes, 199 of 200 E2F targets and 44 of 49 oxidative-response genes mapped to the count matrix. Mean E2F-target expression was above the corresponding sham mean in 11 of 12 conditions. Mean oxidative-response expression was above sham in 10 of 12. The respective ranges of panel means were −0.0171 to +0.1220 and −0.0128 to +0.0914 log₂(1+CPM) units. These descriptive shifts share controls. They support a modest transcriptional response in the assayed cell line. They leave the direction of population growth, protein modification and lens opacity unresolved.
+
+We queried a frozen set of 471 PubMed titles using the original question and two manually specified subquestions. The same lexical ranking method was used throughout. We then read the primary reports and compared experimental system, measurement and direction. The cellular question asked how human lens epithelial cells respond to ionizing radiation. The clinical question asked whether radiation exposure is associated with cataract surgery incidence in humans. The ranks below illustrate the effect of reformulating this question. The three articles were known when the questions were written.
+
+@table Study and evidence|Whole question|Cell question|Clinical question
+Hamada, primary lens cells [4]|2|1|135
+Lens cell-line RNA study [3]|9|19|202
+Neriishi et al., clinical cohort [5]|215|228|2
+@end
+@caption Table 1. Rank among 471 titles, with 1 indicating the closest lexical match. The archived file contains all titles, queries, scores and ranks. Relevance ranks are distinct from assessments of biological agreement.
+
+The RNA study reported cellular transcriptional programs related to cell cycling and other responses [3]. It generated GSE120805 and therefore counts once as experimental evidence. In an independent primary-cell experiment, Hamada observed a population growth delay, and discussed heterogeneous proliferative responses among cell subsets [4]. That result qualifies the interpretation of a positive E2F expression score. Different cell preparations, assays and sampling times preclude a direct sign comparison.
+
+Neriishi and colleagues observed 1,028 first cataract surgeries among 6,066 survivors and analyzed the association with radiation exposure [5]. This supplies human outcome evidence at a different scale. The cohort did not link the cell-line RNA states to later surgery in the same individuals. The defensible biological answer is that exposed lens epithelial cultures exhibited transcriptional changes, while the primary-cell and clinical measurements constrain what can be inferred about growth and cataract. Mediation through either RNA program remains open.
+
+A separate publication-date update through 3 December 2026 returned nine records. We held the title vocabulary and questions fixed. The cellular query ranked a UV-B study first, an exposure mismatch for this question. The clinical query ranked the Fukushima worker cohort first [10]. Among 5,773 workers, 310 reported incident physician-diagnosed cataract. The reported association was weaker under a five-year lag, with a confidence interval spanning the null. The two retrievals illustrate why a close title match still requires a check of exposure, readout and study design.
+
+---
+## Joint ablation of decomposition and prediction
+
+The original design proposed separate stages for AOP-guided decomposition and model revision. We tested both in a paired factorial experiment on the same lens question. A common conditional variational autoencoder was trained on transcriptome responses either with or without an extra reconstruction loss on the two event-associated readouts. The added losses were weighted equally. Each variant was scored with and without a two-level selection policy. The policy evaluated six variants on an inner condition, then ranked three family winners on a separate outer condition. An update had to improve the mean error on the two readouts and keep transcriptome error within 1% of the parent in outer validation.
+
+For each of the six held-out levels, both rates were excluded from model fitting and validation. Two other levels were reserved for the inner and outer comparisons. We partitioned the five sham libraries within each rate into two for training, one for validation and two for test. For every partition the gene filter was based on the training libraries alone. Five prespecified seeds were paired with five rotating sham partitions. Models used the same data and gene filter within each comparison. The network was fitted on this experiment and evaluated on group-average responses.
+
+@table Model|Readout MAE|Full MAE|Profile PCC
+Static full transcriptome|0.10783|0.21758|-0.1182
+Static AOP readouts|0.10418|0.21981|-0.1253
+Full transcriptome with updates|0.10653|0.21797|-0.1384
+AOP readouts with updates|0.10559|0.21865|-0.1305
+Ridge regression|0.12181|0.25159|-0.1753
+Zero change|0.07687|0.17413|Undefined
+@end
+@caption Table 2. Prediction on held-out levels with disjoint training and test shams. Readout MAE is averaged over the two absolute errors in panel means. Full MAE averages absolute gene-level errors.
+
+Compared with the static model using the whole transcriptome, the combined approach reduced readout MAE by 0.00224. The descriptive block bootstrap interval over six levels was [−0.00328, 0.00744]. The error reduction attributable to updating was smaller under decomposition, with an interaction of −0.00272. The zero-change comparator had lower readout MAE than the combined model at all six levels. Even the two RNA outputs in this pathway therefore remain difficult to predict when the reference is held out.
+
+Under a fixed budget of ten papers per method, whole-question retrieval found the training study and a primary-cell study. Alternating between the cellular and clinical queries recovered the clinical study and the primary-cell study. Each found two of three known evidence sources. Provenance from the model's dataset record preserves the training article when title search omits it. The analysis does not use the shifted retrieval ranks to infer causal validation.
+
+---
+## Ten biological questions and three measures of accuracy
+
+We wrote ten questions with registered reference outcomes before examining the new scores. They included a reversed claim and questions from distinct cellular, tissue and organism contexts. A frozen MiniLM encoder retrieved an AOP from a 14-pathway registry snapshot. It then matched ordered event phrases to that graph and checked adjacency. We provided the phrases as structured slots derived from the questions. We compared this workflow with flat ranking of relationship sentences within the reference AOP, using the same per-question limit on returned relationships.
+
+@table Question|Reference KER|Retrieved KER|Solver decision
+C01 Lens oxidative/protein branch|2812, 2816|2812, 2816|RNA proxy only
+C02 Lens proliferation and opacity|2819|2819|RNA proxy only
+C03 Lens repair and mutation|164, 1978|164, 1978|RNA proxy only
+C04 Reversed lens claim|None|None|Direction rejected
+C05 Neural thyroid and BDNF|444, 870|444, 870|Outside model domain
+C06 Synapses, network, memory|358, 359|358, 359|Outside model domain
+C07 Skin immune activation|834, 379|834, 379|Outside model domain
+C08 Contraction and cardiac function|3176|3176|Outside model domain
+C09 Stellate cells and collagen|295|295|Outside model domain
+C10 Swim-bladder function|1034|1034|Outside model domain
+@end
+@caption Table 3. Retrospective case audit. A correct graph answer and a supported functional answer have different denominators. The reversed case tests rejection of an unsupported orientation.
+
+The registry search selected the intended AOP in 10/10 cases. Flat retrieval exactly matched 5/10 answers and scored 0.690 micro-F1. Ordered matching exactly recovered 10/10 references, including the rejection. The ten cases were authored from the known registry and used a small index. The test measures reconstruction of registered relationships from role-labeled questions. It does not estimate performance on open-ended unseen biological questions.
+
+The solver agreed with the predefined evidence decision in 10/10 cases. Three questions had an eligible RNA proxy somewhere along the path. Six were outside the trained lens model's domain. The remaining case proposed an unregistered direction. None of the 14 reference relationships had two directly measured endpoints suitable for confirming a causal transition in the routed data. This limited the experiment's functional coverage to 0/14. Descriptions and expression surrogates were not used as independent functional labels.
+
+---
+## Transfer of virtual-cell predictions between strata
+
+We refitted the model in each GSE120805 acquisition stratum and predicted all recorded conditions in the other. The source held four training levels and distinct inner and outer validation levels. Three source shams defined the train contrasts and two defined validation contrasts. The five target shams were used only for evaluation. Source-only filters and five fixed seeds were applied. The input contained each recorded condition descriptor, with no estimate from target readouts. The experiment is a reciprocal transfer comparison within one study.
+
+@table Model|Readout MAE|Full MAE|Profile PCC
+Static full transcriptome|0.05580|0.14804|0.1185
+Static AOP readouts|0.05236|0.14805|0.1341
+Full transcriptome with updates|0.05319|0.14611|0.1338
+AOP readouts with updates|0.04741|0.14445|0.1494
+Ridge regression|0.05015|0.14361|0.1610
+Zero change|0.05252|0.11743|Undefined
+@end
+@caption Table 4. Reciprocal held-out-stratum prediction. Equal weight was given to each transfer direction. Readout MAE averages errors in the two exploratory panel means.
+
+The combined model had lower mean proxy error than the static model, ridge, and zero change in this resplit. It was better than zero change when predicting the high-rate stratum, and worse in the other direction. Zero change retained the lowest full-transcriptome error in both directions. The earlier joint ablation with both rates represented in development and independent test shams had a different answer, where zero change also led on the proxies. Two strata from one study cannot establish prospective transfer.
+
+A contextual KER sign penalty was eligible only when training measured the early upstream and the later downstream variables in an appropriate contrast. None of the routed datasets met this criterion. The code therefore excluded all direct-sign training terms here. Event-panel weighting and verified KER sign supervision were evaluated as different interventions. A future sign test requires an eligible dataset and paired comparisons against the same model with no, reversed, and non-directional constraints.
+
+---
+## Single-cell prediction assessed with VCC CellEval
+
+We adopted the six VCC 2026 CellEval2 metrics for single-cell expression prediction [13]. They measure perturbation ranking, sampling-noise-corrected expression error, differential-expression log fold-change error, directional fidelity, directional reach, and set agreement. A valid combined score requires all six components, each referenced to the panel's mean response and five disjoint measured half-splits. The lens cohorts supply bulk RNA profiles, so their historical MAE and PCC describe population-level responses.
+
+We refitted the same cVAE architecture on public Jurkat CROP-seq counts [14,15]. Target identities and experimental repeats were withheld jointly. The unstimulated test included eight targets, 295 perturbed cells and 346 matched controls. A same-study sensitivity analysis covered nine targets, 348 perturbed cells and 314 controls in the stimulated state. Predicted fold changes reweighted training-control cell templates, so conditional cell-level heterogeneity was outside the scope of this experiment.
+
+@table Condition|Predictor|PDS ↑|Corrected MSE ↓
+Unstimulated|cVAE|0.304|Undefined
+Unstimulated|Zero change|0.339|Undefined
+Unstimulated|Training mean|0.321|Undefined
+Unstimulated|Ridge|0.339|Undefined
+Stimulated|cVAE|0.528|9.811
+Stimulated|Zero change|0.514|8.440
+Stimulated|Training mean|0.514|9.527
+Stimulated|Ridge|0.486|19.685
+@end
+@caption Table 5. Raw CellEval formula estimates on held-out Jurkat cells. DE Jaccard was zero for every predictor. The six-metric combined score was undefined in both states.
+
+Across all 17 held-out target by state conditions, the reference called no off-target genes at FDR < 0.05 in the prespecified readout panels. The corrected distance to controls was nonpositive in the unstimulated panel. Its measured split-half PDS of 0.414 fell below the mean-response reference of 0.500. In the stimulated panel, the cVAE had higher raw PDS than zero change (0.528 versus 0.514), together with higher corrected expression error (9.811 versus 8.440). Both development panels lacked valid full metric scales, so the parent model was retained. These results did not establish an improvement in predictive accuracy.
+
+The results are independent calculations from the published equations. Enterprise application controls blocked a dependency of the native scorer, so native numerical agreement remains unverified. This single-cell follow-up evaluates expression prediction separately from KER orientation and biological mechanism evidence.
+
+---
+## Mechanism proposals and external expression checks
+
+We evaluated prespecified transcriptional programs in a human lens capsule injury cohort at 24 hours and a mouse postoperative cohort at 72 hours. These are separate experiments reported by an overlapping research group [11,12]. We ranked candidates using the fraction of positively changing genes in the human study, with absolute median log fold change as a tie-breaker. We then inspected the mouse study. Tables contain published differential expression estimates. Likewise named mouse and human genes were matched case-insensitively for the directional check. This comparison is a screening analysis without an orthology or cell-state model.
+
+@table Program|Human median (n)|Mouse median (n)|Shared signs
+Inflammation|+1.447 (120)|+1.807 (141)|72.0%
+ROS|+0.694 (46)|+0.082 (43)|55.8%
+EMT|+0.812 (172)|+1.323 (175)|67.7%
+E2F|+0.277 (183)|+0.623 (191)|53.7%
+TGFβ|+0.476 (51)|+0.408 (52)|66.7%
+@end
+@caption Table 6. Median log₂ fold changes over observed signature members. Shared signs indicate agreement among correspondingly named genes. Signature members and studies are distinct units.
+
+A candidate hypothesis is that later epithelial remodeling can persist after an earlier oxidative-response transcriptional program subsides. Median oxidative-response shifts were +0.694 and +0.082 in the human and mouse cohorts, whereas remodeling shifts were +0.812 and +1.323. These cohorts differ in species, timing and tissue preparation, so their difference cannot determine a time course. A matched longitudinal study with direct oxidative measurements and later functional remodeling readouts would test whether oxidative and remodeling responses remain coupled. The post-surgical setting is outside the radiation-associated AOP used for the worked example.
+
+The primary literature already describes inflammatory and fibrotic remodeling of capsular epithelium after surgery [11,12]. These comparisons provide a check on candidate prioritization and identify contexts in which expression programs may differ. They do not identify a previously unreported causal relationship. A proposed link would be advanced only after a measured temporal ordering and a perturbation capable of distinguishing the competing explanations.
+
+---
+## A validation target for virtual-cell reasoning
+
+For a held-out question q, let E_ref(q) be the expert-adjudicated set of reference adjacent relationships in scope. Let T(q) contain those reference edges for which the system returns the correct endpoints, direction and a conclusion supported by an eligible experimental design. We propose |T(q)| / |E_ref(q)| as the primary coverage endpoint. Report unsupported causal assertions per assertion made, false upgrades of proxy evidence, abstentions and cost alongside it. A system that abstains everywhere has zero coverage on a nonempty reference set. The benchmark counts false directional and biological claims even when their event names match. Empty reference sets require separate reporting.
+
+Evaluation begins by freezing a question cohort, graph versions and an independent reference panel. Two assessors label events, edges, admissible assays and the strongest warranted conclusion. A third resolves disagreements. Hold out complete AOP families and source studies. Exclude answer text, same-experiment publications and paraphrases from the development index. Score retrieval and biological agreement separately. Count each source experiment once. Compare direct question answering, graph retrieval alone, decomposition without data matching, and the full system under the same resource budget. Prospective acceptance requires a gain in supported-edge coverage and a prespecified bound on unsupported upgrades. This article reports the worked case. Open-ended cross-study performance endpoints await independent adjudication.
+
+The control experiment motivates a second change to the protocol. For a mean-response predictor, write the observed training and test contrasts as A − C and B − C. Their covariance equals Cov(A,B) − Cov(A,C) − Cov(C,B) + Var(C). When control measurement error is independent of both treated estimates, its variance enters their shared covariance with a positive sign. Separate reference samples remove that shared-error term under independent sampling. Pearson correlation also depends on both variances, and biological batch effects can persist. The algebra explains a source of agreement, while the matched-size sham analysis measures its practical importance in this experiment.
+
+The design also distinguishes adaptation in one study from transfer of an optimization policy. In an earlier held-out K562 analysis using Replogle et al. [9], directed three-round model revision raised mean expression-change correlation from 0.2615 for a static model to 0.3245, with 0.3140 under equal-budget random updates. Those results and the independent-reference lens estimates are from different studies and prediction settings. An inner update can change a compatible data route or model. An outer update is a claim about a learned strategy, requiring equal-budget transfer to new tasks. Earlier K562 expression benchmarks address a different cell system and readout. The present lens study offers an explicit check on transfer claims: a model can fit the correct tissue data and still fail to predict a held-out expression change better than zero under an independent reference.
+
+---
+## From a pathway question to a predicted cell response
+
+For a question q, the pipeline embeds q and the title and short name of each indexed AOP. Let u denote the unit-normalized embedding, N(a) the two names of pathway a, and L(v) the available names of event v. Within the selected pathway, each supplied event phrase sⱼ is assigned to its closest registered event.
+
+@eq \hat{a}=\mathrm{argmax}_a\max_{n\in N(a)}u(q)^\top u(n),\qquad \hat{v}_j=\mathrm{argmax}_{v\in V(\hat{a})}\max_{l\in L(v)}u(s_j)^\top u(l)
+
+The solver returns the ordered KERs only when the chosen nodes are distinct and every consecutive directed edge is registered. In the ten-case audit the event phrases were manually specified. Eligibility of the resulting cellular question also depends on tissue, species, comparator and readout.
+
+For training target t with control-derived features xₜ, Yₜ is its measured mean expression change from repeat 1. A ridge teacher trained on other targets in repeat 2 supplies S₋ₜ. Repeat 3 selects a mixing weight from the five prespecified values by target-averaged expression MSE. The perturbed gene itself is excluded from that error.
+
+@eq T_t=(1-w)Y_t+wS_{-t}(x_t),\qquad w\in\{0,0.25,0.5,0.75,1\}
+
+For each model seed b, the conditional prior supplies eight latent draws. The decoder predicts the standardized response. The training-label mean m and standard deviation s restore its units. The reported profile averages the three fitted models, with multiplication by s applied gene by gene.
+
+@eq \widehat{\Delta}(x)=m+s\odot\frac{d_1+d_2+d_3}{3},\qquad d_b=\frac{D_b(z_{b1},x)+\cdots+D_b(z_{b8},x)}{8}
+
+For count-based evaluation, let c be a training-side control template with library size L. The predicted response shifts its relative gene abundances. Each of 64 sampled templates per target yields a simulated cell.
+
+@eq u_g=c_g\exp(\mathrm{clip}(\widehat{\Delta}_g,-2,2)),\quad p_g=\frac{u_g}{u_1+\cdots+u_G},\quad X'\sim\mathrm{Multinomial}(L,p)
+
+Template sampling carries control-cell variability into the predicted counts. Equation (4) does not establish that the decoder learned perturbation-specific cell heterogeneity.
+
+---
+
+## When synthetic labels and recursive updates help
+
+Let μ be a true response, e = Y − μ and h = S − μ. Write V = E[e²], M = E[h²] and C = E[eh]. These are second moments, so the cross-term includes shared bias. For fixed labels and weights, weighted squared loss on the two labels differs from loss on their mixture by a term independent of the fitted prediction f.
+
+@eq (1-w)(f-Y)^2+w(f-S)^2=(f-T)^2+w(1-w)(Y-S)^2
+
+@eq R(w)=(1-w)^2V+w^2M+2w(1-w)C
+
+@eq V-R(w)=w[2(V-C)-wD],\qquad D=V+M-2C=E[(e-h)^2]
+
+For D > 0, the unconstrained minimizer is (V − C)/D. The optimal convex mixture clips that value to [0,1]. If C < V and C ≤ M, it has positive weight and strictly smaller label risk. Exact copies have M = C = V and produce no gain. If two unbiased means have independent errors with variances σ²/n and σ²/m, their weighted combination has the risk of n + m independent units.
+
+@eq R\left(\frac{m}{n+m}\right)=\frac{\sigma^2}{n+m},\qquad n_{\mathrm{eff}}=\frac{nV}{R(w)}
+
+The first equality requires the independent equal-unit-variance model. We did not assign an independent cell count to the learned teacher. For a parameter update θ′ = θ − ηd, with η > 0 and a locally L-smooth measured risk J, the following sufficient condition gives descent.
+
+@eq J(\theta')\le J(\theta)-\eta\langle\nabla J,d\rangle+\frac{L\eta^2}{2}\|d\|^2,\qquad 2\langle\nabla J,d\rangle>L\eta\|d\|^2
+
+For recursive model revision, let ΔS be the change in the full six-metric CellEval score. A promotion requires a simultaneously valid lower bound, a prespecified minimum gain δ ≥ 0, and passage of the quality and cost checks. After k promotions evaluated against the same population score, these certified gains add.
+
+@eq \Delta S_t\ge\widehat{\Delta S}_t-r_t>\delta,\qquad S_k-S_0\ge k\delta
+
+The real-data evaluation did not furnish the complete six-metric score or the lower bound for a promotion. The conditional result in equation (10) applies when those quantities are available.
+
+---
+
+## Directional evidence and mechanism discovery
+
+A distinct claim specifies a context, upstream event, downstream event, expected direction, time window and functional readout. For a candidate i, record four indicators. N denotes novelty after review against a dated knowledge corpus, P preregistration before viewing the validation evidence, T a direct test that distinguishes the claim from alternatives, and I independent replication of that same claim. A missing criterion leaves the claim pending. With Q preregistered open questions and H deduplicated candidates, define the confirmed yield per question as follows.
+
+@eq D_i=N_i P_i T_i I_i,\qquad Y_{\mathrm{discovery}}=\frac{D_1+\cdots+D_H}{Q}
+
+Report adjudication coverage and the positive fraction among adjudicated candidates alongside yield. The latter fraction is undefined when no candidate has been adjudicated. The ten registry-derived questions and the separate exploratory lens hypothesis do not supply a prospective denominator Q.
+
+One directional test can be derived for the local structural model Y = aX + b + U. If only X changes and the background U is matched, two distinct settings identify the direct slope. With residual imbalance B bounded above by r, a positive intervention contrast can establish a prespecified effect threshold τ.
+
+@eq a=\frac{Y_1-Y_0}{x_1-x_0},\qquad x_1\ne x_0
+
+@eq \Delta Y=a\Delta X+B,\quad B\le r,\quad\Delta X>0,\quad\Delta Y>\tau\Delta X+r\quad\mathrm{implies}\quad a>\tau
+
+This direct-effect interpretation requires exclusion of alternative causal paths. The observational pairs (U,U) are compatible with both X causing Y and Y causing X. Setting X while holding the background fixed separates the two models. The cross-species lens expression comparison lacks the matched intervention contrast needed for equation (13).
+
+Let F denote at least one erroneous confirmation. If every erroneous confirmation requires a test error Eᵢ, and P(Eᵢ) ≤ αᵢ is valid after selection and repeated looks, the probability of at least one false confirmation has the following upper bound.
+
+@eq P(F)\le P(E_1)+\cdots+P(E_H)\le\alpha_1+\cdots+\alpha_H
+
+This bound concerns covered test errors. It leaves prior-art omissions and incorrect causal assumptions to external adjudication. Supplementary analyses report the 20 Lean-checked results and the empirical counts for this study.
+
+---
+
+## Materials, computation and sources
+
+Graph and readouts. We archived the AOP-Wiki record and extracted event and relationship IDs, retaining its adjacency labels [1,2]. Depth-first enumeration stopped at the outcome and excluded revisiting nodes. During study design we mapped the input question to AOP 478 and specified two RNA proxies before examining expression outcomes. The case used deterministic eligibility filters and an interpretable population model. Automated open-domain graph selection and prediction of cellular heterogeneity remain separate targets.
+
+Expression analysis. We matched all count columns to GEO sample descriptions, normalized each library to counts per million (CPM), and retained genes with mean sham CPM ≥1. For each rate, the observed response was the exposed mean of log₂(1+CPM) minus its sham mean. Only the initial regression and sensitivity analyses used this frozen filter. The joint ablation used the training-control filter for each split. For each gene, ordinary least squares without an intercept used log(1+d) and its square, where d was the recorded exposure level. The same six held-out levels defined all folds. Genes, model and panels were fixed across the reference-sensitivity comparisons. For each stratum we enumerated ten two-sham training subsets. Each has one identical scoring pair and three disjoint pairs. All contrasts are descriptive and conditional on one cell line and one experiment. Partition counts do not increase the number of biological replicates.
+
+Literature analysis. The PubMed search used lens or cataract terms and radiation terms with publication dates through 2025. English questions and returned titles were transformed with unigram and bigram TF–IDF and ranked by cosine similarity with PMID tie-breaking. The supplement supplies the frozen title corpus and its exact search query. For a question and title represented by TF–IDF vectors u and v, the similarity score is their dot product divided by the product of their lengths. Scores depend on shared wording and on the chosen corpus. The matched RNA experiment and its article were linked by the GEO series publication identifier. Expert-rated top-k retrieval over independent questions remains a proposed validation.
+Registry orientation check. In the related quarterly-snapshot experiment, 85 masked event-description queries were evaluated with six held-out AOP families and registered/reversed candidate pairs. Separating upstream and downstream fields increased macro direction agreement from 55.60% to 95.08%. Adaptive lexical reranking increased MRR from 0.8570 to 0.8658. The family-block interval on the reranking increment crossed zero. This component validates preservation of the registered orientation in the retrieval task.
+
+Eligibility for sign supervision. For each eligible edge i, let sᵢ be the registered direction, uᵢ the measured upstream contrast, dᵢ the predicted downstream contrast and wᵢ a nonnegative weight. The training penalty is their weighted mean. It is zero when total eligible weight is zero. No direct pair qualified in the lens transfer experiment.
+
+@eq h_i=[\max(0,-s_i\,\mathrm{sign}(u_i)\,d_i)]^2,\qquad L_{\mathrm{KER}}=\frac{w_1h_1+\cdots+w_Jh_J}{w_1+\cdots+w_J}
+
+
+---
+## References and data
+@ref 1. E. Carrothers et al., Adverse outcome pathway on deposition of energy leading to cataracts. OECD Series on Adverse Outcome Pathways (2025).|https://doi.org/10.1787/5ad6b263-en
+@ref 2. AOP-Wiki, pathway 478. Directed event graph and relationship registry.|https://aopwiki.org/aops/478
+@ref 3. V. Chauhan et al., The use of in vitro transcriptional data to identify thresholds of effects in a human lens epithelial cell-line exposed to ionizing radiation. Int. J. Radiat. Biol. 95, 156–169 (2019). GEO GSE120805.|https://pubmed.ncbi.nlm.nih.gov/30395761/
+@ref 4. N. Hamada, Ionizing radiation response of primary normal human lens epithelial cells. PLOS ONE 12, e0181530 (2017).|https://doi.org/10.1371/journal.pone.0181530
+@ref 5. K. Neriishi et al., Radiation dose and cataract surgery incidence in atomic bomb survivors, 1986–2005. Radiology 265, 167–174 (2012).|https://doi.org/10.1148/radiol.12111947
+@ref 6. A. Liberzon et al., The Molecular Signatures Database Hallmark Gene Set Collection. Cell Systems 1, 417–425 (2015). Hallmark release 2024.1.Hs.|https://doi.org/10.1016/j.cels.2015.12.004
+@ref 7. Human lens epithelium with and without cataract surgery, GEO GSE295383.|https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE295383
+@ref 8. Mouse lens epithelial cells 72 hours after surgery, GEO GSE267060.|https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267060
+@ref 9. J. M. Replogle et al., Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq. Cell 185, 2559–2575.e28 (2022).|https://doi.org/10.1016/j.cell.2022.05.013
+
+@ref 10. H. Hu et al., Low-dose radiation exposure and risk of self-reported cataract in Fukushima nuclear emergency workers. Int. J. Epidemiol. 55, dyag063 (2026).|https://doi.org/10.1093/ije/dyag063
+
+@ref 11. S. G. Novo et al., Human lens epithelial cells induce the inflammatory response in the lens capsular bag model of posterior capsular opacification. Mol. Vis. (2024). GEO GSE186716.|https://pubmed.ncbi.nlm.nih.gov/39959166/
+@ref 12. S. Gorai et al., LIRTS Viewer: A Web-Based Resource to View the Transcriptional Response of Lens Epithelial Cells to Injury. Invest. Ophthalmol. Vis. Sci. 66, 53 (2025). GEO GSE267060.|https://doi.org/10.1167/iovs.66.9.53
+
+@ref 13. Arc Institute, VCC 2026 metrics and scoring. CellEval2 (2026).|https://github.com/ArcInstitute/cell-eval2/blob/main/docs/vcc2026_metrics/vcc2026-metrics.md
+@ref 14. P. Datlinger et al., Pooled CRISPR screening with single-cell transcriptome readout. Nat. Methods 14, 297–301 (2017).|https://doi.org/10.1038/nmeth.4177
+@ref 15. GSE92872, DatlingerBock2017 count matrix. scPerturb resource.|https://zenodo.org/records/7278143
+
+---
+
+## Supplementary analysis of synthetic training labels
+
+We refit the conditional VAE on GSE92872 [14,15]. Within each cell state, repeat 1 supplied real labels, repeat 2 supplied labels for a ridge teacher, and repeat 3 selected the mixing weight on four development targets. For each training target the teacher excluded that target when fitting its prediction. The readout features used controls from repeat 1. We tested the refit models on previously reported target splits in separate repeats. This was a retrospective comparison within one study.
+
+For a true response μ, let e and h denote the errors of the measured and teacher labels. Write V = E[e²], M = E[h²] and C = E[eh]. A mixture of weight w has risk R(w) = (1 − w)²V + w²M + 2w(1 − w)C. The gain is V − R(w) = w[2(V − C) − w(V + M − 2C)]. When C < V and C ≤ M, the optimum w = (V − C)/(V + M − 2C) lies in (0, 1] and reduces risk. Duplicating labels leaves risk unchanged. These statements concern label estimation. The following measurements concern the trained predictor.
+
+@table State|Weight|Real only|Mixture|Shuffled|Real pool
+
+Unstimulated|0.50|0.10078|0.04936|0.05082|0.04486
+
+Stimulated|0.00|0.04685|0.04685|0.04685|0.03524
+
+@end
+
+@caption Table S2. Held-out mean squared error of expression changes. Each target receives equal weight. Each model averages three fixed seeds. Real pool combines both training repeats directly. Duplicating the original labels reproduced the real-only predictions exactly.
+
+For eight unstimulated targets, the mixed-label model reduced expression MSE by 51.0% relative to real repeat 1. Shuffling teacher labels recovered most of this reduction. Direct pooling of the two measured repeats yielded lower error in both states. The unstimulated parent and candidate had identical raw PDS (0.518). Complete six-metric CellEval scores remained undefined. Neither candidate qualified for promotion.
+
+---
+
+## Conditions for a mechanism discovery
+
+We count each candidate once using its biological context, upstream and downstream events, direction and time window. Four conditions determine a confirmation. The claim must pass a dated novelty review, precede inspection of validation evidence, survive a direct test that distinguishes alternatives, and replicate in an independent source. Candidate yield, adjudication coverage and precision among adjudicated candidates have different denominators.
+
+For a local structural model Y = aX + b + U with an isolated intervention and matched background, two distinct interventions identify the direct slope. With an observed contrast ΔY = aΔX + B, positive ΔX, and a valid bound B ≤ r, observing ΔY > τΔX + r implies a > τ. This identification requires the exclusion of other causal paths. The same observational pairs can arise in models with opposite causal orientations.
+
+The ten registry-derived questions matched ten reference answers and covered fourteen registered relationships. No relationship had paired functional endpoints sufficient for a direct causal test. A separate exploratory comparison of published lens datasets generated one temporal hypothesis about persistence of epithelial remodeling as an oxidative transcriptional response subsides. Differences in species and time prevent this comparison from adjudicating persistence. Prior studies already connect oxidative stress, inflammation, and epithelial remodeling. The audit recorded zero new confirmed mechanisms and zero independently adjudicated candidates. Discovery precision and prospective yield remain unestimated.
+
+Lean 4.37.0-rc2 checked twenty mathematical results over finite weighted samples and real numbers. These include the mixture-risk identity and its optimizer, an effective-sample result under independent unbiased errors, a sufficient descent criterion for an aligned training update, cumulative certified gains, conditional discovery counts, a family-wise error bound, and conditions for directional identification. The proofs depend on their stated premises. The included source and verification receipt document all axiom dependencies.
+
+Reproduction materials include the student training script, the frozen evaluation design with its missing-group amendment, the per-target output arrays, the CellEval formula estimates, the mechanism audit, and the Lean source with its hash. We used the formula implementation described in the main manuscript for the CellEval analyses.

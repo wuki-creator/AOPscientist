@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.docx binary
+*.pdf binary
+*.png binary
+*.npz binary
+*.lean -text
+**/复验设计.md -text
+**/实验协议.md -text
+**/评分复验协议.md -text
+**/刺激状态敏感性方案.md -text

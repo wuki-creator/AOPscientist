@@ -1,0 +1,71 @@
+sample,geo,title,stress,dose,dose rate,cell type,level
+s57,GSM3416076,HCrep1,control,control,high,HLE cells,0.0
+s64,GSM3416077,HCrep2,control,control,high,HLE cells,0.0
+s71,GSM3416078,HCrep3,control,control,high,HLE cells,0.0
+s78,GSM3416079,HCrep4,control,control,high,HLE cells,0.0
+s85,GSM3416080,HCrep5,control,control,high,HLE cells,0.0
+s51,GSM3416081,HD1rep1,X-ray radiation,0.01 Gy,high,HLE cells,0.01
+s58,GSM3416082,HD1rep2,X-ray radiation,0.01 Gy,high,HLE cells,0.01
+s65,GSM3416083,HD1rep3,X-ray radiation,0.01 Gy,high,HLE cells,0.01
+s72,GSM3416084,HD1rep4,X-ray radiation,0.01 Gy,high,HLE cells,0.01
+s79,GSM3416085,HD1rep5,X-ray radiation,0.01 Gy,high,HLE cells,0.01
+s52,GSM3416086,HD2rep1,X-ray radiation,0.05 Gy,high,HLE cells,0.05
+s59,GSM3416087,HD2rep2,X-ray radiation,0.05 Gy,high,HLE cells,0.05
+s66,GSM3416088,HD2rep3,X-ray radiation,0.05 Gy,high,HLE cells,0.05
+s73,GSM3416089,HD2rep4,X-ray radiation,0.05 Gy,high,HLE cells,0.05
+s80,GSM3416090,HD2rep5,X-ray radiation,0.05 Gy,high,HLE cells,0.05
+s53,GSM3416091,HD3rep1,X-ray radiation,0.25 Gy,high,HLE cells,0.25
+s60,GSM3416092,HD3rep2,X-ray radiation,0.25 Gy,high,HLE cells,0.25
+s67,GSM3416093,HD3rep3,X-ray radiation,0.25 Gy,high,HLE cells,0.25
+s74,GSM3416094,HD3rep4,X-ray radiation,0.25 Gy,high,HLE cells,0.25
+s81,GSM3416095,HD3rep5,X-ray radiation,0.25 Gy,high,HLE cells,0.25
+s54,GSM3416096,HD4rep1,X-ray radiation,0.5 Gy,high,HLE cells,0.5
+s61,GSM3416097,HD4rep2,X-ray radiation,0.5 Gy,high,HLE cells,0.5
+s68,GSM3416098,HD4rep3,X-ray radiation,0.5 Gy,high,HLE cells,0.5
+s75,GSM3416099,HD4rep4,X-ray radiation,0.5 Gy,high,HLE cells,0.5
+s82,GSM3416100,HD4rep5,X-ray radiation,0.5 Gy,high,HLE cells,0.5
+s55,GSM3416101,HD5rep1,X-ray radiation,2 Gy,high,HLE cells,2.0
+s62,GSM3416102,HD5rep2,X-ray radiation,2 Gy,high,HLE cells,2.0
+s69,GSM3416103,HD5rep3,X-ray radiation,2 Gy,high,HLE cells,2.0
+s76,GSM3416104,HD5rep4,X-ray radiation,2 Gy,high,HLE cells,2.0
+s83,GSM3416105,HD5rep5,X-ray radiation,2 Gy,high,HLE cells,2.0
+s56,GSM3416106,HD6rep1,X-ray radiation,5 Gy,high,HLE cells,5.0
+s63,GSM3416107,HD6rep2,X-ray radiation,5 Gy,high,HLE cells,5.0
+s70,GSM3416108,HD6rep3,X-ray radiation,5 Gy,high,HLE cells,5.0
+s77,GSM3416109,HD6rep4,X-ray radiation,5 Gy,high,HLE cells,5.0
+s84,GSM3416110,HD6rep5,X-ray radiation,5 Gy,high,HLE cells,5.0
+s7_,GSM3416111,LCrep1,control,control,low,HLE cells,0.0
+s16,GSM3416112,LCrep2,control,control,low,HLE cells,0.0
+s25,GSM3416113,LCrep3,control,control,low,HLE cells,0.0
+s34,GSM3416114,LCrep4,control,control,low,HLE cells,0.0
+s43,GSM3416115,LCrep5,control,control,low,HLE cells,0.0
+s1_,GSM3416116,LD1rep1,X-ray radiation,0.01 Gy,low,HLE cells,0.01
+s10,GSM3416117,LD1rep2,X-ray radiation,0.01 Gy,low,HLE cells,0.01
+s19,GSM3416118,LD1rep3,X-ray radiation,0.01 Gy,low,HLE cells,0.01
+s28,GSM3416119,LD1rep4,X-ray radiation,0.01 Gy,low,HLE cells,0.01
+s37,GSM3416120,LD1rep5,X-ray radiation,0.01 Gy,low,HLE cells,0.01
+s2_,GSM3416121,LD2rep1,X-ray radiation,0.05 Gy,low,HLE cells,0.05
+s11,GSM3416122,LD2rep2,X-ray radiation,0.05 Gy,low,HLE cells,0.05
+s20,GSM3416123,LD2rep3,X-ray radiation,0.05 Gy,low,HLE cells,0.05
+s29,GSM3416124,LD2rep4,X-ray radiation,0.05 Gy,low,HLE cells,0.05
+s38,GSM3416125,LD2rep5,X-ray radiation,0.05 Gy,low,HLE cells,0.05
+s3_,GSM3416126,LD3rep1,X-ray radiation,0.25 Gy,low,HLE cells,0.25
+s12,GSM3416127,LD3rep2,X-ray radiation,0.25 Gy,low,HLE cells,0.25
+s21,GSM3416128,LD3rep3,X-ray radiation,0.25 Gy,low,HLE cells,0.25
+s30,GSM3416129,LD3rep4,X-ray radiation,0.25 Gy,low,HLE cells,0.25
+s39,GSM3416130,LD3rep5,X-ray radiation,0.25 Gy,low,HLE cells,0.25
+s4_,GSM3416131,LD4rep1,X-ray radiation,0.5 Gy,low,HLE cells,0.5
+s13,GSM3416132,LD4rep2,X-ray radiation,0.5 Gy,low,HLE cells,0.5
+s22,GSM3416133,LD4rep3,X-ray radiation,0.5 Gy,low,HLE cells,0.5
+s31,GSM3416134,LD4rep4,X-ray radiation,0.5 Gy,low,HLE cells,0.5
+s40,GSM3416135,LD4rep5,X-ray radiation,0.5 Gy,low,HLE cells,0.5
+s5_,GSM3416136,LD5rep1,X-ray radiation,2 Gy,low,HLE cells,2.0
+s14,GSM3416137,LD5rep2,X-ray radiation,2 Gy,low,HLE cells,2.0
+s23,GSM3416138,LD5rep3,X-ray radiation,2 Gy,low,HLE cells,2.0
+s32,GSM3416139,LD5rep4,X-ray radiation,2 Gy,low,HLE cells,2.0
+s41,GSM3416140,LD5rep5,X-ray radiation,2 Gy,low,HLE cells,2.0
+s6_,GSM3416141,LD6rep1,X-ray radiation,5 Gy,low,HLE cells,5.0
+s15,GSM3416142,LD6rep2,X-ray radiation,5 Gy,low,HLE cells,5.0
+s24,GSM3416143,LD6rep3,X-ray radiation,5 Gy,low,HLE cells,5.0
+s33,GSM3416144,LD6rep4,X-ray radiation,5 Gy,low,HLE cells,5.0
+s42,GSM3416145,LD6rep5,X-ray radiation,5 Gy,low,HLE cells,5.0

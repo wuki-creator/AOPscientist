@@ -1,0 +1,186 @@
+{
+  "aop_478": {
+    "paths": 10,
+    "intermediate_events": 8,
+    "adjacent_relationships": 15,
+    "proxy_events": 2,
+    "longest_proxy_run": 1,
+    "adjacent_relationships_established_by_rna": 0
+  },
+  "retrieval": {
+    "whole_question": {
+      "anchor_hits": [
+        {
+          "pmid": "28746371",
+          "evidence": "cell function",
+          "rank": 2
+        },
+        {
+          "pmid": "30395761",
+          "evidence": "training study",
+          "rank": 9
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "pmid": "4896381",
+          "title": "[Ionizing radiation cataract].",
+          "query": "input"
+        },
+        {
+          "rank": 2,
+          "pmid": "28746371",
+          "title": "Ionizing radiation response of primary normal human lens epithelial cells.",
+          "query": "input"
+        },
+        {
+          "rank": 3,
+          "pmid": "33984857",
+          "title": "Lens Epithelial Cell Proliferation in Response to Ionizing Radiation.",
+          "query": "input"
+        },
+        {
+          "rank": 4,
+          "pmid": "13215755",
+          "title": "Ionizing radiation cataracts.",
+          "query": "input"
+        },
+        {
+          "rank": 5,
+          "pmid": "10872925",
+          "title": "Ultraviolet radiation and cataract.",
+          "query": "input"
+        },
+        {
+          "rank": 6,
+          "pmid": "38802452",
+          "title": "The impact of dose rate on responses of human lens epithelial cells to ionizing irradiation.",
+          "query": "input"
+        },
+        {
+          "rank": 7,
+          "pmid": "29235993",
+          "title": "Raman micro-spectroscopy analysis of human lens epithelial cells exposed to a low-dose-range of ionizing radiation.",
+          "query": "input"
+        },
+        {
+          "rank": 8,
+          "pmid": "18234258",
+          "title": "Phototoxicity and cytotoxicity of fullerol in human lens epithelial cells.",
+          "query": "input"
+        },
+        {
+          "rank": 9,
+          "pmid": "30395761",
+          "title": "The use of in vitro transcriptional data to identify thresholds of effects in a human lens epithelial cell-line exposed to ionizing radiation.",
+          "query": "input"
+        },
+        {
+          "rank": 10,
+          "pmid": "35592532",
+          "title": "Ferulic Acid Protects Human Lens Epithelial Cells against Ionizing Radiation-Induced Oxidative Damage by Activating Nrf2/HO-1 Signal Pathway.",
+          "query": "input"
+        }
+      ]
+    },
+    "decomposition": {
+      "anchor_hits": [
+        {
+          "pmid": "28746371",
+          "evidence": "cell function",
+          "rank": 1
+        },
+        {
+          "pmid": "22875798",
+          "evidence": "clinical outcome",
+          "rank": 4
+        }
+      ],
+      "top_10": [
+        {
+          "rank": 1,
+          "pmid": "28746371",
+          "title": "Ionizing radiation response of primary normal human lens epithelial cells.",
+          "query": "cellular"
+        },
+        {
+          "rank": 2,
+          "pmid": "23319254",
+          "title": "[Radiation dose and cataract surgery incidence in survivors of the atomic bomb].",
+          "query": "clinical"
+        },
+        {
+          "rank": 3,
+          "pmid": "4896381",
+          "title": "[Ionizing radiation cataract].",
+          "query": "cellular"
+        },
+        {
+          "rank": 4,
+          "pmid": "22875798",
+          "title": "Radiation dose and cataract surgery incidence in atomic bomb survivors, 1986-2005.",
+          "query": "clinical"
+        },
+        {
+          "rank": 5,
+          "pmid": "13215755",
+          "title": "Ionizing radiation cataracts.",
+          "query": "cellular"
+        },
+        {
+          "rank": 6,
+          "pmid": "23908569",
+          "title": "Risk potentiality of frontline radiotherapy associated cataract in primary ocular adnexal mucosa-associated lymphoid tissue lymphoma.",
+          "query": "clinical"
+        },
+        {
+          "rank": 7,
+          "pmid": "38802452",
+          "title": "The impact of dose rate on responses of human lens epithelial cells to ionizing irradiation.",
+          "query": "cellular"
+        },
+        {
+          "rank": 8,
+          "pmid": "27919335",
+          "title": "Cataractogenesis following high-LET radiation exposure.",
+          "query": "clinical"
+        },
+        {
+          "rank": 9,
+          "pmid": "29235993",
+          "title": "Raman micro-spectroscopy analysis of human lens epithelial cells exposed to a low-dose-range of ionizing radiation.",
+          "query": "cellular"
+        },
+        {
+          "rank": 10,
+          "pmid": "31792080",
+          "title": "Occupational radiation exposure and excess additive risk of cataract incidence in a cohort of US radiologic technologists.",
+          "query": "clinical"
+        }
+      ]
+    }
+  },
+  "prior_k562": {
+    "two_stage": {
+      "independent_targets": 367,
+      "delta_pcc": {
+        "nested": 0.32012615006806205,
+        "static": 0.2615384562043718,
+        "ridge": 0.3155029199554723,
+        "inner": 0.3225877477146759,
+        "random": 0.31773231062891855
+      }
+    },
+    "three_round": {
+      "independent_targets": 367,
+      "delta_pcc": {
+        "directed": 0.3245343832132846,
+        "static": 0.2615384562043718,
+        "ridge": 0.3155029199554723,
+        "round1": 0.3214687557895749,
+        "random": 0.31402111963275486
+      }
+    }
+  }
+}
