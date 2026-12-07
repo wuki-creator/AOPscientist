@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magaop-cell"
+version = "2.0.0"
+description = "MagAOP-Cell: Zero-Leakage AOP-Ising Cascade Fields, Signed Magnetic-Dipole Physics, Spectral Multi-Kernel RKHS, and Formally Certified RSI for Single-Cell Virtual Cells"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.23",
+    "scipy>=1.10",
+    "scikit-learn>=1.2",
+    "torch>=2.0",
+]
+
+[project.optional-dependencies]
+data = ["h5py>=3.8"]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["magaop_cell*"]

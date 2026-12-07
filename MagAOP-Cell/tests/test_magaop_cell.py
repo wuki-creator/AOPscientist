@@ -1,0 +1,139 @@
+"""Unit and integration tests for MagAOP-Cell v2 (CPU-only, zero external data required)."""
+from __future__ import annotations
+
+import numpy as np
+import torch
+try:
+    import pytest
+except ImportError:
+    pytest = None
+
+from magaop_cell import (
+    ExactGivensLarmor,
+    MagAOPCell,
+    build_aop_ising_v2_field,
+    build_control_aop_basis,
+    certify_outer_gate,
+    compute_pds,
+    fit_connected_aop_propagator,
+    fit_meta_rsi_smooth,
+    make_psd_kernels,
+    make_sealed_split,
+    per_target_metrics,
+    solve_ising_resolvent,
+    spectral_rkhs_exact_loo,
+)
+
+
+def test_exact_givens_larmor_norm_conservation():
+    """Theorem 9c: Exact 2D Givens Larmor rotation preserves Euclidean norm to machine precision."""
+    torch.manual_seed(0)
+    layer = ExactGivensLarmor(48)
+    with torch.no_grad():
+        layer.theta.uniform_(-2.5, 2.5)
+    m = torch.randn(32, 48)
+    m_rot = layer(m)
+    err = (m_rot.norm(dim=-1) - m.norm(dim=-1)).abs().max().item()
+    assert err < 1e-5
+
+
+def _run_backbone_check(backbone: str):
+    """Unified MagAOPCell forward() supports all 4 backbones and arbitrary gene counts."""
+    torch.manual_seed(1)
+    n_genes = 64
+    B, N_k = 12, 24
+    field_dims = {"ctrl": 16, "coexp": 20, "aop": 12}
+    model = MagAOPCell(n_genes=n_genes, field_dims=field_dims, backbone=backbone, dipole_dim=32)
+    x_q = {k: torch.randn(B, d) for k, d in field_dims.items()}
+    x_k = {k: torch.randn(N_k, d) for k, d in field_dims.items()}
+    Yc_k = torch.randn(N_k, n_genes)
+
+    delta, P_stack, lv, gamma = model(x_q, x_k, Yc_k, mask_self=False)
+    assert delta.shape == (B, n_genes)
+    assert P_stack.shape == (len(field_dims), B, n_genes)
+    assert lv.shape == (B, n_genes)
+    assert gamma.shape == (len(field_dims),)
+    assert abs(float(gamma.sum().item()) - 1.0) < 1e-5
+    assert torch.isfinite(delta).all()
+
+
+def test_all_four_backbones_forward_and_dynamic_genes():
+    for bb in ("vae", "gnn", "transformer", "flow_ode"):
+        _run_backbone_check(bb)
+
+
+def test_aop_ising_spectral_radius_and_resolvent():
+    """Theorem 8: Connected J_AOP satisfies rho(J) < 1 and resolvent solves stably."""
+    rng = np.random.default_rng(7)
+    G = 40
+    syms = [f"RPL{i}" for i in range(6)] + [f"G{i}" for i in range(G - 6)]
+    ctrl_corr = np.corrcoef(rng.normal(size=(G, 80)))
+    M, names, n_named = build_control_aop_basis(syms, ctrl_corr, n_modules=8, seed=7)
+    assert M.shape[0] == G
+    assert n_named >= 1
+    # Verify strictly non-overlapping modules (each gene in at most 1 module)
+    assert np.all((M > 0).sum(axis=1) <= 1)
+
+    y_tr = rng.normal(size=(60, G)).astype(np.float32)
+    J = fit_connected_aop_propagator(y_tr @ M, ridge=0.35, max_rho=0.85)
+    rho = float(np.max(np.abs(np.linalg.eigvals(J))))
+    assert rho <= 0.85 + 1e-4
+    assert np.allclose(np.diag(J), 0.0)
+
+    h = rng.normal(size=(10, M.shape[1])).astype(np.float32)
+    m_eq = solve_ising_resolvent(h, J, chi=0.5)
+    assert m_eq.shape == h.shape
+    raised = False
+    try:
+        solve_ising_resolvent(h, np.eye(M.shape[1]) * 2.0, chi=0.6)
+    except ValueError:
+        raised = True
+    assert raised
+
+
+def test_spectral_rkhs_exact_loo_and_zero_shift_gp_var():
+    """Exact-LOO Spectral RKHS produces finite predictions and GP variance in [0, 1]."""
+    rng = np.random.default_rng(3)
+    N, D, G = 60, 16, 24
+    X = rng.normal(size=(N, D)).astype(np.float32)
+    tr = np.arange(45)
+    Z_tr = rng.normal(size=(len(tr), G)).astype(np.float64)
+    Ka, Kt = make_psd_kernels(X, tr)["poly3"]
+    za, zl, gva, gvl, lams = spectral_rkhs_exact_loo(Ka, Kt, Z_tr, device="cpu")
+    assert za.shape == (N, G) and zl.shape == (len(tr), G)
+    assert np.all((gva >= -1e-5) & (gva <= 1.0 + 1e-5))
+    assert np.all((gvl >= -1e-5) & (gvl <= 1.0 + 1e-5))
+    assert len(lams) >= 1
+
+
+def test_theorem3_outer_gate_guards_and_calibration():
+    """Theorem 3 Outer Gate rejects null/degenerate inputs and promotes genuine gains."""
+    assert not certify_outer_gate(np.array([0.2]), np.array([0.5]))["promoted"]
+    rng = np.random.default_rng(11)
+    base = rng.normal(0.3, 0.05, size=100)
+    assert not certify_outer_gate(base, base + rng.normal(0.0, 0.001, size=100))["promoted"]
+    assert certify_outer_gate(base, base + 0.04)["promoted"]
+
+
+def test_smooth_meta_rsi_and_metrics_edge_cases():
+    """Smooth Meta-RSI returns simplex weights and metrics handle cis masking cleanly."""
+    rng = np.random.default_rng(5)
+    P_in = rng.normal(size=(3, 18, 20)).astype(np.float32)
+    D_in = rng.normal(size=(18, 20)).astype(np.float32)
+    y_in = (0.6 * P_in[0] + 0.4 * P_in[1] + 0.1 * D_in).astype(np.float32)
+    g, d = fit_meta_rsi_smooth(P_in, D_in, y_in, steps=40)
+    assert abs(float(g.sum()) - 1.0) < 1e-5 and 0.0 <= d <= 0.35
+
+    m = per_target_metrics(y_in, y_in, cis=np.arange(18))
+    assert np.allclose(m[:, 0], 1.0, atol=1e-5)
+    assert np.all(compute_pds(y_in, y_in, cis=np.arange(18)) > 0.99)
+
+
+if __name__ == "__main__":
+    test_exact_givens_larmor_norm_conservation()
+    test_all_four_backbones_forward_and_dynamic_genes()
+    test_aop_ising_spectral_radius_and_resolvent()
+    test_spectral_rkhs_exact_loo_and_zero_shift_gp_var()
+    test_theorem3_outer_gate_guards_and_calibration()
+    test_smooth_meta_rsi_and_metrics_edge_cases()
+    print("ALL 6 MAGAOP-CELL UNIT TEST SUITES PASSED!")

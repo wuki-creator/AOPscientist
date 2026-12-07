@@ -1,0 +1,1412 @@
+{
+  "experiment": "exp11_biological_tasks_and_novel_mechanisms",
+  "n_sealed_unseen_genes": 367,
+  "mean_field_susceptibilities": {
+    "ctrl": 0.3462,
+    "coexp": 0.2253,
+    "go": 0.1693,
+    "aop": 0.2593
+  },
+  "task1_virtual_crispr_screens": {
+    "Ribosome_Collapse": {
+      "label": "Ribosome Biogenesis Collapse (KE1 \u2193)",
+      "n_positives": 37,
+      "top_true_hits": [
+        "MED7",
+        "MED1",
+        "MED6",
+        "POLR2H",
+        "MED29",
+        "CDC73",
+        "EIF2S1",
+        "FAM136A"
+      ],
+      "models": {
+        "Mean_Baseline": {
+          "auroc": 0.5,
+          "auprc": 0.1014,
+          "prec20": 0.1202,
+          "fold_enrich20": 1.19,
+          "spearman": NaN
+        },
+        "Ridge_32d": {
+          "auroc": 0.531,
+          "auprc": 0.102,
+          "prec20": 0.0,
+          "fold_enrich20": 0.0,
+          "spearman": 0.1616
+        },
+        "Orig_PerturbVAE": {
+          "auroc": 0.5387,
+          "auprc": 0.1252,
+          "prec20": 0.12,
+          "fold_enrich20": 1.19,
+          "spearman": 0.1213
+        },
+        "MagAOP_E2E": {
+          "auroc": 0.6417,
+          "auprc": 0.1574,
+          "prec20": 0.12,
+          "fold_enrich20": 1.19,
+          "spearman": 0.3033
+        },
+        "MagAOP_Cell": {
+          "auroc": 0.6399,
+          "auprc": 0.1618,
+          "prec20": 0.18,
+          "fold_enrich20": 1.79,
+          "spearman": 0.3
+        }
+      }
+    },
+    "Mito_OXPHOS_Collapse": {
+      "label": "Mitochondrial OXPHOS Failure (KE2 \u2193)",
+      "n_positives": 37,
+      "top_true_hits": [
+        "EIF2S1",
+        "SARS",
+        "TIMM23B",
+        "CDC73",
+        "HSPE1",
+        "SNRPD1",
+        "BCR",
+        "GBF1"
+      ],
+      "models": {
+        "Mean_Baseline": {
+          "auroc": 0.5,
+          "auprc": 0.1008,
+          "prec20": 0.1205,
+          "fold_enrich20": 1.2,
+          "spearman": NaN
+        },
+        "Ridge_32d": {
+          "auroc": 0.605,
+          "auprc": 0.1338,
+          "prec20": 0.09,
+          "fold_enrich20": 0.89,
+          "spearman": 0.2293
+        },
+        "Orig_PerturbVAE": {
+          "auroc": 0.5642,
+          "auprc": 0.1235,
+          "prec20": 0.12,
+          "fold_enrich20": 1.19,
+          "spearman": 0.1049
+        },
+        "MagAOP_E2E": {
+          "auroc": 0.6048,
+          "auprc": 0.1693,
+          "prec20": 0.24,
+          "fold_enrich20": 2.38,
+          "spearman": 0.1694
+        },
+        "MagAOP_Cell": {
+          "auroc": 0.6039,
+          "auprc": 0.1994,
+          "prec20": 0.28,
+          "fold_enrich20": 2.78,
+          "spearman": 0.1871
+        }
+      }
+    },
+    "UPR_ISR_Stress_Induction": {
+      "label": "UPR / Integrated Stress Activation (KE3 \u2191)",
+      "n_positives": 37,
+      "top_true_hits": [
+        "PSMC4",
+        "PSMD7",
+        "TBCD",
+        "PPA1",
+        "USP5",
+        "WDR5",
+        "ANAPC11",
+        "CCT5"
+      ],
+      "models": {
+        "Mean_Baseline": {
+          "auroc": 0.4954,
+          "auprc": 0.1,
+          "prec20": 0.01,
+          "fold_enrich20": 0.1,
+          "spearman": NaN
+        },
+        "Ridge_32d": {
+          "auroc": 0.4869,
+          "auprc": 0.1024,
+          "prec20": 0.06,
+          "fold_enrich20": 0.6,
+          "spearman": 0.0122
+        },
+        "Orig_PerturbVAE": {
+          "auroc": 0.544,
+          "auprc": 0.1286,
+          "prec20": 0.1,
+          "fold_enrich20": 0.99,
+          "spearman": 0.0152
+        },
+        "MagAOP_E2E": {
+          "auroc": 0.5674,
+          "auprc": 0.1521,
+          "prec20": 0.13,
+          "fold_enrich20": 1.29,
+          "spearman": 0.1471
+        },
+        "MagAOP_Cell": {
+          "auroc": 0.5721,
+          "auprc": 0.1482,
+          "prec20": 0.1,
+          "fold_enrich20": 0.99,
+          "spearman": 0.1586
+        }
+      }
+    },
+    "E2F_CellCycle_Arrest": {
+      "label": "E2F / G2M Cell-Cycle Arrest (KE4 \u2193)",
+      "n_positives": 37,
+      "top_true_hits": [
+        "EIF2S1",
+        "SNRPD1",
+        "SARS",
+        "TIMM23B",
+        "SEC61G",
+        "EIF3B",
+        "RPS8",
+        "MED7"
+      ],
+      "models": {
+        "Mean_Baseline": {
+          "auroc": 0.4984,
+          "auprc": 0.1005,
+          "prec20": 0.0803,
+          "fold_enrich20": 0.8,
+          "spearman": NaN
+        },
+        "Ridge_32d": {
+          "auroc": 0.5121,
+          "auprc": 0.1088,
+          "prec20": 0.09,
+          "fold_enrich20": 0.89,
+          "spearman": 0.2106
+        },
+        "Orig_PerturbVAE": {
+          "auroc": 0.5003,
+          "auprc": 0.1088,
+          "prec20": 0.09,
+          "fold_enrich20": 0.89,
+          "spearman": 0.0477
+        },
+        "MagAOP_E2E": {
+          "auroc": 0.578,
+          "auprc": 0.1251,
+          "prec20": 0.09,
+          "fold_enrich20": 0.89,
+          "spearman": 0.2202
+        },
+        "MagAOP_Cell": {
+          "auroc": 0.5462,
+          "auprc": 0.1257,
+          "prec20": 0.13,
+          "fold_enrich20": 1.29,
+          "spearman": 0.2325
+        }
+      }
+    },
+    "Erythroid_Globin_Diff": {
+      "label": "Erythroid / Globin Differentiation (KE5 \u2191)",
+      "n_positives": 37,
+      "top_true_hits": [
+        "EP400",
+        "BCR",
+        "CASP8AP2",
+        "POLD1",
+        "MCM10",
+        "IMPDH2",
+        "SRSF3",
+        "RAD51"
+      ],
+      "models": {
+        "Mean_Baseline": {
+          "auroc": 0.5006,
+          "auprc": 0.1015,
+          "prec20": 0.1002,
+          "fold_enrich20": 0.99,
+          "spearman": NaN
+        },
+        "Ridge_32d": {
+          "auroc": 0.7278,
+          "auprc": 0.3374,
+          "prec20": 0.46,
+          "fold_enrich20": 4.56,
+          "spearman": 0.2102
+        },
+        "Orig_PerturbVAE": {
+          "auroc": 0.6376,
+          "auprc": 0.1893,
+          "prec20": 0.22,
+          "fold_enrich20": 2.18,
+          "spearman": 0.1207
+        },
+        "MagAOP_E2E": {
+          "auroc": 0.7529,
+          "auprc": 0.4096,
+          "prec20": 0.52,
+          "fold_enrich20": 5.16,
+          "spearman": 0.2791
+        },
+        "MagAOP_Cell": {
+          "auroc": 0.7458,
+          "auprc": 0.4191,
+          "prec20": 0.53,
+          "fold_enrich20": 5.26,
+          "spearman": 0.2853
+        }
+      }
+    },
+    "Proteasome_Stress": {
+      "label": "Proteasome / Ubiquitin Induction (KE6 \u2191)",
+      "n_positives": 37,
+      "top_true_hits": [
+        "PSMC4",
+        "PSMD7",
+        "RPS13",
+        "RPS18",
+        "RPL36",
+        "RPS11",
+        "RPS23",
+        "VPS28"
+      ],
+      "models": {
+        "Mean_Baseline": {
+          "auroc": 0.5057,
+          "auprc": 0.1022,
+          "prec20": 0.02,
+          "fold_enrich20": 0.2,
+          "spearman": 0.0308
+        },
+        "Ridge_32d": {
+          "auroc": 0.7644,
+          "auprc": 0.5407,
+          "prec20": 0.77,
+          "fold_enrich20": 7.64,
+          "spearman": 0.0878
+        },
+        "Orig_PerturbVAE": {
+          "auroc": 0.6368,
+          "auprc": 0.1824,
+          "prec20": 0.22,
+          "fold_enrich20": 2.18,
+          "spearman": 0.0636
+        },
+        "MagAOP_E2E": {
+          "auroc": 0.8412,
+          "auprc": 0.6263,
+          "prec20": 0.84,
+          "fold_enrich20": 8.33,
+          "spearman": 0.3068
+        },
+        "MagAOP_Cell": {
+          "auroc": 0.8591,
+          "auprc": 0.6487,
+          "prec20": 0.88,
+          "fold_enrich20": 8.73,
+          "spearman": 0.2973
+        }
+      }
+    }
+  },
+  "task1_macro_summary": {
+    "Mean_Baseline": {
+      "mean_auroc": 0.5,
+      "mean_auprc": 0.1011,
+      "mean_prec20": 0.0752,
+      "mean_fold20": 0.75,
+      "mean_spearman": NaN
+    },
+    "Ridge_32d": {
+      "mean_auroc": 0.6045,
+      "mean_auprc": 0.2208,
+      "mean_prec20": 0.245,
+      "mean_fold20": 2.43,
+      "mean_spearman": 0.152
+    },
+    "Orig_PerturbVAE": {
+      "mean_auroc": 0.5703,
+      "mean_auprc": 0.143,
+      "mean_prec20": 0.145,
+      "mean_fold20": 1.44,
+      "mean_spearman": 0.0789
+    },
+    "MagAOP_E2E": {
+      "mean_auroc": 0.6643,
+      "mean_auprc": 0.2733,
+      "mean_prec20": 0.3233,
+      "mean_fold20": 3.21,
+      "mean_spearman": 0.2377
+    },
+    "MagAOP_Cell": {
+      "mean_auroc": 0.6612,
+      "mean_auprc": 0.2838,
+      "mean_prec20": 0.35,
+      "mean_fold20": 3.47,
+      "mean_spearman": 0.2435
+    }
+  },
+  "task2_downstream_analysis": {
+    "n_annotated_unseen_genes": 161,
+    "complex_counts": {
+      "Proteasome_Ubiquitin": 16,
+      "Spliceosome_RNAProc": 36,
+      "Translation_Init_tRNA": 7,
+      "Ribosome_Biogenesis": 33,
+      "CellCycle_Replication": 17,
+      "Transcription_PolII_Med": 22,
+      "NuclearTransport_Exosome": 5,
+      "Mitochondria_OXPHOS": 25
+    },
+    "Ground_Truth_K562": {
+      "complex_auroc": 0.7518,
+      "knn10_purity": 0.5267
+    },
+    "models": {
+      "Mean_Baseline": {
+        "complex_auroc": 0.5,
+        "knn10_purity": 0.1549,
+        "de_top25_up_auroc": 0.681,
+        "de_top25_down_auroc": 0.6615,
+        "pathway_rank_spearman": 0.2687
+      },
+      "Ridge_32d": {
+        "complex_auroc": 0.694,
+        "knn10_purity": 0.3565,
+        "de_top25_up_auroc": 0.701,
+        "de_top25_down_auroc": 0.672,
+        "pathway_rank_spearman": 0.2927
+      },
+      "Orig_PerturbVAE": {
+        "complex_auroc": 0.5765,
+        "knn10_purity": 0.2965,
+        "de_top25_up_auroc": 0.642,
+        "de_top25_down_auroc": 0.6287,
+        "pathway_rank_spearman": 0.2024
+      },
+      "MagAOP_E2E": {
+        "complex_auroc": 0.7035,
+        "knn10_purity": 0.3802,
+        "de_top25_up_auroc": 0.6988,
+        "de_top25_down_auroc": 0.6724,
+        "pathway_rank_spearman": 0.3023
+      },
+      "MagAOP_Cell": {
+        "complex_auroc": 0.7115,
+        "knn10_purity": 0.3807,
+        "de_top25_up_auroc": 0.7125,
+        "de_top25_down_auroc": 0.682,
+        "pathway_rank_spearman": 0.3121
+      }
+    }
+  },
+  "task3_magnetic_pole_validation": {
+    "global_spearman": 0.2248,
+    "bins": {
+      "strong_repulsive_lt_m030": {
+        "n_pairs": 82,
+        "mean_true_cos": -0.1325,
+        "frac_true_negative": 0.8902,
+        "frac_true_positive": 0.1098
+      },
+      "moderate_repulsive_m030_m010": {
+        "n_pairs": 1348,
+        "mean_true_cos": -0.0614,
+        "frac_true_negative": 0.7144,
+        "frac_true_positive": 0.2856
+      },
+      "neutral_m010_p020": {
+        "n_pairs": 5945,
+        "mean_true_cos": -0.0127,
+        "frac_true_negative": 0.5887,
+        "frac_true_positive": 0.4113
+      },
+      "moderate_attractive_p020_p050": {
+        "n_pairs": 6727,
+        "mean_true_cos": 0.022,
+        "frac_true_negative": 0.4898,
+        "frac_true_positive": 0.5102
+      },
+      "strong_attractive_gt_p050": {
+        "n_pairs": 2551,
+        "mean_true_cos": 0.1265,
+        "frac_true_negative": 0.3802,
+        "frac_true_positive": 0.6198
+      }
+    }
+  },
+  "task3_antagonistic_switches": [
+    {
+      "gene_A": "TOR2A",
+      "complex_A": "Other",
+      "gene_B": "PAM16",
+      "complex_B": "Other",
+      "pred_dipole_dot": -0.4288,
+      "true_transcriptome_cos": -0.2892,
+      "pred_transcriptome_cos": -0.5814,
+      "primary_opposing_KE": "KE4_E2F_CellCycle",
+      "KE_A_true": 0.032,
+      "KE_B_true": -1.302
+    },
+    {
+      "gene_A": "NOP16",
+      "complex_A": "Ribosome_Biogenesis",
+      "gene_B": "CHAF1B",
+      "complex_B": "Other",
+      "pred_dipole_dot": -0.3579,
+      "true_transcriptome_cos": -0.2594,
+      "pred_transcriptome_cos": -0.4865,
+      "primary_opposing_KE": "KE5_Erythroid_Globin",
+      "KE_A_true": 0.095,
+      "KE_B_true": 0.962
+    },
+    {
+      "gene_A": "IMP4",
+      "complex_A": "Ribosome_Biogenesis",
+      "gene_B": "GINS3",
+      "complex_B": "CellCycle_Replication",
+      "pred_dipole_dot": -0.3491,
+      "true_transcriptome_cos": -0.2611,
+      "pred_transcriptome_cos": -0.4769,
+      "primary_opposing_KE": "KE5_Erythroid_Globin",
+      "KE_A_true": 0.013,
+      "KE_B_true": 0.798
+    },
+    {
+      "gene_A": "DBF4",
+      "complex_A": "Other",
+      "gene_B": "RPL24",
+      "complex_B": "Ribosome_Biogenesis",
+      "pred_dipole_dot": -0.3257,
+      "true_transcriptome_cos": -0.2772,
+      "pred_transcriptome_cos": -0.2674,
+      "primary_opposing_KE": "KE4_E2F_CellCycle",
+      "KE_A_true": 0.407,
+      "KE_B_true": -0.725
+    },
+    {
+      "gene_A": "DDX18",
+      "complex_A": "Spliceosome_RNAProc",
+      "gene_B": "POLD1",
+      "complex_B": "CellCycle_Replication",
+      "pred_dipole_dot": -0.3203,
+      "true_transcriptome_cos": -0.2921,
+      "pred_transcriptome_cos": -0.6582,
+      "primary_opposing_KE": "KE5_Erythroid_Globin",
+      "KE_A_true": -0.094,
+      "KE_B_true": 1.648
+    },
+    {
+      "gene_A": "MED14",
+      "complex_A": "Transcription_PolII_Med",
+      "gene_B": "RPS2",
+      "complex_B": "Ribosome_Biogenesis",
+      "pred_dipole_dot": -0.3126,
+      "true_transcriptome_cos": -0.3329,
+      "pred_transcriptome_cos": -0.8977,
+      "primary_opposing_KE": "KE1_Ribosome_Translation",
+      "KE_A_true": -0.624,
+      "KE_B_true": 0.215
+    },
+    {
+      "gene_A": "UBA3",
+      "complex_A": "Proteasome_Ubiquitin",
+      "gene_B": "RPL36",
+      "complex_B": "Ribosome_Biogenesis",
+      "pred_dipole_dot": -0.2918,
+      "true_transcriptome_cos": -0.2784,
+      "pred_transcriptome_cos": -0.8604,
+      "primary_opposing_KE": "KE4_E2F_CellCycle",
+      "KE_A_true": 0.332,
+      "KE_B_true": -0.793
+    }
+  ],
+  "task3_breakthrough_genes": [
+    {
+      "gene": "EIF3B",
+      "complex": "Translation_Init_tRNA",
+      "pcc_magaop": 0.7269,
+      "pcc_ridge": 0.3121,
+      "pcc_pvae": 0.3845,
+      "gain_vs_best_base": 0.3424,
+      "dominant_field": "aop",
+      "per_field_pcc": {
+        "ctrl": 0.6414,
+        "coexp": 0.7462,
+        "go": 0.6648,
+        "aop": 0.7515
+      },
+      "top5_up_true": [
+        "BTG1",
+        "MALAT1",
+        "GAS5",
+        "SNHG1",
+        "SOCS2"
+      ],
+      "top5_up_pred": [
+        "TXNIP",
+        "BTG1",
+        "HBZ",
+        "MALAT1",
+        "SNHG1"
+      ],
+      "top5_down_true": [
+        "HIST1H1C",
+        "HBG2",
+        "GP1BB",
+        "MT-ND6",
+        "APOC1"
+      ],
+      "top5_down_pred": [
+        "HSPA8",
+        "HSPA5",
+        "HSP90B1",
+        "SDF2L1",
+        "CALR"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": -0.067,
+        "KE2_Mito_OXPHOS": -0.433,
+        "KE3_UPR_ISR_Stress": -0.156,
+        "KE4_E2F_CellCycle": -1.526,
+        "KE5_Erythroid_Globin": -0.645,
+        "KE6_Proteasome_Ub": 0.272
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.067,
+        "KE2_Mito_OXPHOS": -0.094,
+        "KE3_UPR_ISR_Stress": -0.099,
+        "KE4_E2F_CellCycle": -0.272,
+        "KE5_Erythroid_Globin": 0.049,
+        "KE6_Proteasome_Ub": -0.038
+      }
+    },
+    {
+      "gene": "PSMC4",
+      "complex": "Proteasome_Ubiquitin",
+      "pcc_magaop": 0.9269,
+      "pcc_ridge": 0.64,
+      "pcc_pvae": 0.5529,
+      "gain_vs_best_base": 0.2869,
+      "dominant_field": "coexp",
+      "per_field_pcc": {
+        "ctrl": 0.9075,
+        "coexp": 0.9354,
+        "go": 0.9253,
+        "aop": 0.8587
+      },
+      "top5_up_true": [
+        "UBC",
+        "SQSTM1",
+        "ANXA2",
+        "MALAT1",
+        "VIM"
+      ],
+      "top5_up_pred": [
+        "MALAT1",
+        "ANXA2",
+        "SQSTM1",
+        "UBC",
+        "SH3BGRL3"
+      ],
+      "top5_down_true": [
+        "GP1BB",
+        "SRM",
+        "CKB",
+        "HBZ",
+        "DANCR"
+      ],
+      "top5_down_pred": [
+        "GP1BB",
+        "DANCR",
+        "CKB",
+        "GAL",
+        "SRM"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": -0.717,
+        "KE2_Mito_OXPHOS": -0.365,
+        "KE3_UPR_ISR_Stress": 0.427,
+        "KE4_E2F_CellCycle": -0.924,
+        "KE5_Erythroid_Globin": -0.539,
+        "KE6_Proteasome_Ub": 0.657
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.263,
+        "KE2_Mito_OXPHOS": -0.105,
+        "KE3_UPR_ISR_Stress": 0.029,
+        "KE4_E2F_CellCycle": -0.366,
+        "KE5_Erythroid_Globin": -0.009,
+        "KE6_Proteasome_Ub": 0.143
+      }
+    },
+    {
+      "gene": "RPL7L1",
+      "complex": "Ribosome_Biogenesis",
+      "pcc_magaop": 0.6833,
+      "pcc_ridge": 0.4005,
+      "pcc_pvae": 0.3171,
+      "gain_vs_best_base": 0.2828,
+      "dominant_field": "coexp",
+      "per_field_pcc": {
+        "ctrl": 0.5894,
+        "coexp": 0.6942,
+        "go": 0.6857,
+        "aop": 0.6811
+      },
+      "top5_up_true": [
+        "MALAT1",
+        "TXNIP",
+        "BTG1",
+        "GAS5",
+        "SNHG1"
+      ],
+      "top5_up_pred": [
+        "TXNIP",
+        "MALAT1",
+        "BTG1",
+        "GAS5",
+        "SNHG1"
+      ],
+      "top5_down_true": [
+        "MT-ND4L",
+        "GP1BB",
+        "HSPA5",
+        "MT-ND6",
+        "HIST1H1C"
+      ],
+      "top5_down_pred": [
+        "HSPA8",
+        "CALR",
+        "HSP90B1",
+        "HBG2",
+        "HIST1H1C"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": 0.034,
+        "KE2_Mito_OXPHOS": -0.237,
+        "KE3_UPR_ISR_Stress": -0.026,
+        "KE4_E2F_CellCycle": -0.103,
+        "KE5_Erythroid_Globin": 0.044,
+        "KE6_Proteasome_Ub": 0.052
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.063,
+        "KE2_Mito_OXPHOS": -0.115,
+        "KE3_UPR_ISR_Stress": -0.111,
+        "KE4_E2F_CellCycle": -0.318,
+        "KE5_Erythroid_Globin": -0.014,
+        "KE6_Proteasome_Ub": -0.031
+      }
+    },
+    {
+      "gene": "DDX52",
+      "complex": "Spliceosome_RNAProc",
+      "pcc_magaop": 0.6782,
+      "pcc_ridge": 0.4083,
+      "pcc_pvae": 0.3505,
+      "gain_vs_best_base": 0.2699,
+      "dominant_field": "coexp",
+      "per_field_pcc": {
+        "ctrl": 0.6929,
+        "coexp": 0.7881,
+        "go": 0.2618,
+        "aop": 0.6509
+      },
+      "top5_up_true": [
+        "LINC01578",
+        "AC139493.2",
+        "MALAT1",
+        "BTG1",
+        "LYAR"
+      ],
+      "top5_up_pred": [
+        "TXNIP",
+        "MALAT1",
+        "BTG1",
+        "GAS5",
+        "MDK"
+      ],
+      "top5_down_true": [
+        "EIF4B",
+        "HSPA5",
+        "EIF3L",
+        "ACTG1",
+        "SDF2L1"
+      ],
+      "top5_down_pred": [
+        "HBG2",
+        "HSPA8",
+        "HIST1H1C",
+        "CALR",
+        "HSP90B1"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": 0.082,
+        "KE2_Mito_OXPHOS": -0.056,
+        "KE3_UPR_ISR_Stress": -0.023,
+        "KE4_E2F_CellCycle": -0.067,
+        "KE5_Erythroid_Globin": 0.057,
+        "KE6_Proteasome_Ub": 0.123
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.079,
+        "KE2_Mito_OXPHOS": -0.121,
+        "KE3_UPR_ISR_Stress": -0.107,
+        "KE4_E2F_CellCycle": -0.344,
+        "KE5_Erythroid_Globin": -0.042,
+        "KE6_Proteasome_Ub": -0.036
+      }
+    },
+    {
+      "gene": "PSMD7",
+      "complex": "Proteasome_Ubiquitin",
+      "pcc_magaop": 0.8993,
+      "pcc_ridge": 0.6347,
+      "pcc_pvae": 0.5949,
+      "gain_vs_best_base": 0.2645,
+      "dominant_field": "go",
+      "per_field_pcc": {
+        "ctrl": 0.8232,
+        "coexp": 0.8895,
+        "go": 0.9283,
+        "aop": 0.875
+      },
+      "top5_up_true": [
+        "VIM",
+        "UBC",
+        "MALAT1",
+        "SQSTM1",
+        "ANXA2"
+      ],
+      "top5_up_pred": [
+        "MALAT1",
+        "SQSTM1",
+        "SH3BGRL3",
+        "UBC",
+        "ANXA2"
+      ],
+      "top5_down_true": [
+        "GP1BB",
+        "HBZ",
+        "HBG2",
+        "CKB",
+        "DANCR"
+      ],
+      "top5_down_pred": [
+        "GP1BB",
+        "DANCR",
+        "CKB",
+        "GAL",
+        "SRM"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": -0.555,
+        "KE2_Mito_OXPHOS": -0.245,
+        "KE3_UPR_ISR_Stress": 0.382,
+        "KE4_E2F_CellCycle": -0.715,
+        "KE5_Erythroid_Globin": -0.534,
+        "KE6_Proteasome_Ub": 0.551
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.251,
+        "KE2_Mito_OXPHOS": -0.111,
+        "KE3_UPR_ISR_Stress": 0.008,
+        "KE4_E2F_CellCycle": -0.38,
+        "KE5_Erythroid_Globin": -0.004,
+        "KE6_Proteasome_Ub": 0.096
+      }
+    },
+    {
+      "gene": "UTP6",
+      "complex": "Ribosome_Biogenesis",
+      "pcc_magaop": 0.6678,
+      "pcc_ridge": 0.4155,
+      "pcc_pvae": 0.3141,
+      "gain_vs_best_base": 0.2522,
+      "dominant_field": "coexp",
+      "per_field_pcc": {
+        "ctrl": 0.5624,
+        "coexp": 0.753,
+        "go": 0.6684,
+        "aop": 0.6299
+      },
+      "top5_up_true": [
+        "TXNIP",
+        "MALAT1",
+        "SEPTIN7",
+        "LINC01578",
+        "AC139493.2"
+      ],
+      "top5_up_pred": [
+        "TXNIP",
+        "MALAT1",
+        "BTG1",
+        "SNHG1",
+        "GAS5"
+      ],
+      "top5_down_true": [
+        "HIST1H1C",
+        "HBG2",
+        "TUBB",
+        "ACTG1",
+        "EIF4B"
+      ],
+      "top5_down_pred": [
+        "HIST1H1C",
+        "HSPA8",
+        "HBG2",
+        "CALR",
+        "MT-ND6"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": 0.186,
+        "KE2_Mito_OXPHOS": -0.26,
+        "KE3_UPR_ISR_Stress": 0.008,
+        "KE4_E2F_CellCycle": -0.222,
+        "KE5_Erythroid_Globin": -0.339,
+        "KE6_Proteasome_Ub": 0.206
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.056,
+        "KE2_Mito_OXPHOS": -0.128,
+        "KE3_UPR_ISR_Stress": -0.109,
+        "KE4_E2F_CellCycle": -0.351,
+        "KE5_Erythroid_Globin": -0.018,
+        "KE6_Proteasome_Ub": -0.017
+      }
+    },
+    {
+      "gene": "DDX56",
+      "complex": "Spliceosome_RNAProc",
+      "pcc_magaop": 0.829,
+      "pcc_ridge": 0.6146,
+      "pcc_pvae": 0.5569,
+      "gain_vs_best_base": 0.2144,
+      "dominant_field": "go",
+      "per_field_pcc": {
+        "ctrl": 0.8108,
+        "coexp": 0.8647,
+        "go": 0.8962,
+        "aop": 0.5502
+      },
+      "top5_up_true": [
+        "GAS5",
+        "TXNIP",
+        "HBZ",
+        "BTG1",
+        "MALAT1"
+      ],
+      "top5_up_pred": [
+        "MALAT1",
+        "BTG1",
+        "GAS5",
+        "MDK",
+        "TXNIP"
+      ],
+      "top5_down_true": [
+        "MT-ND4L",
+        "MT-ND6",
+        "HSPA5",
+        "SDF2L1",
+        "HIST1H1C"
+      ],
+      "top5_down_pred": [
+        "HSPA8",
+        "SDF2L1",
+        "CALR",
+        "HSP90B1",
+        "HSPA5"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": 0.011,
+        "KE2_Mito_OXPHOS": -0.104,
+        "KE3_UPR_ISR_Stress": -0.117,
+        "KE4_E2F_CellCycle": -0.655,
+        "KE5_Erythroid_Globin": 0.289,
+        "KE6_Proteasome_Ub": 0.057
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.082,
+        "KE2_Mito_OXPHOS": -0.08,
+        "KE3_UPR_ISR_Stress": -0.111,
+        "KE4_E2F_CellCycle": -0.25,
+        "KE5_Erythroid_Globin": 0.024,
+        "KE6_Proteasome_Ub": -0.059
+      }
+    },
+    {
+      "gene": "RAD51",
+      "complex": "Other",
+      "pcc_magaop": 0.833,
+      "pcc_ridge": 0.6192,
+      "pcc_pvae": 0.5462,
+      "gain_vs_best_base": 0.2137,
+      "dominant_field": "go",
+      "per_field_pcc": {
+        "ctrl": 0.8286,
+        "coexp": 0.8367,
+        "go": 0.8541,
+        "aop": 0.8079
+      },
+      "top5_up_true": [
+        "HBZ",
+        "HBG2",
+        "HBG1",
+        "BLVRB",
+        "SLC25A37"
+      ],
+      "top5_up_pred": [
+        "HBZ",
+        "HBG2",
+        "BLVRB",
+        "SLC25A37",
+        "APOE"
+      ],
+      "top5_down_true": [
+        "HIST1H4C",
+        "HIST1H1E",
+        "CALM1",
+        "HIST1H1B",
+        "NET1"
+      ],
+      "top5_down_pred": [
+        "HIST1H1E",
+        "HIST1H4C",
+        "HIST1H1D",
+        "ODC1",
+        "SRM"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": -0.059,
+        "KE2_Mito_OXPHOS": -0.016,
+        "KE3_UPR_ISR_Stress": -0.046,
+        "KE4_E2F_CellCycle": 0.101,
+        "KE5_Erythroid_Globin": 1.135,
+        "KE6_Proteasome_Ub": -0.045
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.183,
+        "KE2_Mito_OXPHOS": -0.052,
+        "KE3_UPR_ISR_Stress": -0.109,
+        "KE4_E2F_CellCycle": -0.167,
+        "KE5_Erythroid_Globin": 0.491,
+        "KE6_Proteasome_Ub": -0.076
+      }
+    },
+    {
+      "gene": "GINS3",
+      "complex": "CellCycle_Replication",
+      "pcc_magaop": 0.7876,
+      "pcc_ridge": 0.577,
+      "pcc_pvae": 0.517,
+      "gain_vs_best_base": 0.2106,
+      "dominant_field": "coexp",
+      "per_field_pcc": {
+        "ctrl": 0.7688,
+        "coexp": 0.8252,
+        "go": 0.7904,
+        "aop": 0.7009
+      },
+      "top5_up_true": [
+        "HBZ",
+        "HBG2",
+        "BLVRB",
+        "TOP2A",
+        "MS4A3"
+      ],
+      "top5_up_pred": [
+        "HBZ",
+        "HBG2",
+        "BLVRB",
+        "SLC25A37",
+        "MDK"
+      ],
+      "top5_down_true": [
+        "HIST1H1D",
+        "HIST1H1E",
+        "HIST1H1B",
+        "MRPL12",
+        "CALM1"
+      ],
+      "top5_down_pred": [
+        "HIST1H1E",
+        "HIST1H4C",
+        "ODC1",
+        "HSPA8",
+        "SRM"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": -0.173,
+        "KE2_Mito_OXPHOS": -0.015,
+        "KE3_UPR_ISR_Stress": -0.041,
+        "KE4_E2F_CellCycle": -0.01,
+        "KE5_Erythroid_Globin": 0.798,
+        "KE6_Proteasome_Ub": -0.047
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.15,
+        "KE2_Mito_OXPHOS": -0.042,
+        "KE3_UPR_ISR_Stress": -0.084,
+        "KE4_E2F_CellCycle": -0.151,
+        "KE5_Erythroid_Globin": 0.332,
+        "KE6_Proteasome_Ub": -0.069
+      }
+    },
+    {
+      "gene": "PSMA1",
+      "complex": "Proteasome_Ubiquitin",
+      "pcc_magaop": 0.8473,
+      "pcc_ridge": 0.6367,
+      "pcc_pvae": 0.4923,
+      "gain_vs_best_base": 0.2105,
+      "dominant_field": "coexp",
+      "per_field_pcc": {
+        "ctrl": 0.8242,
+        "coexp": 0.8792,
+        "go": 0.8129,
+        "aop": 0.7527
+      },
+      "top5_up_true": [
+        "MALAT1",
+        "VIM",
+        "SQSTM1",
+        "HSPA1A",
+        "ANXA2"
+      ],
+      "top5_up_pred": [
+        "MALAT1",
+        "ANXA2",
+        "SQSTM1",
+        "UBC",
+        "SH3BGRL3"
+      ],
+      "top5_down_true": [
+        "GP1BB",
+        "DANCR",
+        "CKB",
+        "GYPC",
+        "EIF4G2"
+      ],
+      "top5_down_pred": [
+        "GP1BB",
+        "DANCR",
+        "CKB",
+        "SRM",
+        "GAL"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": -0.374,
+        "KE2_Mito_OXPHOS": -0.165,
+        "KE3_UPR_ISR_Stress": 0.023,
+        "KE4_E2F_CellCycle": -0.269,
+        "KE5_Erythroid_Globin": 0.105,
+        "KE6_Proteasome_Ub": 0.241
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.269,
+        "KE2_Mito_OXPHOS": -0.106,
+        "KE3_UPR_ISR_Stress": 0.03,
+        "KE4_E2F_CellCycle": -0.372,
+        "KE5_Erythroid_Globin": 0.016,
+        "KE6_Proteasome_Ub": 0.144
+      }
+    },
+    {
+      "gene": "POLD1",
+      "complex": "CellCycle_Replication",
+      "pcc_magaop": 0.6738,
+      "pcc_ridge": 0.4358,
+      "pcc_pvae": 0.4708,
+      "gain_vs_best_base": 0.203,
+      "dominant_field": "aop",
+      "per_field_pcc": {
+        "ctrl": 0.627,
+        "coexp": 0.6392,
+        "go": 0.6975,
+        "aop": 0.7097
+      },
+      "top5_up_true": [
+        "HBZ",
+        "HBG2",
+        "BLVRB",
+        "HBG1",
+        "SLC25A37"
+      ],
+      "top5_up_pred": [
+        "HBZ",
+        "BTG1",
+        "SH3BGRL3",
+        "BLVRB",
+        "NEAT1"
+      ],
+      "top5_down_true": [
+        "HIST1H1C",
+        "HIST1H1E",
+        "HIST1H1D",
+        "HIST1H4C",
+        "CKS2"
+      ],
+      "top5_down_pred": [
+        "SRM",
+        "ODC1",
+        "HSPA8",
+        "HIST1H4C",
+        "HIST1H1E"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": -0.345,
+        "KE2_Mito_OXPHOS": 0.021,
+        "KE3_UPR_ISR_Stress": -0.144,
+        "KE4_E2F_CellCycle": -0.491,
+        "KE5_Erythroid_Globin": 1.648,
+        "KE6_Proteasome_Ub": -0.135
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.16,
+        "KE2_Mito_OXPHOS": -0.055,
+        "KE3_UPR_ISR_Stress": -0.078,
+        "KE4_E2F_CellCycle": -0.208,
+        "KE5_Erythroid_Globin": 0.161,
+        "KE6_Proteasome_Ub": -0.074
+      }
+    },
+    {
+      "gene": "CASP8AP2",
+      "complex": "Other",
+      "pcc_magaop": 0.7412,
+      "pcc_ridge": 0.5475,
+      "pcc_pvae": 0.4911,
+      "gain_vs_best_base": 0.1937,
+      "dominant_field": "go",
+      "per_field_pcc": {
+        "ctrl": 0.7478,
+        "coexp": 0.7675,
+        "go": 0.7706,
+        "aop": 0.509
+      },
+      "top5_up_true": [
+        "HBZ",
+        "HBG2",
+        "BLVRB",
+        "HIST1H1C",
+        "HBG1"
+      ],
+      "top5_up_pred": [
+        "HBZ",
+        "HBG2",
+        "BLVRB",
+        "SLC25A37",
+        "MDK"
+      ],
+      "top5_down_true": [
+        "HIST1H1E",
+        "HIST1H1D",
+        "HIST1H1B",
+        "PDE4DIP",
+        "PKM"
+      ],
+      "top5_down_pred": [
+        "HIST1H1E",
+        "HIST1H4C",
+        "ODC1",
+        "HSPA8",
+        "SRM"
+      ],
+      "ke_true": {
+        "KE1_Ribosome_Translation": -0.199,
+        "KE2_Mito_OXPHOS": -0.159,
+        "KE3_UPR_ISR_Stress": -0.175,
+        "KE4_E2F_CellCycle": -0.155,
+        "KE5_Erythroid_Globin": 1.799,
+        "KE6_Proteasome_Ub": -0.174
+      },
+      "ke_pred": {
+        "KE1_Ribosome_Translation": -0.17,
+        "KE2_Mito_OXPHOS": -0.052,
+        "KE3_UPR_ISR_Stress": -0.097,
+        "KE4_E2F_CellCycle": -0.173,
+        "KE5_Erythroid_Globin": 0.395,
+        "KE6_Proteasome_Ub": -0.074
+      }
+    }
+  ],
+  "task3_novel_aop_bridges": [
+    {
+      "upstream": "Mod15(TAF15,TRIP12,IARS,RUVBL1)",
+      "downstream": "Mod11(HBG2,DTYMK,THAP7,SSR4)",
+      "exchange_J": 0.3958,
+      "sign": "Ferromagnetic (+)",
+      "unseen_test_corr": 0.7922,
+      "unseen_true_dir_agree": 0.9783,
+      "magaop_pred_dir_agree": 0.9783
+    },
+    {
+      "upstream": "Mod11(HBG2,DTYMK,THAP7,SSR4)",
+      "downstream": "Mod0(EIF1B,TMED9,TAF1D,CBX5)",
+      "exchange_J": -0.2651,
+      "sign": "Antiferromagnetic (-)",
+      "unseen_test_corr": -0.5639,
+      "unseen_true_dir_agree": 0.9022,
+      "magaop_pred_dir_agree": 1.0
+    },
+    {
+      "upstream": "Mod6(LMAN2,HIGD2A,NDUFA2,UBE2D2)",
+      "downstream": "Mod5(NDUFB4,NDUFC1,NDUFB3,SNRPA1)",
+      "exchange_J": 0.2602,
+      "sign": "Ferromagnetic (+)",
+      "unseen_test_corr": 0.6129,
+      "unseen_true_dir_agree": 0.7826,
+      "magaop_pred_dir_agree": 0.75
+    },
+    {
+      "upstream": "Mod15(TAF15,TRIP12,IARS,RUVBL1)",
+      "downstream": "Mod5(NDUFB4,NDUFC1,NDUFB3,SNRPA1)",
+      "exchange_J": 0.2578,
+      "sign": "Ferromagnetic (+)",
+      "unseen_test_corr": 0.5239,
+      "unseen_true_dir_agree": 0.8152,
+      "magaop_pred_dir_agree": 0.8913
+    },
+    {
+      "upstream": "Mod11(HBG2,DTYMK,THAP7,SSR4)",
+      "downstream": "Mod10(MYC,HBG2,STAG2,HLTF)",
+      "exchange_J": 0.2559,
+      "sign": "Ferromagnetic (+)",
+      "unseen_test_corr": 0.4827,
+      "unseen_true_dir_agree": 0.75,
+      "magaop_pred_dir_agree": 1.0
+    },
+    {
+      "upstream": "Mod12(BUB3,AL713998.1,LYL1,ADRM1)",
+      "downstream": "Mod11(HBG2,DTYMK,THAP7,SSR4)",
+      "exchange_J": 0.2531,
+      "sign": "Ferromagnetic (+)",
+      "unseen_test_corr": 0.5412,
+      "unseen_true_dir_agree": 0.8043,
+      "magaop_pred_dir_agree": 0.7826
+    },
+    {
+      "upstream": "Mod15(TAF15,TRIP12,IARS,RUVBL1)",
+      "downstream": "Mod10(MYC,HBG2,STAG2,HLTF)",
+      "exchange_J": 0.2323,
+      "sign": "Ferromagnetic (+)",
+      "unseen_test_corr": 0.3998,
+      "unseen_true_dir_agree": 0.7717,
+      "magaop_pred_dir_agree": 0.9891
+    },
+    {
+      "upstream": "Mod11(HBG2,DTYMK,THAP7,SSR4)",
+      "downstream": "Mod5(NDUFB4,NDUFC1,NDUFB3,SNRPA1)",
+      "exchange_J": 0.2291,
+      "sign": "Ferromagnetic (+)",
+      "unseen_test_corr": 0.4226,
+      "unseen_true_dir_agree": 0.7826,
+      "magaop_pred_dir_agree": 0.8587
+    }
+  ],
+  "task3_rescue_hypotheses": [
+    {
+      "toxic_knockout": "EIF2S1",
+      "toxic_complex": "Translation_Init_tRNA",
+      "rescue_modifier": "DBF4",
+      "rescue_complex": "Other",
+      "pred_dipole_dot": 0.132,
+      "verified_true_cos": -0.6575,
+      "true_toxic_KE3_stress": -0.283,
+      "true_rescue_KE3_stress": -0.066,
+      "true_toxic_KE4_E2F": -1.942,
+      "true_rescue_KE4_E2F": 0.407,
+      "vector_cancellation_pct": 37.4
+    },
+    {
+      "toxic_knockout": "PRPF3",
+      "toxic_complex": "Spliceosome_RNAProc",
+      "rescue_modifier": "IMPDH2",
+      "rescue_complex": "Other",
+      "pred_dipole_dot": 0.0972,
+      "verified_true_cos": -0.3783,
+      "true_toxic_KE3_stress": -0.113,
+      "true_rescue_KE3_stress": -0.237,
+      "true_toxic_KE4_E2F": -1.163,
+      "true_rescue_KE4_E2F": 0.142,
+      "vector_cancellation_pct": 43.1
+    }
+  ],
+  "task4_single_cell_heterogeneity": {
+    "baseline_mean_ridge_pvae": {
+      "bifurcation_auroc": 0.5,
+      "het_spearman": 0.0,
+      "gene_logvar_pcc": 0.0
+    },
+    "magaop_cell": {
+      "bifurcation_auroc": 0.5922,
+      "het_spearman": 0.0831,
+      "gene_logvar_pcc": 0.3004,
+      "top_predicted_bifurcation_genes": [
+        {
+          "gene": "TEFM",
+          "complex": "Other",
+          "pred_het_spike": 0.093,
+          "true_het_spike": 0.0607,
+          "is_top15_true_bifurcation": false
+        },
+        {
+          "gene": "DDX5",
+          "complex": "Spliceosome_RNAProc",
+          "pred_het_spike": 0.0911,
+          "true_het_spike": 0.0379,
+          "is_top15_true_bifurcation": false
+        },
+        {
+          "gene": "NSRP1",
+          "complex": "Other",
+          "pred_het_spike": 0.0895,
+          "true_het_spike": 0.2714,
+          "is_top15_true_bifurcation": true
+        },
+        {
+          "gene": "MED6",
+          "complex": "Transcription_PolII_Med",
+          "pred_het_spike": 0.0879,
+          "true_het_spike": 0.4005,
+          "is_top15_true_bifurcation": true
+        },
+        {
+          "gene": "SYF2",
+          "complex": "Spliceosome_RNAProc",
+          "pred_het_spike": 0.0874,
+          "true_het_spike": 0.0642,
+          "is_top15_true_bifurcation": false
+        },
+        {
+          "gene": "PSMD7",
+          "complex": "Proteasome_Ubiquitin",
+          "pred_het_spike": 0.0863,
+          "true_het_spike": 0.2621,
+          "is_top15_true_bifurcation": true
+        },
+        {
+          "gene": "PRPF6",
+          "complex": "Spliceosome_RNAProc",
+          "pred_het_spike": 0.0849,
+          "true_het_spike": 0.1232,
+          "is_top15_true_bifurcation": false
+        },
+        {
+          "gene": "IGBP1",
+          "complex": "Other",
+          "pred_het_spike": 0.0846,
+          "true_het_spike": 0.188,
+          "is_top15_true_bifurcation": true
+        }
+      ]
+    }
+  }
+}

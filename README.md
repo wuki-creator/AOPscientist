@@ -63,3 +63,13 @@ soffice --headless --convert-to pdf --outdir paper paper/AOP_Virtual_Cell.docx
 ```
 
 The conditional VAE implementation carries its original [MIT notice](research/虚拟细胞RSI验证_20261203/MODEL-LICENSE.txt). Public dataset and model sources are identified in the analysis scripts and manifests.
+
+---
+
+## MagAOP-Cell v2: Genome-Scale K562 Virtual Cell & Formal RSI Extension
+
+The self-contained [`MagAOP-Cell/`](MagAOP-Cell/README.md) package extends `AOPscientist` to genome-scale single-cell perturbation prediction on Replogle K562 (310,385 cells, 1,835 perturbations, 367 cryptographically sealed targets, 10 unseen OOD batches), uniting zero-leakage multi-scale control-only AOP-Ising cascade fields, signed magnetic-dipole physics with exact 2D Givens Larmor rotation, 6-band spectral multi-kernel RKHS, backbone-agnostic swapping (`PerturbVAE`, `GEARS-GNN`, `Transformer`, `Flow-Matching ODE`), and formally certified RSI (17 additional Lean 4.37.0-rc2 + Mathlib theorems in [`MagAOP-Cell/proofs/CRD_RSI_Theorems.lean`](MagAOP-Cell/proofs/CRD_RSI_Theorems.lean), 37 total with `RiskEvidence.lean`).
+
+```bash
+python MagAOP-Cell/verify_magaop.py
+```

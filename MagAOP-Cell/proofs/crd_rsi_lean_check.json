@@ -1,0 +1,17 @@
+{
+  "source_sha256": "97a4619f59df9473167e713dfc8450a031e6337b83c10b8975399e8f11c88aef",
+  "passed": true,
+  "service": "live.lean-lang.org",
+  "messages": [
+    {
+      "line": 271,
+      "severity": 3,
+      "message": "\"4.37.0-rc2\""
+    },
+    {
+      "line": 272,
+      "severity": 3,
+      "message": "True.intro : True"
+    }
+  ]
+}

@@ -1,0 +1,617 @@
+{
+  "experiment": "exp12_llm_decode_pubmed_literature_novelty",
+  "n_mechanisms": 9,
+  "mean_novelty": 0.7814,
+  "tier_counts": {
+    "Tier 1: Validated Rediscovery (Positive Control)": 1,
+    "Tier 3: Cross-Pathway Novel Synthesis": 2,
+    "Tier 4: De Novo Testable Hypothesis": 6
+  },
+  "mechanisms": [
+    {
+      "id": "M0",
+      "short_name": "Ribosome/Translation ->(+) E2F Cell Cycle (Positive Ctrl)",
+      "category": "Known Literature Anchor",
+      "raw_aop_signal": "KER1: KE1(Ribosome/Translation) ->(+) KE4(E2F Cell Cycle) | Unseen agree=98.2%",
+      "mie_ke_ao": "MIE: Ribosome/translation impairment -> KE1: Nucleolar stress & protein synthesis drop -> KE2: E2F/MYC cell-cycle suppression -> AO: Proliferation arrest",
+      "decoded_mechanism": "Canonical ribosome biogenesis and protein translation control of E2F-driven cell cycle progression: depletion of ribosomal subunits or translation initiation factors suppresses global protein synthesis and triggers p53-dependent and MYC/E2F-mediated G1/S cell cycle arrest and proliferation collapse.",
+      "unseen_evidence_score": 0.982,
+      "unseen_evidence_text": "Known OECD/Hallmark KER1: 98.2% unseen directional accuracy",
+      "pubmed_counts": {
+        "upstream": 1193,
+        "downstream": 3676,
+        "direct_pair": 347,
+        "broad_mechanism": 88
+      },
+      "scores": {
+        "s_tfidf_raw": 0.1344,
+        "s_tfidf_top3": 0.0967,
+        "s_tfidf_norm": 0.2988,
+        "s_concept": 0.7,
+        "s_cooccur": 0.9414,
+        "literature_similarity": 0.6119,
+        "novelty_index": 0.3881
+      },
+      "novelty_tier": "Tier 1: Validated Rediscovery (Positive Control)",
+      "matched_concepts": [
+        "ribosome biogenesis",
+        "translation",
+        "cell cycle",
+        "proliferation",
+        "arrest",
+        "p53",
+        "ribosomal"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "28168996",
+          "year": "2017",
+          "journal": "Acta Histochem",
+          "title": "Ribosome biogenesis and cancer.",
+          "tfidf_sim": 0.1344,
+          "concept_overlap": 0.5,
+          "matched_concepts": [
+            "ribosome biogenesis",
+            "cell cycle",
+            "proliferation",
+            "arrest",
+            "p53"
+          ]
+        },
+        {
+          "pmid": "34462428",
+          "year": "2021",
+          "journal": "Signal Transduct Target Ther",
+          "title": "Ribosomal proteins and human diseases: molecular mechanisms and targeted therapy.",
+          "tfidf_sim": 0.0825,
+          "concept_overlap": 0.7,
+          "matched_concepts": [
+            "ribosome biogenesis",
+            "translation",
+            "cell cycle",
+            "proliferation",
+            "arrest",
+            "p53",
+            "ribosomal"
+          ]
+        },
+        {
+          "pmid": "35388737",
+          "year": "2022",
+          "journal": "RNA Biol",
+          "title": "Preferential translation of p53 target genes.",
+          "tfidf_sim": 0.0733,
+          "concept_overlap": 0.5,
+          "matched_concepts": [
+            "translation",
+            "cell cycle",
+            "arrest",
+            "p53",
+            "ribosomal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M1",
+      "short_name": "Respirasome Complex I\u2013IV Assembly Bridge",
+      "category": "AOP-Ising Ferromagnetic (+)",
+      "raw_aop_signal": "Mod6(LMAN2,HIGD2A,NDUFA2,UBE2D2) ->(+) Mod5(NDUFB4,NDUFC1,NDUFB3,SNRPA1) | J=+0.260",
+      "mie_ke_ao": "MIE: HIGD2A/NDUFA2 disruption -> KE1: Respirasome supercomplex destabilization -> KE2: Complex I membrane-arm (NDUFB4/C1/B3) depletion -> AO: OXPHOS bioenergetic collapse",
+      "decoded_mechanism": "Coordinated mitochondrial respirasome supercomplex assembly axis: perturbations affecting Complex IV/supercomplex assembly factor HIGD2A and Complex I accessory subunit NDUFA2 ferromagnetically co-regulate membrane-arm Complex I core subunits NDUFB4, NDUFC1, and NDUFB3, driving unified oxidative phosphorylation (OXPHOS) complex biogenesis and respiratory chain stability.",
+      "unseen_evidence_score": 0.783,
+      "unseen_evidence_text": "Unseen r=+0.613, 78.3% dir agree (367 sealed genes)",
+      "pubmed_counts": {
+        "upstream": 47,
+        "downstream": 57,
+        "direct_pair": 20,
+        "broad_mechanism": 18
+      },
+      "scores": {
+        "s_tfidf_raw": 0.1112,
+        "s_tfidf_top3": 0.0832,
+        "s_tfidf_norm": 0.2471,
+        "s_concept": 0.4167,
+        "s_cooccur": 0.4897,
+        "literature_similarity": 0.3708,
+        "novelty_index": 0.6292
+      },
+      "novelty_tier": "Tier 3: Cross-Pathway Novel Synthesis",
+      "matched_concepts": [
+        "ndufa2",
+        "complex i",
+        "mitochondrial",
+        "oxphos",
+        "assembly"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "32375044",
+          "year": "2020",
+          "journal": "Cell Rep",
+          "title": "Distinct Roles of Mitochondrial HIGD1A and HIGD2A in Respiratory Complex and Supercomplex Biogenesis.",
+          "tfidf_sim": 0.1112,
+          "concept_overlap": 0.4167,
+          "matched_concepts": [
+            "higd2a",
+            "complex i",
+            "supercomplex",
+            "mitochondrial",
+            "assembly"
+          ]
+        },
+        {
+          "pmid": "33291261",
+          "year": "2020",
+          "journal": "Cells",
+          "title": "HIGD-Driven Regulation of Cytochrome c Oxidase Biogenesis and Function.",
+          "tfidf_sim": 0.0742,
+          "concept_overlap": 0.4167,
+          "matched_concepts": [
+            "higd2a",
+            "complex i",
+            "supercomplex",
+            "mitochondrial",
+            "assembly"
+          ]
+        },
+        {
+          "pmid": "18513682",
+          "year": "2008",
+          "journal": "Am J Hum Genet",
+          "title": "NDUFA2 complex I mutation leads to Leigh disease.",
+          "tfidf_sim": 0.0641,
+          "concept_overlap": 0.4167,
+          "matched_concepts": [
+            "ndufa2",
+            "complex i",
+            "mitochondrial",
+            "oxphos",
+            "assembly"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "short_name": "Replication-Fork / Histone -> Erythroid Globin & Iron Switch",
+      "category": "Zero-Shot AOP Fate Switch",
+      "raw_aop_signal": "RAD51(0.833), GINS3(0.788), CASP8AP2(0.741), POLD1(0.674, AOP-driven) -> KE5 Erythroid (+0.80..+1.80)",
+      "mie_ke_ao": "MIE: RAD51/POLD1/GINS3/CASP8AP2 loss -> KE1: S-phase fork stalling & histone depletion (HIST1H1E/H4C\u2193) -> KE2: Globin/heme/iron program (HBG2/HBZ/BLVRB/SLC25A37\u2191) -> AO: Erythroid differentiation",
+      "decoded_mechanism": "DNA replication-fork stalling and S-phase histone depletion erythroid fate switch: loss of homologous recombination repair RAD51, CMG helicase GINS3, DNA polymerase delta POLD1, or histone processing factor CASP8AP2 depletes linker/core histones HIST1H1E and HIST1H4C while activating fetal and embryonic hemoglobin genes HBG2 and HBZ, biliverdin reductase BLVRB, and mitochondrial iron importer mitoferrin-1 SLC25A37 to drive terminal erythroid hemoglobinization in K562 cells.",
+      "unseen_evidence_score": 0.833,
+      "unseen_evidence_text": "RAD51 PCC=0.833 (4/5 Top-5 Up: HBZ,HBG2,BLVRB,SLC25A37)",
+      "pubmed_counts": {
+        "upstream": 1486,
+        "downstream": 727,
+        "direct_pair": 3,
+        "broad_mechanism": 77
+      },
+      "scores": {
+        "s_tfidf_raw": 0.0818,
+        "s_tfidf_top3": 0.0511,
+        "s_tfidf_norm": 0.1817,
+        "s_concept": 0.3846,
+        "s_cooccur": 0.223,
+        "literature_similarity": 0.255,
+        "novelty_index": 0.745
+      },
+      "novelty_tier": "Tier 3: Cross-Pathway Novel Synthesis",
+      "matched_concepts": [
+        "replication stress",
+        "histone",
+        "hbg2",
+        "globin",
+        "erythroid"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "42926776",
+          "year": "2026",
+          "journal": "bioRxiv",
+          "title": "DNA replication stress redistributes the histone methyltransferase G9a and activates lineage-specific gene expression.",
+          "tfidf_sim": 0.0818,
+          "concept_overlap": 0.3846,
+          "matched_concepts": [
+            "replication stress",
+            "histone",
+            "hbg2",
+            "globin",
+            "erythroid"
+          ]
+        },
+        {
+          "pmid": "18281522",
+          "year": "2008",
+          "journal": "Mol Cancer Ther",
+          "title": "Growth inhibition by STI571 in combination with radiation in human chronic myelogenous leukemia K562 cells.",
+          "tfidf_sim": 0.0373,
+          "concept_overlap": 0.2308,
+          "matched_concepts": [
+            "rad51",
+            "erythroid",
+            "k562"
+          ]
+        },
+        {
+          "pmid": "12752110",
+          "year": "2003",
+          "journal": "Br J Haematol",
+          "title": "Oxidative stress is involved in hydroxyurea-induced erythroid differentiation.",
+          "tfidf_sim": 0.0342,
+          "concept_overlap": 0.1538,
+          "matched_concepts": [
+            "globin",
+            "erythroid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "short_name": "Ribosome Biogenesis <-> DNA Replication Pole Axis",
+      "category": "Magnetic Antagonism (-)",
+      "raw_aop_signal": "NOP16/IMP4/RPL24 <-> CHAF1B/GINS3/DBF4/POLD1 | m\u00b7m<-0.30 -> 89.0% true antagonism",
+      "mie_ke_ao": "MIE_A: NOP16/IMP4/RPL24 loss vs MIE_B: CHAF1B/GINS3/DBF4 loss -> KE: Opposite magnetic dipole polarity -> AO: Divergent ribosomopathy arrest vs erythroid maturation fate",
+      "decoded_mechanism": "Bipolar transcriptional antagonism between nucleolar ribosome biogenesis and DNA replication-fork chromatin assembly in erythroleukemia: disrupting 60S/18S ribosome assembly factors NOP16, IMP4, and RPL24 polarizes cells toward proliferative/E2F suppression without erythroid hemoglobinization, directly opposing loss of replication-coupled chromatin assembly factor CHAF1B, GINS3, and DDK kinase DBF4 which induce erythroid globin maturation and opposite cell-cycle polarization.",
+      "unseen_evidence_score": 0.89,
+      "unseen_evidence_text": "89.0% (73/82) true K562 antagonism for strong repulsive poles",
+      "pubmed_counts": {
+        "upstream": 45,
+        "downstream": 264,
+        "direct_pair": 1,
+        "broad_mechanism": 16
+      },
+      "scores": {
+        "s_tfidf_raw": 0.0381,
+        "s_tfidf_top3": 0.0259,
+        "s_tfidf_norm": 0.0847,
+        "s_concept": 0.25,
+        "s_cooccur": 0.1115,
+        "literature_similarity": 0.1423,
+        "novelty_index": 0.8577
+      },
+      "novelty_tier": "Tier 4: De Novo Testable Hypothesis",
+      "matched_concepts": [
+        "ribosome biogenesis",
+        "dna replication",
+        "cell cycle"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "30741601",
+          "year": "2019",
+          "journal": "Cell Cycle",
+          "title": "Human NOC3 is essential for DNA replication licensing in human cells.",
+          "tfidf_sim": 0.0381,
+          "concept_overlap": 0.25,
+          "matched_concepts": [
+            "ribosome biogenesis",
+            "dna replication",
+            "cell cycle"
+          ]
+        },
+        {
+          "pmid": "1988281",
+          "year": "1991",
+          "journal": "Exp Cell Res",
+          "title": "Chromosome topology in mammalian interphase nuclei.",
+          "tfidf_sim": 0.0206,
+          "concept_overlap": 0.25,
+          "matched_concepts": [
+            "ribosome biogenesis",
+            "dna replication",
+            "cell cycle"
+          ]
+        },
+        {
+          "pmid": "31710471",
+          "year": "2019",
+          "journal": "Biochemistry",
+          "title": "Proteins That Interact with the Mucin-Type Glycoprotein Msb2p Include a Regulator of the Actin Cytoskeleton.",
+          "tfidf_sim": 0.0191,
+          "concept_overlap": 0.1667,
+          "matched_concepts": [
+            "ribosome biogenesis",
+            "dna replication"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "short_name": "Spindle-bHLH (BUB3/LYL1) -> Globin-dTTP (HBG2/DTYMK)",
+      "category": "AOP-Ising Ferromagnetic (+)",
+      "raw_aop_signal": "Mod12(BUB3,LYL1,ADRM1) ->(+) Mod11(HBG2,DTYMK,THAP7,SSR4) | J=+0.253",
+      "mie_ke_ao": "MIE: BUB3/LYL1/ADRM1 modulation -> KE1: Mitotic checkpoint & bHLH lineage signaling -> KE2: DTYMK/HBG2 co-regulation -> AO: Coupled cell-cycle exit & erythroid globin state",
+      "decoded_mechanism": "Hematopoietic bHLH transcription factor LYL1 and mitotic spindle assembly checkpoint subunit BUB3 form a ferromagnetic positive exchange module with the erythroid fetal globin HBG2 and thymidylate kinase DTYMK module: coupling mitotic exit timing and hematopoietic bHLH lineage transcription directly to pyrimidine nucleotide phosphorylation (dTMP->dTDP) and gamma-globin commitment.",
+      "unseen_evidence_score": 0.804,
+      "unseen_evidence_text": "Unseen r=+0.541, 80.4% dir agree (367 sealed genes)",
+      "pubmed_counts": {
+        "upstream": 270,
+        "downstream": 288,
+        "direct_pair": 0,
+        "broad_mechanism": 3
+      },
+      "scores": {
+        "s_tfidf_raw": 0.073,
+        "s_tfidf_top3": 0.041,
+        "s_tfidf_norm": 0.1623,
+        "s_concept": 0.2727,
+        "s_cooccur": 0.0,
+        "literature_similarity": 0.1467,
+        "novelty_index": 0.8533
+      },
+      "novelty_tier": "Tier 4: De Novo Testable Hypothesis",
+      "matched_concepts": [
+        "lyl1",
+        "erythroid",
+        "k562"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "16094422",
+          "year": "2005",
+          "journal": "Leukemia",
+          "title": "Oncogenic potential of the transcription factor LYL1 in acute myeloblastic leukemia.",
+          "tfidf_sim": 0.073,
+          "concept_overlap": 0.2727,
+          "matched_concepts": [
+            "lyl1",
+            "erythroid",
+            "k562"
+          ]
+        },
+        {
+          "pmid": "1453013",
+          "year": "1992",
+          "journal": "Int J Cell Cloning",
+          "title": "SCL and related hemopoietic helix-loop-helix transcription factors.",
+          "tfidf_sim": 0.0295,
+          "concept_overlap": 0.1818,
+          "matched_concepts": [
+            "erythroid",
+            "k562"
+          ]
+        },
+        {
+          "pmid": "21420467",
+          "year": "2011",
+          "journal": "Exp Hematol",
+          "title": "LYL-1 deficiency induces a stress erythropoiesis.",
+          "tfidf_sim": 0.0204,
+          "concept_overlap": 0.0909,
+          "matched_concepts": [
+            "erythroid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "short_name": "Globin/dTTP ->(-) ER-Cargo & HP1a Heterochromatin Switch",
+      "category": "AOP-Ising Antiferromagnetic (-)",
+      "raw_aop_signal": "Mod11(HBG2,DTYMK,THAP7,SSR4) ->(-) Mod0(EIF1B,TMED9,TAF1D,CBX5) | J=-0.265",
+      "mie_ke_ao": "MIE: Mod11 (HBG2/DTYMK/THAP7) activation -> KE1: Antiferromagnetic repression (J=-0.265) -> KE2: CBX5(HP1a)/TMED9/EIF1B/TAF1D suppression -> AO: Heterochromatin opening & secretory downsizing",
+      "decoded_mechanism": "Antiferromagnetic lineage-commitment repression switch: activation of the fetal globin HBG2 and thymidylate kinase DTYMK erythroid module negatively couples to and suppresses a housekeeping heterochromatin-secretory-translation module comprising HP1alpha (CBX5), ER-Golgi cargo receptor TMED9, translation initiation factor EIF1B, and RNA Pol I subunit TAF1D, reflecting coordinated chromatin decompaction (HP1alpha release) and secretory-pathway streamlining during erythroid maturation.",
+      "unseen_evidence_score": 0.902,
+      "unseen_evidence_text": "Unseen r=-0.564, 90.2% true agree / 100% pred agree",
+      "pubmed_counts": {
+        "upstream": 24,
+        "downstream": 148,
+        "direct_pair": 0,
+        "broad_mechanism": 18
+      },
+      "scores": {
+        "s_tfidf_raw": 0.0461,
+        "s_tfidf_top3": 0.041,
+        "s_tfidf_norm": 0.1024,
+        "s_concept": 0.1818,
+        "s_cooccur": 0.0,
+        "literature_similarity": 0.0955,
+        "novelty_index": 0.9045
+      },
+      "novelty_tier": "Tier 4: De Novo Testable Hypothesis",
+      "matched_concepts": [
+        "hp1",
+        "repression"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "10617669",
+          "year": "2000",
+          "journal": "J Biol Chem",
+          "title": "Transcriptional repression mediated by polycomb group proteins and other chromatin-associated repressors is selectively blocked by insulators.",
+          "tfidf_sim": 0.0461,
+          "concept_overlap": 0.1818,
+          "matched_concepts": [
+            "hp1",
+            "repression"
+          ]
+        },
+        {
+          "pmid": "17995455",
+          "year": "2008",
+          "journal": "Biochem J",
+          "title": "A transplanted NPVY sequence in the cytosolic domain of the erythropoietin receptor enhances maturation.",
+          "tfidf_sim": 0.0421,
+          "concept_overlap": 0.0909,
+          "matched_concepts": [
+            "secretory"
+          ]
+        },
+        {
+          "pmid": "7904239",
+          "year": "1993",
+          "journal": "Eur J Biochem",
+          "title": "Intracellular degradation of prohormone-chloramphenicol-acetyl-transferase chimeras in a pre-lysosomal compartment.",
+          "tfidf_sim": 0.0348,
+          "concept_overlap": 0.0909,
+          "matched_concepts": [
+            "secretory"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "short_name": "TAF15/RUVBL1/IARS ->(+) HBG2/DTYMK Chromatin Bridge",
+      "category": "AOP-Ising Ferromagnetic (+)",
+      "raw_aop_signal": "Mod15(TAF15,TRIP12,IARS,RUVBL1) ->(+) Mod11(HBG2,DTYMK,THAP7,SSR4) | J=+0.396",
+      "mie_ke_ao": "MIE: TAF15/RUVBL1/TRIP12/IARS perturbation -> KE1: TIP60/INO80 chromatin & tRNA-proteostasis relay (J=+0.396) -> KE2: HBG2/DTYMK/THAP7/SSR4 activation -> AO: Coupled globin & nucleotide-pool reprogramming",
+      "decoded_mechanism": "Strongest discovered cross-module ferromagnetic AOP bridge: a nuclear chromatin-remodeling and proteostasis-translation triad \u2014 AAA+ ATPase RUVBL1 (TIP60/INO80 complex), FET RNA-binding protein TAF15, E3 ubiquitin ligase TRIP12, and isoleucyl-tRNA synthetase IARS \u2014 tightly drives positive co-activation of the fetal globin HBG2, thymidylate kinase DTYMK, and chromatin regulator THAP7 module across unseen genetic perturbations in K562 leukemia cells.",
+      "unseen_evidence_score": 0.978,
+      "unseen_evidence_text": "Strongest bridge! Unseen r=+0.792, 97.8% true & pred agree",
+      "pubmed_counts": {
+        "upstream": 899,
+        "downstream": 306,
+        "direct_pair": 0,
+        "broad_mechanism": 1
+      },
+      "scores": {
+        "s_tfidf_raw": 0.0244,
+        "s_tfidf_top3": 0.0244,
+        "s_tfidf_norm": 0.0542,
+        "s_concept": 0.25,
+        "s_cooccur": 0.0,
+        "literature_similarity": 0.0967,
+        "novelty_index": 0.9033
+      },
+      "novelty_tier": "Tier 4: De Novo Testable Hypothesis",
+      "matched_concepts": [
+        "ruvbl1",
+        "chromatin",
+        "erythroid"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "42587822",
+          "year": "2026",
+          "journal": "Cells",
+          "title": "Integrated Multi-Omics and Interactome Analysis of CDK8 Inhibition Reveals Erythroid Differentiation Programs and Therapeutic Synergy with BET Blockade in AML.",
+          "tfidf_sim": 0.0244,
+          "concept_overlap": 0.25,
+          "matched_concepts": [
+            "ruvbl1",
+            "chromatin",
+            "erythroid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M7",
+      "short_name": "EIF2S1 + DBF4 Magnetic Pole-Cancellation Rescue",
+      "category": "De Novo Rescue Hypothesis",
+      "raw_aop_signal": "Toxic EIF2S1 (KE4=-1.942) + Modifier DBF4 (KE4=+0.407) | true_cos=-0.658, Cancel=37.4%",
+      "mie_ke_ao": "MIE_1: EIF2S1 loss (E2F collapse) + MIE_2: DBF4 co-modulation (opposite dipole) -> KE: Vector field cancellation (37.4%) -> AO: Partial rescue of E2F cell-cycle arrest",
+      "decoded_mechanism": "Genetic pole-cancellation rescue between translation initiation factor eIF2alpha (EIF2S1) and DNA replication initiation DDK kinase regulatory subunit DBF4: EIF2S1 depletion triggers severe E2F/G2M cell-cycle collapse and integrated stress transcriptome polarization, whereas DBF4 perturbation induces an opposite-polarity transcriptional vector (cosine -0.658) that elevates E2F signatures and cancels 37.4% of the EIF2S1-induced global transcriptional arrest signature.",
+      "unseen_evidence_score": 0.829,
+      "unseen_evidence_text": "True unseen cos=-0.658, 37.4% global vector cancellation",
+      "pubmed_counts": {
+        "upstream": 265,
+        "downstream": 308,
+        "direct_pair": 0,
+        "broad_mechanism": 1
+      },
+      "scores": {
+        "s_tfidf_raw": 0.087,
+        "s_tfidf_top3": 0.087,
+        "s_tfidf_norm": 0.1934,
+        "s_concept": 0.25,
+        "s_cooccur": 0.0,
+        "literature_similarity": 0.1524,
+        "novelty_index": 0.8476
+      },
+      "novelty_tier": "Tier 4: De Novo Testable Hypothesis",
+      "matched_concepts": [
+        "eif2alpha",
+        "cell cycle",
+        "translation"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "17369398",
+          "year": "2007",
+          "journal": "Genes Dev",
+          "title": "A novel checkpoint mechanism regulating the G1/S transition.",
+          "tfidf_sim": 0.087,
+          "concept_overlap": 0.25,
+          "matched_concepts": [
+            "eif2alpha",
+            "cell cycle",
+            "translation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M8",
+      "short_name": "PRPF3 + IMPDH2 Spliceosome\u2013 GTP Pole-Cancellation Rescue",
+      "category": "De Novo Rescue Hypothesis",
+      "raw_aop_signal": "Toxic PRPF3 (KE4=-1.163) + Modifier IMPDH2 (KE4=+0.142) | true_cos=-0.378, Cancel=43.1%",
+      "mie_ke_ao": "MIE_1: PRPF3 spliceosome loss + MIE_2: IMPDH2 GTP-synthesis modulation -> KE: Opposite-pole cancellation (43.1%) -> AO: Metabolic buffering of spliceosomal arrest",
+      "decoded_mechanism": "Cross-pathway spliceosome\u2013nucleotide pole-cancellation interaction between U4/U6.U5 tri-snRNP factor PRPF3 and de novo guanine nucleotide biosynthesis rate-limiting enzyme IMPDH2: PRPF3 depletion triggers strong E2F cell-cycle suppression, while IMPDH2 perturbation generates an opposing transcriptional state (cosine -0.378) achieving 43.1% whole-transcriptome vector cancellation, proposing an unexpected metabolic-splicing epistasis axis in K562 cells.",
+      "unseen_evidence_score": 0.715,
+      "unseen_evidence_text": "True unseen cos=-0.378, 43.1% global vector cancellation",
+      "pubmed_counts": {
+        "upstream": 62,
+        "downstream": 289,
+        "direct_pair": 0,
+        "broad_mechanism": 20
+      },
+      "scores": {
+        "s_tfidf_raw": 0.0407,
+        "s_tfidf_top3": 0.0262,
+        "s_tfidf_norm": 0.0905,
+        "s_concept": 0.2,
+        "s_cooccur": 0.0,
+        "literature_similarity": 0.0962,
+        "novelty_index": 0.9038
+      },
+      "novelty_tier": "Tier 4: De Novo Testable Hypothesis",
+      "matched_concepts": [
+        "impdh2",
+        "spliceosome"
+      ],
+      "closest_pubmed_papers": [
+        {
+          "pmid": "35797239",
+          "year": "2022",
+          "journal": "ACS Chem Biol",
+          "title": "Quantitative Chemoproteomic Profiling of Protein Cross-Links Induced by Methylglyoxal.",
+          "tfidf_sim": 0.0407,
+          "concept_overlap": 0.2,
+          "matched_concepts": [
+            "impdh2",
+            "spliceosome"
+          ]
+        },
+        {
+          "pmid": "15661356",
+          "year": "2005",
+          "journal": "Trends Genet",
+          "title": "Light in retinitis pigmentosa.",
+          "tfidf_sim": 0.0194,
+          "concept_overlap": 0.2,
+          "matched_concepts": [
+            "spliceosome",
+            "guanine"
+          ]
+        },
+        {
+          "pmid": "38306570",
+          "year": "2024",
+          "journal": "Medicine (Baltimore)",
+          "title": "BZW1 is a prognostic and immunological biomarker in pancreatic adenocarcinoma.",
+          "tfidf_sim": 0.0185,
+          "concept_overlap": 0.2,
+          "matched_concepts": [
+            "spliceosome",
+            "guanine"
+          ]
+        }
+      ]
+    }
+  ]
+}
