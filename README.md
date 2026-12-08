@@ -68,6 +68,8 @@ The conditional VAE implementation carries its original [MIT notice](research/�
 
 ## MagAOP-Cell v2: Genome-Scale K562 Virtual Cell & Formal RSI Extension
 
+[Read the MagAOP-Cell v2 Manuscript (Markdown with 8 Figures)](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md) · [Package README & Quickstart](MagAOP-Cell/README.md) · [Lean 4.37.0-rc2 Proofs (17 New Theorems)](MagAOP-Cell/proofs/CRD_RSI_Theorems.lean)
+
 The self-contained [`MagAOP-Cell/`](MagAOP-Cell/README.md) package extends `AOPscientist` to genome-scale single-cell perturbation prediction on Replogle K562 (310,385 cells, 1,835 perturbations, 367 cryptographically sealed targets, 10 unseen OOD batches), uniting zero-leakage multi-scale control-only AOP-Ising cascade fields, signed magnetic-dipole physics with exact 2D Givens Larmor rotation, 6-band spectral multi-kernel RKHS, backbone-agnostic swapping (`PerturbVAE`, `GEARS-GNN`, `Transformer`, `Flow-Matching ODE`), and formally certified RSI (17 additional Lean 4.37.0-rc2 + Mathlib theorems in [`MagAOP-Cell/proofs/CRD_RSI_Theorems.lean`](MagAOP-Cell/proofs/CRD_RSI_Theorems.lean), 37 total with `RiskEvidence.lean`).
 
 ```bash

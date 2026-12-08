@@ -40,9 +40,18 @@ def main() -> None:
 
     v2 = loaded["exp17_magaop_v2_super_results.json"]["summary"]
     assert v2["V2S_3_Prec_RSI2"]["pcc"] > loaded["exp10_magaop_cell_results.json"]["summary"]["C3_magaop_evo"]["pcc"]
+
+    # Verify manuscript and all 8 figures exist with relative links only
+    ms = ROOT / "paper" / "MagAOP_Cell_Manuscript.md"
+    assert ms.exists(), f"Missing manuscript: {ms}"
+    ms_text = ms.read_text(encoding="utf-8")
+    assert "file:///" not in ms_text and "C:/Users" not in ms_text, "Manuscript contains local absolute paths"
+    figs = sorted((ROOT / "paper" / "figures").glob("fig*.png"))
+    assert len(figs) == 8, f"Expected 8 manuscript figures, found {len(figs)}"
+
     print(
-        f"Verified Lean 4 receipt ({len(thm_lines)} new theorems, SHA-256 {src_hash[:12]}...) "
-        f"and {len(required_results)} archived 5-seed K562 benchmark receipts."
+        f"Verified Lean 4 receipt ({len(thm_lines)} new theorems, SHA-256 {src_hash[:12]}...), "
+        f"{len(required_results)} archived K562 benchmark receipts, and manuscript + {len(figs)} figures."
     )
 
 

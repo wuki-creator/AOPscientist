@@ -2,6 +2,8 @@
 
 **Zero-Leakage AOP-Ising Cascade Fields, Signed Magnetic-Dipole Physics, Spectral Multi-Kernel RKHS, and Formally Certified Recursive Self-Improvement for Single-Cell Virtual Cells**
 
+[Read the Full Manuscript (with Figures 1–8)](paper/MagAOP_Cell_Manuscript.md) · [Lean 4 Formal Proofs](proofs/CRD_RSI_Theorems.lean) · [Archived 5-Seed Benchmark Results](results/)
+
 Part of [AOPscientist](https://github.com/wuki-creator/AOPscientist). All mathematical guarantees are machine-checked in **Lean 4.37.0-rc2 + Mathlib** (17 new theorems in [`proofs/CRD_RSI_Theorems.lean`](proofs/CRD_RSI_Theorems.lean), complementing the 20 theorems in [`../research/AOP/RSI形式验证/RiskEvidence.lean`](../research/AOP/RSI%E5%BD%A2%E5%BC%8F%E9%AA%8C%E8%AF%81/RiskEvidence.lean) for 37 total verified theorems).
 
 ---
