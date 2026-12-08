@@ -1,0 +1,77 @@
+{
+  "experiment": "exp20_silent_gene_rescue_cross_tissue_atlas",
+  "elapsed_sec": 71.1,
+  "q1_higher_in_hepg2": "17/92",
+  "learned_weights": {
+    "hepg2_dmso": 0.2405,
+    "msigdb": 0.3577
+  },
+  "overall": {
+    "K562_Only_v2": {
+      "pcc": 0.34596,
+      "mae": 0.07096,
+      "jacc50": 0.1718,
+      "pds": 0.56942
+    },
+    "Plus_HepG2_DMSO_Atlas": {
+      "pcc": 0.35158,
+      "mae": 0.07075,
+      "jacc50": 0.1743,
+      "pds": 0.57241
+    },
+    "Plus_HepG2_And_MSigDB": {
+      "pcc": 0.35551,
+      "mae": 0.07058,
+      "jacc50": 0.1746,
+      "pds": 0.57594
+    }
+  },
+  "contrasts": {
+    "hepg2_vs_k562only": {
+      "dPCC": 0.00563,
+      "p": 0.0002462240129897127
+    },
+    "both_vs_k562only": {
+      "dPCC": 0.00956,
+      "p": 2.0565527277007135e-05
+    }
+  },
+  "quartiles": {
+    "Q1": {
+      "n": 92,
+      "mean_k562_nnz": 0.2457,
+      "k562_only_pcc": 0.29263,
+      "plus_hepg2_pcc": 0.2937,
+      "plus_both_pcc": 0.2961,
+      "gain_dPCC": 0.00347,
+      "p_val": 0.588334196664142
+    },
+    "Q2": {
+      "n": 91,
+      "mean_k562_nnz": 0.4869,
+      "k562_only_pcc": 0.27697,
+      "plus_hepg2_pcc": 0.28388,
+      "plus_both_pcc": 0.28705,
+      "gain_dPCC": 0.01009,
+      "p_val": 0.05746004849140363
+    },
+    "Q3": {
+      "n": 92,
+      "mean_k562_nnz": 0.7401,
+      "k562_only_pcc": 0.35339,
+      "plus_hepg2_pcc": 0.36159,
+      "plus_both_pcc": 0.3662,
+      "gain_dPCC": 0.01281,
+      "p_val": 0.0022670594939155626
+    },
+    "Q4": {
+      "n": 92,
+      "mean_k562_nnz": 0.9644,
+      "k562_only_pcc": 0.46008,
+      "plus_hepg2_pcc": 0.46643,
+      "plus_both_pcc": 0.47196,
+      "gain_dPCC": 0.01188,
+      "p_val": 0.005114831979522861
+    }
+  }
+}

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "magaop-cell"
-version = "2.0.0"
+version = "2.5.0"
 description = "MagAOP-Cell: Zero-Leakage AOP-Ising Cascade Fields, Signed Magnetic-Dipole Physics, Spectral Multi-Kernel RKHS, and Formally Certified RSI for Single-Cell Virtual Cells"
 readme = "README.md"
 license = {text = "MIT"}

@@ -15,11 +15,13 @@ from magaop_cell import (
     build_control_aop_basis,
     certify_outer_gate,
     compute_pds,
+    energy_distance_and_mmd,
     fit_connected_aop_propagator,
     fit_meta_rsi_smooth,
     make_psd_kernels,
     make_sealed_split,
     per_target_metrics,
+    sample_fullcov_bimodal_cells,
     solve_ising_resolvent,
     spectral_rkhs_exact_loo,
 )
@@ -129,6 +131,22 @@ def test_smooth_meta_rsi_and_metrics_edge_cases():
     assert np.all(compute_pds(y_in, y_in, cis=np.arange(18)) > 0.99)
 
 
+def test_fullcov_bimodal_scgen_and_edistance():
+    """Full-covariance bimodal SCGen produces SPD covariance and finite E-distance/MMD^2."""
+    rng = np.random.default_rng(19)
+    D = 12
+    A = rng.normal(size=(D, D))
+    ctrl_cov = (A @ A.T) / D + 0.1 * np.eye(D)
+    d_cov = 0.05 * (rng.normal(size=(D, D)))
+    d_cov = 0.5 * (d_cov + d_cov.T)
+    mu = rng.normal(size=D)
+    cells, C_spd = sample_fullcov_bimodal_cells(mu, ctrl_cov, d_cov, bimodality_score=0.55, skew_pc1=0.6, n_cells=80, rng=rng)
+    assert cells.shape == (80, D) and np.isfinite(cells).all()
+    assert float(np.min(np.linalg.eigvalsh(C_spd))) > 0.0
+    ed, mmd = energy_distance_and_mmd(cells, cells + rng.normal(0, 0.05, size=cells.shape))
+    assert ed >= 0.0 and mmd >= 0.0
+
+
 if __name__ == "__main__":
     test_exact_givens_larmor_norm_conservation()
     test_all_four_backbones_forward_and_dynamic_genes()
@@ -136,4 +154,5 @@ if __name__ == "__main__":
     test_spectral_rkhs_exact_loo_and_zero_shift_gp_var()
     test_theorem3_outer_gate_guards_and_calibration()
     test_smooth_meta_rsi_and_metrics_edge_cases()
-    print("ALL 6 MAGAOP-CELL UNIT TEST SUITES PASSED!")
+    test_fullcov_bimodal_scgen_and_edistance()
+    print("ALL 7 MAGAOP-CELL v2.5 UNIT TEST SUITES PASSED!")

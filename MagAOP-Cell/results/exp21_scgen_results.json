@@ -1,0 +1,37 @@
+{
+  "experiment": "exp21_scgen_fullcov_bimodal_edistance",
+  "elapsed_sec": 84.4,
+  "summary": {
+    "Control_Null": {
+      "edist": 0.46632,
+      "mmd2": 0.031731
+    },
+    "Mean_StaticCov": {
+      "edist": 0.34952,
+      "mmd2": 0.025068
+    },
+    "Diag_MagAOP_v2": {
+      "edist": 0.3459,
+      "mmd2": 0.024728
+    },
+    "SCGen_FullCov_Bimodal": {
+      "edist": 0.34455,
+      "mmd2": 0.024586
+    }
+  },
+  "offdiag_cov_pcc": {
+    "diag_v2": 0.0,
+    "ctrl_static": 0.0163,
+    "scgen_fullcov": 0.275
+  },
+  "bimodality": {
+    "top25_bimodality_auroc": 0.5225,
+    "skewness_shift_pcc": 0.7194
+  },
+  "p_values": {
+    "edist_scgen_vs_diag": 0.12524196734189302,
+    "edist_scgen_vs_mean_static": 0.000815349827764759,
+    "mmd2_scgen_vs_diag": 0.09583172085415055,
+    "mmd2_scgen_vs_mean_static": 0.0003370467054294826
+  }
+}

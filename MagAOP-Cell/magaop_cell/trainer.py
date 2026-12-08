@@ -264,6 +264,19 @@ def fit_magaop_v2(
         aux_high_pds_pred=neu_pds["pred_all"], protect_pds=True, device=device,
     )
 
+    # Continuous single-model Pareto slider tau in [0, 1] (zero retraining at inference!)
+    delta_prec = pred_prec - mu_y[None, :]
+    delta_neu = neu_pds["pred_all"] - mu_y[None, :]
+    r_cert = 1.0 - np.mean(gpv_all_l, axis=0)
+    r_z = (r_cert - r_cert[tr].mean()) / (r_cert[tr].std() + 1e-5)
+    conf = 1.0 / (1.0 + np.exp(-1.15 * r_z))
+
+    def predict_at_tau(tau: float) -> np.ndarray:
+        t = float(np.clip(tau, 0.0, 1.0))
+        beta = 0.45 * (t ** 1.35)
+        alpha = 1.0 + 0.65 * t * (0.25 + 0.75 * conf)
+        return mu_y[None, :] + alpha[:, None] * ((1.0 - beta) * delta_prec + beta * delta_neu)
+
     return dict(
         neural_e2e=neu_mmse["pred_all"],
         neural_high_pds=neu_pds["pred_all"],
@@ -271,6 +284,7 @@ def fit_magaop_v2(
         precision_corsi=prec_corsi,
         pareto_e2e=pred_par,
         pareto_corsi=par_corsi,
+        predict_at_tau=predict_at_tau,
         lv_all=neu_mmse["lv_all"],
         gamma_precision=gam_prec,
         gamma_pareto=gam_par,

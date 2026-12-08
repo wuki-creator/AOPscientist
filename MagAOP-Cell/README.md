@@ -1,8 +1,8 @@
-# MagAOP-Cell (v2.0)
+# MagAOP-Cell (v2.5)
 
-**Zero-Leakage AOP-Ising Cascade Fields, Signed Magnetic-Dipole Physics, Spectral Multi-Kernel RKHS, and Formally Certified Recursive Self-Improvement for Single-Cell Virtual Cells**
+**Zero-Leakage AOP-Ising Cascade Fields, Signed Magnetic-Dipole Physics, Spectral Multi-Kernel RKHS, Full-Covariance Single-Cell Generation (`SCGen`), and Formally Certified RSI**
 
-[Read the Full Manuscript (with Figures 1–8)](paper/MagAOP_Cell_Manuscript.md) · [Lean 4 Formal Proofs](proofs/CRD_RSI_Theorems.lean) · [Archived 5-Seed Benchmark Results](results/)
+[Read the Full Manuscript (with Figures 1–9)](paper/MagAOP_Cell_Manuscript.md) · [Lean 4 Formal Proofs](proofs/CRD_RSI_Theorems.lean) · [Archived 5-Seed Benchmark Results](results/)
 
 Part of [AOPscientist](https://github.com/wuki-creator/AOPscientist). All mathematical guarantees are machine-checked in **Lean 4.37.0-rc2 + Mathlib** (17 new theorems in [`proofs/CRD_RSI_Theorems.lean`](proofs/CRD_RSI_Theorems.lean), complementing the 20 theorems in [`../research/AOP/RSI形式验证/RiskEvidence.lean`](../research/AOP/RSI%E5%BD%A2%E5%BC%8F%E9%AA%8C%E8%AF%81/RiskEvidence.lean) for 37 total verified theorems).
 
@@ -21,11 +21,13 @@ Part of [AOPscientist](https://github.com/wuki-creator/AOPscientist). All mathem
 | `MagAOP-Cell v1` (E2E, 355k) | MagAOP | 0.3251 ± 0.0027 | 0.0740 | 0.1734 | 0.5992 ± 0.0061 | 0.2316 | 0.01358 |
 | `MagAOP-Cell v1` (Meta-RSI) | **Yes** | 0.3463 ± 0.0024 | 0.0715 | 0.1712 | 0.5689 ± 0.0017 | 0.2433 | **0.01305** |
 | `MagAOP-FlowODE v1` (Backbone Swap) | **Yes** | 0.3468 | 0.0712 | 0.1719 | 0.5682 | 0.2435 | — |
-| **`MagAOP-Cell v2` (Precision)** | **Yes** | **0.3491 ± 0.0017** | **0.0708** | 0.1736 | 0.5703 ± 0.0026 | 0.2475\* | 0.01307 |
-| **`MagAOP-Cell v2` (Pareto)** | **Yes** | 0.3469 ± 0.0024 | 0.0711 | **0.1760** | **0.5914 ± 0.0025** | **0.2485\*** | 0.01309 |
-| **`MagAOP-Cell v2` (High-PDS Neural)** | **Yes** | 0.2993 ± 0.0050 | 0.0804 | 0.1674 | **0.6318 ± 0.0036** | 0.2215\* | — |
+| **`MagAOP-Cell v2` (Precision, K562-only)** | **Yes** | 0.3491 ± 0.0017 | 0.0708 | 0.1736 | 0.5703 ± 0.0026 | 0.2475\* | 0.01307 |
+| **`MagAOP-Cell v2` (Pareto, K562-only)** | **Yes** | 0.3469 ± 0.0024 | 0.0711 | 0.1760 | 0.5914 ± 0.0025 | 0.2485\* | 0.01309 |
+| **`MagAOP-Cell v2.5` (Single Model, $\tau=0.00$)** | **Yes** | **0.3572 ± 0.0028** | **0.0706** | 0.1771 | 0.5795 ± 0.0030 | **0.2524\*** | **0.01292** |
+| **`MagAOP-Cell v2.5` (Single Model, $\tau=0.65$)** | **Yes** | 0.3519 ± 0.0037 | 0.0712 | **0.1795** | **0.6054 ± 0.0041** | 0.2497\* | 0.01293 |
+| **`MagAOP-Cell v2.5` (Single Model, $\tau=1.00$)** | **Yes** | 0.3410 ± 0.0044 | 0.0729 | 0.1782 | **0.6222 ± 0.0051** | 0.2429\* | — |
 
-\* `MagAOP-Cell v2` OOD is evaluated under a **strict 38-batch control-only** zero-leakage protocol (all control embeddings, multi-scale diffusion graphs, and AOP modules are rebuilt exclusively from the 38 in-distribution batches; zero control cells from the 10 unseen OOD batches are touched), with **zero external GO/pathway databases** (100% self-contained from K562 control cells).
+\* `v2` and `v2.5` OOD use a **strict 38-batch control-only** protocol (zero OOD-batch control cells). `v2.5` additionally fuses a zero-leakage unperturbed HepG2 DMSO control atlas + static MSigDB Hallmarks and exposes a single-model continuous Pareto slider $\tau \in [0, 1]$ (`predict_at_tau`) plus full-covariance/bimodal single-cell generation (`magaop_cell/scgen.py`), validated across HepG2 small-molecule drugs (`exp18`, Leave-One-Drug-Out `dPCC=0.7274`, `PDS=0.8571`), 5,000-gene scaling (`exp19`, `6.0 s`/seed, $p=2.67\times 10^{-6}$), and real single-cell E-distance (`exp21`, off-diagonal covariance PCC `0.275`, skewness PCC `0.719`).
 
 ---
 

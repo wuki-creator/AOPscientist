@@ -1,0 +1,404 @@
+{
+  "experiment": "exp18_hepg2_cross_cellline_drug_transfer",
+  "dataset": {
+    "name": "GSE306429_HepG2",
+    "n_cells": 35410,
+    "n_dmso": 3267,
+    "n_conditions": 43,
+    "n_drugs": 34,
+    "shared_top512_genes": 477,
+    "elapsed_sec": 17.5
+  },
+  "task18a_aop_conservation": {
+    "strong_k562_ker_sign_agreement_in_hepg2": 0.7454,
+    "n_strong_kers": 216,
+    "all_j_corr": 0.3995,
+    "landmark_drug_ke_profiles": {
+      "Brefeldin A 0.01 uM": {
+        "top_up": [
+          [
+            "KE11_CellCycle_G2M",
+            0.129
+          ],
+          [
+            "KE10_CellCycle_S",
+            0.114
+          ],
+          [
+            "KE13_Splice_RNA_IFN",
+            0.106
+          ]
+        ],
+        "top_down": [
+          [
+            "KE12_Erythroid_Globin",
+            -0.021
+          ],
+          [
+            "KE07_HeatShock",
+            0.013
+          ],
+          [
+            "KE09_OxStress_AP1",
+            0.017
+          ]
+        ],
+        "n_cells": 1092
+      },
+      "Bardoxolone 0.3 uM": {
+        "top_up": [
+          [
+            "KE05_Proteasome",
+            0.691
+          ],
+          [
+            "KE09_OxStress_AP1",
+            0.522
+          ],
+          [
+            "KE07_HeatShock",
+            0.375
+          ]
+        ],
+        "top_down": [
+          [
+            "KE06_ER_UPR",
+            -0.208
+          ],
+          [
+            "KE03_OXPHOS",
+            0.133
+          ],
+          [
+            "KE08_ATF4_ISR",
+            0.16
+          ]
+        ],
+        "n_cells": 1652
+      },
+      "Doxorubicin 0.1 uM": {
+        "top_up": [
+          [
+            "KE11_CellCycle_G2M",
+            0.18
+          ],
+          [
+            "KE13_Splice_RNA_IFN",
+            0.075
+          ],
+          [
+            "KE09_OxStress_AP1",
+            0.042
+          ]
+        ],
+        "top_down": [
+          [
+            "KE02_MitoRibo",
+            -0.087
+          ],
+          [
+            "KE03_OXPHOS",
+            -0.086
+          ],
+          [
+            "KE08_ATF4_ISR",
+            -0.051
+          ]
+        ],
+        "n_cells": 723
+      },
+      "Pevonedistat 0.1 uM": {
+        "top_up": [
+          [
+            "KE05_Proteasome",
+            0.746
+          ],
+          [
+            "KE09_OxStress_AP1",
+            0.691
+          ],
+          [
+            "KE07_HeatShock",
+            0.383
+          ]
+        ],
+        "top_down": [
+          [
+            "KE06_ER_UPR",
+            -0.366
+          ],
+          [
+            "KE10_CellCycle_S",
+            -0.353
+          ],
+          [
+            "KE11_CellCycle_G2M",
+            -0.338
+          ]
+        ],
+        "n_cells": 1114
+      },
+      "I-BET151 1 uM": {
+        "top_up": [
+          [
+            "KE13_Splice_RNA_IFN",
+            0.414
+          ],
+          [
+            "KE09_OxStress_AP1",
+            0.284
+          ],
+          [
+            "KE10_CellCycle_S",
+            0.114
+          ]
+        ],
+        "top_down": [
+          [
+            "KE08_ATF4_ISR",
+            -0.244
+          ],
+          [
+            "KE06_ER_UPR",
+            -0.229
+          ],
+          [
+            "KE02_MitoRibo",
+            -0.203
+          ]
+        ],
+        "n_cells": 607
+      },
+      "I-BET 762 1 uM": {
+        "top_up": [
+          [
+            "KE13_Splice_RNA_IFN",
+            0.267
+          ],
+          [
+            "KE09_OxStress_AP1",
+            0.233
+          ],
+          [
+            "KE03_OXPHOS",
+            0.075
+          ]
+        ],
+        "top_down": [
+          [
+            "KE11_CellCycle_G2M",
+            -0.264
+          ],
+          [
+            "KE02_MitoRibo",
+            -0.236
+          ],
+          [
+            "KE08_ATF4_ISR",
+            -0.225
+          ]
+        ],
+        "n_cells": 494
+      },
+      "CPI-203 1 uM": {
+        "top_up": [
+          [
+            "KE09_OxStress_AP1",
+            0.447
+          ],
+          [
+            "KE13_Splice_RNA_IFN",
+            0.385
+          ],
+          [
+            "KE10_CellCycle_S",
+            0.03
+          ]
+        ],
+        "top_down": [
+          [
+            "KE06_ER_UPR",
+            -0.481
+          ],
+          [
+            "KE02_MitoRibo",
+            -0.272
+          ],
+          [
+            "KE08_ATF4_ISR",
+            -0.271
+          ]
+        ],
+        "n_cells": 629
+      },
+      "LY-294002 1 uM": {
+        "top_up": [
+          [
+            "KE08_ATF4_ISR",
+            0.391
+          ],
+          [
+            "KE07_HeatShock",
+            0.293
+          ],
+          [
+            "KE06_ER_UPR",
+            0.232
+          ]
+        ],
+        "top_down": [
+          [
+            "KE11_CellCycle_G2M",
+            -0.332
+          ],
+          [
+            "KE03_OXPHOS",
+            -0.225
+          ],
+          [
+            "KE12_Erythroid_Globin",
+            -0.19
+          ]
+        ],
+        "n_cells": 534
+      }
+    }
+  },
+  "task18b_zeroshot_drug_class_retrieval": {
+    "raw_gene_auroc": 0.9775,
+    "raw_ke_auroc": 0.9423,
+    "k562_aop_ising_zeroshot_auroc": 0.917,
+    "cross_batch_n_pairs": 54,
+    "cross_batch_pcc": {
+      "raw": 0.3343,
+      "shrink": 0.3385,
+      "dmso_manifold": 0.315,
+      "k562_aop_plus_dmso": 0.3116
+    }
+  },
+  "task18c_leave_one_drug_out": {
+    "mean_baseline": {
+      "pcc": 0.27315,
+      "mae": 0.05234
+    },
+    "vanilla_ridge": {
+      "pcc": 0.52381,
+      "mae": 0.03988,
+      "pds": 0.6722
+    },
+    "magaop_v2_transfer": {
+      "pcc": 0.72738,
+      "mae": 0.03065,
+      "pds": 0.85714
+    },
+    "p_pcc_vs_ridge": 3.115019353572279e-11,
+    "p_pds_vs_ridge": 7.685308358812079e-08,
+    "dose_response_checks": [
+      {
+        "drug": "Doxorubicin",
+        "doses": [
+          0.009999999776482582,
+          0.10000000149011612
+        ],
+        "true_norm": [
+          0.392,
+          0.96
+        ],
+        "pred_norm": [
+          0.43,
+          0.353
+        ],
+        "direction_match": false
+      },
+      {
+        "drug": "I-BET 762",
+        "doses": [
+          0.10000000149011612,
+          0.30000001192092896,
+          1.0
+        ],
+        "true_norm": [
+          1.334,
+          1.71,
+          2.164
+        ],
+        "pred_norm": [
+          1.22,
+          1.46,
+          2.041
+        ],
+        "direction_match": true
+      },
+      {
+        "drug": "I-BET151",
+        "doses": [
+          0.10000000149011612,
+          0.30000001192092896,
+          1.0
+        ],
+        "true_norm": [
+          1.667,
+          1.963,
+          2.599
+        ],
+        "pred_norm": [
+          1.755,
+          1.95,
+          2.57
+        ],
+        "direction_match": true
+      },
+      {
+        "drug": "LY-294002",
+        "doses": [
+          0.10000000149011612,
+          1.0
+        ],
+        "true_norm": [
+          2.404,
+          2.439
+        ],
+        "pred_norm": [
+          0.862,
+          0.845
+        ],
+        "direction_match": false
+      },
+      {
+        "drug": "Pevonedistat",
+        "doses": [
+          0.009999999776482582,
+          0.029999999329447746,
+          0.10000000149011612
+        ],
+        "true_norm": [
+          0.776,
+          1.175,
+          2.888
+        ],
+        "pred_norm": [
+          0.497,
+          1.092,
+          1.181
+        ],
+        "direction_match": true
+      },
+      {
+        "drug": "Phorbol-12-myristate-13-acetate",
+        "doses": [
+          9.999999747378752e-05,
+          0.0010000000474974513
+        ],
+        "true_norm": [
+          0.784,
+          0.362
+        ],
+        "pred_norm": [
+          0.462,
+          0.396
+        ],
+        "direction_match": true
+      }
+    ]
+  }
+}

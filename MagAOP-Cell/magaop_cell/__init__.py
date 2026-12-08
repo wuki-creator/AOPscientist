@@ -23,9 +23,10 @@ from .model import (
     spectral_rkhs_exact_loo,
 )
 from .rsi import certify_outer_gate, fit_meta_rsi_smooth, run_certified_connected_co_rsi
+from .scgen import energy_distance_and_mmd, project_spd, sample_fullcov_bimodal_cells
 from .trainer import fit_curie_weiss_gate, fit_magaop_v2, train_5fold_neural_magaop
 
-__version__ = "2.0.0"
+__version__ = "2.5.0"
 
 __all__ = [
     "DipoleFieldHead",
@@ -36,6 +37,7 @@ __all__ = [
     "certify_outer_gate",
     "compute_pds",
     "compute_w2_sq",
+    "energy_distance_and_mmd",
     "exact_cis_full_dpcc_mae_loss",
     "exact_cis_pairwise_l1_pds_loss",
     "expand_aop_ke_subspace",
@@ -48,7 +50,9 @@ __all__ = [
     "make_psd_kernels",
     "make_sealed_split",
     "per_target_metrics",
+    "project_spd",
     "run_certified_connected_co_rsi",
+    "sample_fullcov_bimodal_cells",
     "solve_ising_resolvent",
     "spectral_rkhs_exact_loo",
     "train_5fold_neural_magaop",
