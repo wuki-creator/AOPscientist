@@ -74,6 +74,8 @@ def verify_manuscript() -> int:
     assert ms.exists(), f"Missing manuscript: {ms}"
     pdf = PAPER / "MagAOP_Cell_Manuscript.pdf"
     assert pdf.exists() and pdf.read_bytes()[:5] == b"%PDF-", f"Missing or invalid PDF: {pdf}"
+    pptx_file = PAPER / "MagAOP_Cell_Advisor_Presentation.pptx"
+    assert pptx_file.exists() and pptx_file.read_bytes()[:4] == b"PK\x03\x04", f"Missing or invalid PPTX: {pptx_file}"
     text = ms.read_text(encoding="utf-8")
     for bad in ("file:///", "C:/Users", "C:\\Users", "/Users/"):
         assert bad not in text, f"Manuscript contains local absolute path token: {bad}"

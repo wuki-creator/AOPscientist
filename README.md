@@ -5,7 +5,7 @@
 | Pillar | Scope | Manuscript | Formal Proofs (Lean 4.37.0-rc2) | One-Command Verify |
 | :--- | :--- | :--- | :--- | :--- |
 | **Core AOPscientist** | AOP→Virtual-Cell decomposition, 10 registry cases, Jurkat Perturb-seq RSI | [PDF](paper/AOP_Virtual_Cell.pdf) · [Word](paper/AOP_Virtual_Cell.docx) · [TeX](paper/manuscript.txt) | [20 theorems](research/AOP/RSI%E5%BD%A2%E5%BC%8F%E9%AA%8C%E8%AF%81/RiskEvidence.lean) | `python verify_publication.py` |
-| **MagAOP-Cell (v2.5)** | Genome-scale K562 (310k cells) + HepG2 drugs, AOP-Ising dipole physics, `SCGen`, continuous Pareto slider | [PDF](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.pdf) · [Manuscript + Scheme 1 + 9 Figs](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md) | [17 theorems](MagAOP-Cell/proofs/CRD_RSI_Theorems.lean) (**37 total**) | `python MagAOP-Cell/verify_magaop.py` |
+| **MagAOP-Cell (v2.5)** | Genome-scale K562 (310k cells) + HepG2 drugs, AOP-Ising dipole physics, `SCGen`, continuous Pareto slider | [PDF](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.pdf) · [Slides (PPTX)](MagAOP-Cell/paper/MagAOP_Cell_Advisor_Presentation.pptx) · [Manuscript + Scheme 1 + 9 Figs](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md) | [17 theorems](MagAOP-Cell/proofs/CRD_RSI_Theorems.lean) (**37 total**) | `python MagAOP-Cell/verify_magaop.py` |
 
 ---
 
@@ -71,5 +71,5 @@ The conditional VAE implementation carries its original [MIT notice](research/�
 ## Pillar 2 · MagAOP-Cell (v2.5) — Genome-Scale Virtual Cell Extension
 
 Extends `AOPscientist` to **310,385 Replogle K562 cells** (1,835 perturbations, 367 sealed targets, 10 unseen OOD batches) and **35,410 HepG2 drug cells** (35 compounds), backed by **17 additional Lean 4.37.0-rc2 theorems** (37 total):
-- **Headline Benchmarks:** Record K562 `ΔPCC = 0.3572` / strict 38-batch OOD `0.2524` / single-cell `W2² = 0.01292` and continuous single-model Pareto slider (`PDS = 0.6054` at `τ = 0.65`, `0.6222` at `τ = 1.00`); HepG2 Leave-One-Drug-Out `ΔPCC = 0.7274` (`PDS = 0.8571`, $p = 3.1 \times 10^{-11}$); 5,000-gene scaling in `6.0 s`/seed; full-covariance single-cell generation (`SCGen`).
-- **Explore & Verify:** See [`MagAOP-Cell/README.md`](MagAOP-Cell/README.md) · [PDF](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.pdf) · [`MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md`](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md) · run `python MagAOP-Cell/verify_magaop.py`.
+- **Headline Benchmarks:** Record K562 `ΔPCC = 0.3572` / strict 38-batch OOD `0.2524` / single-cell `W2² = 0.01292` and continuous single-model Pareto slider (`PDS = 0.6054` at `τ = 0.65`, `0.6222` at `τ = 1.00`), plus zero-neural `v2.5 Lite` (`5.6 s`/seed, record `W2² = 0.01290`); HepG2 Leave-One-Drug-Out `ΔPCC = 0.7274` (`PDS = 0.8571`, $p = 3.1 \times 10^{-11}$); 5,000-gene scaling in `6.0 s`/seed; full-covariance single-cell generation (`SCGen`).
+- **Explore & Verify:** See [`MagAOP-Cell/README.md`](MagAOP-Cell/README.md) · [PDF](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.pdf) · [Slides (PPTX)](MagAOP-Cell/paper/MagAOP_Cell_Advisor_Presentation.pptx) · [Flowchart](MagAOP-Cell/paper/figures/scheme1_workflow_flowchart.png) · [`MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md`](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md) · run `python MagAOP-Cell/verify_magaop.py`.

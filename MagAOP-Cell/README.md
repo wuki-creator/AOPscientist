@@ -2,7 +2,7 @@
 
 **Physics-informed, zero-leakage virtual cell for unseen genetic and chemical perturbations — uniting control-only AOP-Ising cascade fields, exact Givens-Larmor dipole physics, full-covariance single-cell generation (`SCGen`), and Lean 4-certified RSI.**
 
-[Manuscript (PDF)](paper/MagAOP_Cell_Manuscript.pdf) · [Markdown (Scheme 1 + Figs 1–9)](paper/MagAOP_Cell_Manuscript.md) · [Lean 4 Proofs (17 + 20 = 37 Theorems)](proofs/CRD_RSI_Theorems.lean) · [Benchmark Receipts](results/) · [AOPscientist Root](../README.md)
+[Manuscript (PDF)](paper/MagAOP_Cell_Manuscript.pdf) · [Slides (14-Slide PPTX)](paper/MagAOP_Cell_Advisor_Presentation.pptx) · [Markdown (Scheme 1 + Figs 1–9)](paper/MagAOP_Cell_Manuscript.md) · [Lean 4 Proofs (17 + 20 = 37 Theorems)](proofs/CRD_RSI_Theorems.lean) · [Benchmark Receipts](results/) · [AOPscientist Root](../README.md)
 
 ---
 
@@ -19,6 +19,9 @@ Single Model `predict_at_tau(τ ∈ [0, 1])` / Zero-Knob `GeometricParetoDial`
   ├─► Continuous Precision ↔ PDS Frontier + SCGen Full-Covariance Single Cells
   └─► Certified Co-RSI Gate (Lean 4 Theorem 3: FWER ≤ 0.05, auto-abstains post-saturation)
 ```
+
+![MagAOP-Cell End-to-End Pipeline, Zero-Leakage Physics & Certified RSI Flowchart](paper/figures/scheme1_workflow_flowchart.png)
+*End-to-end 4-stage pipeline (`Scheme 1`): control-only AOP-Ising cascade priors (Stage 1), signed Givens-Larmor dipoles & continuous `τ ∈ [0, 1]` geometric dial (Stage 2), Inner-Select / Outer-Certify RSI backed by 37 Lean 4 theorems (Stage 3), and record benchmarks, 367-gene screens & live-PubMed triage (Stage 4).*
 
 ---
 
@@ -48,7 +51,7 @@ Single Model `predict_at_tau(τ ∈ [0, 1])` / Zero-Knob `GeometricParetoDial`
 ## Quickstart & Verification
 
 ```bash
-# 1. Verify Lean 4 proof receipt (17 theorems), 17 archived JSONs, and manuscript + 9 PNGs (stdlib only)
+# 1. Verify Lean 4 proof receipt (17 theorems), 17 archived JSONs, and manuscript PDF + 10 PNGs (Scheme 1 + Figs 1–9) + PPTX (stdlib only)
 python verify_magaop.py
 
 # 2. Install, run all 7 CPU unit test suites, and run synthetic end-to-end smoke test
@@ -77,7 +80,7 @@ pred_balanced = out["predict_at_tau"](0.65)   # Continuous Pareto slider, zero r
 | `magaop_cell/` | Compact core library: `aop_ising.py`, `model.py`, `trainer.py` (`ParetoSlider`, `GeometricParetoDial`), `scgen.py`, `rsi.py`, `losses.py`, `metrics.py` |
 | `proofs/` | Machine-checked Lean 4.37.0-rc2 proofs (`CRD_RSI_Theorems.lean`, 17 theorems) & SHA-256 receipt |
 | `results/` | Archived 5-seed benchmark JSON receipts (`exp7`–`exp24b`) |
-| `paper/` | Self-contained manuscript (`MagAOP_Cell_Manuscript.pdf`, `MagAOP_Cell_Manuscript.md`) & publication figures (`scheme1`, `fig1`–`fig9`) |
+| `paper/` | Self-contained manuscript (`MagAOP_Cell_Manuscript.pdf`, `MagAOP_Cell_Manuscript.md`), advisor slides (`MagAOP_Cell_Advisor_Presentation.pptx`), & publication figures (`scheme1`, `fig1`–`fig9`) |
 | `scripts/` | `prepare_k562.py` (strictly control-only feature builder) & `run_benchmark.py` (CLI runner) |
 | `verify_magaop.py` | Zero-dependency stdlib verifier for proofs, cross-domain JSON invariants, and figures |
 
