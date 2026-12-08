@@ -26,20 +26,36 @@ REQUIRED_RESULTS = {
 }
 
 
-def verify_lean() -> tuple[int, str]:
-    lean_src = PROOFS / "CRD_RSI_Theorems.lean"
-    receipt = json.loads((PROOFS / "crd_rsi_lean_check.json").read_text(encoding="utf-8"))
-    src_hash = sha256(lean_src.read_bytes()).hexdigest()
-    assert receipt["passed"], "Lean proof receipt did not pass"
-    assert receipt["source_sha256"] == src_hash, f"Lean SHA-256 mismatch: {src_hash} vs {receipt['source_sha256']}"
-    assert all(m.get("severity", 3) > 2 for m in receipt.get("messages", [])), "Lean receipt contains warnings/errors"
+def verify_lean() -> tuple[int, list[str]]:
+    proof_specs = [
+        ("CRD_RSI_Theorems.lean", "crd_rsi_lean_check.json", 17),
+        ("RiskEvidence.lean", "risk_evidence_lean_check.json", 20),
+    ]
+    total_thms = 0
+    hashes: list[str] = []
+    for lean_name, receipt_name, expected_n in proof_specs:
+        lean_src = PROOFS / lean_name
+        receipt = json.loads((PROOFS / receipt_name).read_text(encoding="utf-8"))
+        src_hash = sha256(lean_src.read_bytes()).hexdigest()
+        assert receipt["passed"], f"Lean proof receipt did not pass: {receipt_name}"
+        assert receipt["source_sha256"] == src_hash, (
+            f"Lean SHA-256 mismatch for {lean_name}: {src_hash} vs {receipt['source_sha256']}"
+        )
+        assert all(m.get("severity", 3) > 2 for m in receipt.get("messages", [])), (
+            f"Lean receipt contains warnings/errors: {receipt_name}"
+        )
 
-    code = re.sub(r"/-.*?-/", "", lean_src.read_text(encoding="utf-8"), flags=re.S)
-    code = re.sub(r"--[^\n]*", "", code)
-    assert not re.search(r"\b(sorry|admit|axiom)\b", code), "Forbidden sorry/admit/axiom token in Lean proofs"
-    n_thms = len(re.findall(r"\btheorem\s+\w+", code))
-    assert n_thms == 17, f"Expected 17 theorem declarations, found {n_thms}"
-    return n_thms, src_hash
+        code = re.sub(r"/-.*?-/", "", lean_src.read_text(encoding="utf-8"), flags=re.S)
+        code = re.sub(r"--[^\n]*", "", code)
+        assert not re.search(r"\b(sorry|admit|axiom)\b", code), (
+            f"Forbidden sorry/admit/axiom token in {lean_name}"
+        )
+        n_thms = len(re.findall(r"\btheorem\s+\w+", code))
+        assert n_thms == expected_n, f"Expected {expected_n} theorems in {lean_name}, found {n_thms}"
+        total_thms += n_thms
+        hashes.append(src_hash)
+    assert total_thms == 37, f"Expected 37 total theorems, found {total_thms}"
+    return total_thms, hashes
 
 
 def verify_results() -> int:
@@ -90,13 +106,14 @@ def verify_manuscript() -> int:
 
 
 def main() -> None:
-    n_thms, src_hash = verify_lean()
+    n_thms, src_hashes = verify_lean()
     n_json = verify_results()
     n_figs = verify_manuscript()
     print(
-        f"Verified Lean 4 receipt ({n_thms} theorems, SHA-256 {src_hash[:12]}...), "
+        f"Verified Lean 4 receipts ({n_thms} theorems: 17 + 20, "
+        f"SHA-256 {src_hashes[0][:10]}... / {src_hashes[1][:10]}...), "
         f"{n_json} archived benchmark receipts (cross-domain invariants OK), "
-        f"and manuscript + {n_figs} verified PNG figures."
+        f"and manuscript PDF + {n_figs} verified PNG figures + PPTX."
     )
 
 

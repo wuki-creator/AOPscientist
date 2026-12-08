@@ -175,7 +175,7 @@ Three conceptual principles emerge for next-generation virtual cells. First, **b
 
 **Spectral Kernels, AOP-Ising & Implementation Details.** Control manifolds (within-batch and covariate-residualized across 8,563 genes) are diffused at $k \in \{12,25,45\}$ with exact strictly-PSD PPR Grams; 32 non-overlapping control modules form `AOP-Ising v2` via exact $O(M^3)$ precision inversion ($J = -P/\operatorname{diag}(P)$) and exact hat-matrix LOO MIE calibration. Multi-kernel spectral RKHS spans `poly3`, signed cubic $C^{\circ 3}$, RBF $\gamma \in \{2,5,9,15\}$, and PPR Grams across 6 eigen-bands via closed-form hat-matrix LOO; `v2.5 Lite` prunes redundant neighborhood scales to 7 orthogonal views and applies the zero-knob `GeometricParetoDial` (Box 1, Eq. 3). Full `exp1`–`exp24b` receipts are archived in `MagAOP-Cell/results/` and verified via `python MagAOP-Cell/verify_magaop.py`.
 
-**Machine-Checked Lean 4.37.0-rc2 + Mathlib Proof Index (37 Theorems Total):** 17 theorems in [CRD_RSI_Theorems.lean](../proofs/CRD_RSI_Theorems.lean) (SHA-256 `97a4619f59df9473167e713dfc8450a031e6337b83c10b8975399e8f11c88aef`, zero warnings/`sorry`) + 20 theorems in `research/AOP/RSI形式验证/RiskEvidence.lean`:
+**Machine-Checked Lean 4.37.0-rc2 + Mathlib Proof Index (37 Theorems Total):** 17 theorems in [CRD_RSI_Theorems.lean](../proofs/CRD_RSI_Theorems.lean) (SHA-256 `97a4619f59df9473167e713dfc8450a031e6337b83c10b8975399e8f11c88aef`, zero warnings/`sorry`) + 20 theorems in [RiskEvidence.lean](../proofs/RiskEvidence.lean) (SHA-256 `d26c267ac7f7cd576055f5e2ca1c1a6c9c89e254aa60bd9cc7e0076c5f8a126f`, zero warnings/`sorry`):
 
 | Theorem Family | Lean Declarations (`CRD_RSI_Theorems.lean`) | Core Verified Guarantee |
 | :--- | :--- | :--- |
