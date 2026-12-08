@@ -1,8 +1,7 @@
-"""Full-Covariance & Bimodal Subpopulation Single-Cell Distribution Generator (MagAOP-Cell v2.5-SCGen).
+"""Full-Covariance & Bimodal Single-Cell Distribution Generator (MagAOP-Cell SCGen).
 
-Extends diagonal heteroscedastic dispersion (Theorem 4) to full symmetric positive-definite (SPD)
-multi-gene covariance recovery and 2-component asymmetric bimodal subpopulation generation, with
-exact Energy Distance (Peidli et al. Nature Methods 2024) and multi-scale RBF MMD^2 evaluation.
+Extends diagonal heteroscedastic dispersion (Theorem 4) to SPD multi-gene covariance recovery
+and asymmetric bimodal subpopulation sampling, with Energy Distance and multi-scale RBF MMD^2.
 """
 from __future__ import annotations
 
@@ -12,11 +11,9 @@ import torch
 
 def project_spd(C: np.ndarray, min_eig: float = 1e-4) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
     """Project a symmetric matrix onto the SPD cone via eigendecomposition."""
-    C_sym = 0.5 * (C + C.T)
-    evals, evecs = np.linalg.eigh(C_sym)
+    evals, evecs = np.linalg.eigh(0.5 * (C + C.T))
     evals_c = np.maximum(evals, min_eig)
-    C_spd = evecs @ (evals_c[:, None] * evecs.T)
-    return C_spd, evals_c, evecs
+    return evecs @ (evals_c[:, None] * evecs.T), evals_c, evecs
 
 
 def sample_fullcov_bimodal_cells(
@@ -28,45 +25,23 @@ def sample_fullcov_bimodal_cells(
     n_cells: int = 96,
     rng: np.random.Generator | None = None,
 ) -> tuple[np.ndarray, np.ndarray]:
-    """Generate virtual single cells matching predicted mean, full SPD covariance, and bimodal split.
-
-    Parameters
-    ----------
-    mean : (D,) predicted perturbation mean shift in single-cell state space.
-    ctrl_cov : (D, D) unperturbed control baseline covariance.
-    delta_cov : (D, D) predicted symmetric covariance shift.
-    bimodality_score : scalar excess Sarle bimodality coefficient (>0 triggers 2-mode split).
-    skew_pc1 : predicted skewness along leading covariance eigenvector.
-    n_cells : number of virtual single cells to sample.
-
-    Returns
-    -------
-    cells : (n_cells, D) generated virtual single cells.
-    C_spd : (D, D) SPD-projected predicted covariance matrix.
-    """
-    if rng is None:
-        rng = np.random.default_rng(0)
-    D = len(mean)
+    """Sample virtual single cells directly in the SPD eigenbasis (exact, zero Cholesky)."""
+    rng = np.random.default_rng(0) if rng is None else rng
     C_spd, evals, evecs = project_spd(ctrl_cov + delta_cov, min_eig=1e-4)
-    L_full = np.linalg.cholesky(C_spd + 1e-5 * np.eye(D))
-    Z_std = rng.normal(size=(n_cells, D))
+    Z = rng.normal(size=(n_cells, len(mean)))
 
     bc_excess = float(np.clip(bimodality_score - 0.35, 0.0, 0.30))
     if bc_excess > 0.02:
         pi = float(np.clip(0.5 - 0.15 * np.tanh(float(np.clip(skew_pc1, -1.5, 1.5))), 0.25, 0.75))
-        v1 = evecs[:, -1] * np.sqrt(max(float(evals[-1]), 1e-4))
         sep = min(0.75 * np.sqrt(bc_excess / 0.25), 0.65)
-        shift_a = np.sqrt((1.0 - pi) / pi) * sep * v1
-        shift_b = -np.sqrt(pi / (1.0 - pi)) * sep * v1
+        v1 = evecs[:, -1] * np.sqrt(float(evals[-1]))
         comp = rng.random(n_cells) < pi
-        shrink = np.sqrt(max(1.0 - sep ** 2, 0.35))
-        noise = Z_std @ L_full.T
-        proj = (noise @ evecs[:, -1:]) * evecs[:, -1:].T
-        noise_adj = (noise - proj) + shrink * proj
-        shifts = np.where(comp[:, None], shift_a[None, :], shift_b[None, :])
-        cells = mean[None, :] + shifts + noise_adj
+        shifts = np.where(comp[:, None], np.sqrt((1.0 - pi) / pi), -np.sqrt(pi / (1.0 - pi))) * (sep * v1)
+        Z[:, -1] *= np.sqrt(max(1.0 - sep ** 2, 0.35))
     else:
-        cells = mean[None, :] + Z_std @ L_full.T
+        shifts = 0.0
+
+    cells = mean[None, :] + shifts + (Z * np.sqrt(evals)) @ evecs.T
     return cells.astype(np.float32), C_spd.astype(np.float32)
 
 
@@ -75,27 +50,24 @@ def energy_distance_and_mmd(
     X_gen: np.ndarray,
     device: torch.device | str = "cpu",
 ) -> tuple[float, float]:
-    """Compute exact single-cell Energy Distance and multi-scale RBF MMD^2."""
+    """Compute exact single-cell Energy Distance and 3-scale RBF MMD^2."""
     dev = torch.device(device)
     Xr = torch.tensor(X_real, dtype=torch.float32, device=dev)
     Xg = torch.tensor(X_gen, dtype=torch.float32, device=dev)
-    d_rg = torch.cdist(Xr, Xg, p=2.0)
-    d_rr = torch.cdist(Xr, Xr, p=2.0)
-    d_gg = torch.cdist(Xg, Xg, p=2.0)
+    d_rg, d_rr, d_gg = torch.cdist(Xr, Xg), torch.cdist(Xr, Xr), torch.cdist(Xg, Xg)
     nr, ng = len(Xr), len(Xg)
-    edist = (
-        2.0 * d_rg.mean()
-        - d_rr.sum() / max(nr * (nr - 1), 1)
-        - d_gg.sum() / max(ng * (ng - 1), 1)
-    )
+    edist = 2.0 * d_rg.mean() - d_rr.sum() / max(nr * (nr - 1), 1) - d_gg.sum() / max(ng * (ng - 1), 1)
 
     sq_rg, sq_rr, sq_gg = d_rg ** 2, d_rr ** 2, d_gg ** 2
     med_sq = float(sq_rr.median().item()) + 1e-4
-    mmd2 = 0.0
-    for mult in (0.5, 1.0, 2.0):
-        g = 1.0 / (2.0 * med_sq * mult)
-        k_rg = torch.exp(-g * sq_rg).mean()
-        k_rr = (torch.exp(-g * sq_rr).sum() - nr) / max(nr * (nr - 1), 1)
-        k_gg = (torch.exp(-g * sq_gg).sum() - ng) / max(ng * (ng - 1), 1)
-        mmd2 += float((k_rr + k_gg - 2.0 * k_rg).clamp(min=0.0).item()) / 3.0
+    mmd2 = sum(
+        float(
+            (
+                (torch.exp(-g * sq_rr).sum() - nr) / max(nr * (nr - 1), 1)
+                + (torch.exp(-g * sq_gg).sum() - ng) / max(ng * (ng - 1), 1)
+                - 2.0 * torch.exp(-g * sq_rg).mean()
+            ).clamp(min=0.0).item()
+        )
+        for g in (1.0 / (2.0 * med_sq * mult) for mult in (0.5, 1.0, 2.0))
+    ) / 3.0
     return float(max(edist.item(), 0.0)), float(mmd2)

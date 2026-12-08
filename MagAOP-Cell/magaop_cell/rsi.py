@@ -1,9 +1,9 @@
 """Certified Recursive Self-Improvement (Meta-RSI + Connected Co-RSI v2 + Theorem 3 Outer Gate)."""
 from __future__ import annotations
 
+from itertools import product
 import math
 import numpy as np
-from scipy.optimize import minimize
 from scipy.stats import t as t_dist
 import torch
 
@@ -19,31 +19,15 @@ def certify_outer_gate(
     alpha: float = 0.05,
     k_tests: int = 1,
 ) -> dict[str, float | bool]:
-    """Theorem 3 Outer Certification Gate (one-sided Student-t LCB > 0, FWER <= alpha).
-
-    Guards safely against degenerate sample sizes (n < 2) or zero variance.
-    """
+    """Theorem 3 Outer Certification Gate (one-sided Student-t LCB > 0, FWER <= alpha)."""
     deltas = np.asarray(cand_scores, dtype=np.float64) - np.asarray(inc_scores, dtype=np.float64)
-    n = len(deltas)
+    n, alpha_eff = len(deltas), alpha / max(k_tests, 1)
     if n < 2:
-        return dict(promoted=False, n=n, mean_delta=0.0, se=0.0, lcb=0.0, alpha_eff=alpha / max(k_tests, 1))
+        return dict(promoted=False, n=n, mean_delta=0.0, se=0.0, lcb=0.0, alpha_eff=alpha_eff)
     mean_d = float(deltas.mean())
-    sd_d = float(deltas.std(ddof=1))
-    se_d = sd_d / math.sqrt(n)
-    alpha_eff = alpha / max(k_tests, 1)
-    if se_d <= 1e-12:
-        lcb = mean_d
-    else:
-        t_crit = float(t_dist.ppf(1.0 - alpha_eff, df=n - 1))
-        lcb = mean_d - t_crit * se_d
-    return dict(
-        promoted=bool(lcb > 0.0),
-        n=n,
-        mean_delta=mean_d,
-        se=se_d,
-        lcb=lcb,
-        alpha_eff=alpha_eff,
-    )
+    se_d = float(deltas.std(ddof=1)) / math.sqrt(n)
+    lcb = mean_d if se_d <= 1e-12 else mean_d - float(t_dist.ppf(1.0 - alpha_eff, df=n - 1)) * se_d
+    return dict(promoted=bool(lcb > 0.0), n=n, mean_delta=mean_d, se=se_d, lcb=lcb, alpha_eff=alpha_eff)
 
 
 def fit_meta_rsi_smooth(
@@ -55,11 +39,7 @@ def fit_meta_rsi_smooth(
     steps: int = 120,
     lr: float = 0.05,
 ) -> tuple[np.ndarray, float]:
-    """Smooth differentiable Meta-RSI calibration on Inner panel I.
-
-    Replaces discontinuous step-function compute_pds inside SLSQP with the smooth
-    bounded pairwise L1-PDS surrogate (fixes Auditor #1's zero-gradient bug).
-    """
+    """Smooth differentiable Meta-RSI simplex calibration on Inner panel I."""
     K = head_preds_in.shape[0]
     P_t = torch.tensor(head_preds_in, dtype=torch.float32)
     D_t = torch.tensor(dec_in, dtype=torch.float32)
@@ -71,8 +51,7 @@ def fit_meta_rsi_smooth(
     opt = torch.optim.Adam([g_logits, d_raw], lr=lr)
 
     for _ in range(steps):
-        g = torch.softmax(g_logits, dim=0)
-        d_s = 0.35 * torch.sigmoid(d_raw)
+        g, d_s = torch.softmax(g_logits, dim=0), 0.35 * torch.sigmoid(d_raw)
         pred = torch.einsum("k,kng->ng", g, P_t) + d_s * D_t
         loss = exact_cis_full_dpcc_mae_loss(pred, y_t, cis_t, cos_w=1.0, l1_w=0.40, unshifted_w=0.02)
         if pds_weight > 0.0:
@@ -83,9 +62,7 @@ def fit_meta_rsi_smooth(
         opt.step()
 
     with torch.no_grad():
-        g_opt = torch.softmax(g_logits, dim=0).cpu().numpy().astype(np.float64)
-        d_opt = float((0.35 * torch.sigmoid(d_raw)).item())
-    return g_opt, d_opt
+        return torch.softmax(g_logits, dim=0).cpu().numpy().astype(np.float64), float((0.35 * torch.sigmoid(d_raw)).item())
 
 
 def run_certified_connected_co_rsi(
@@ -104,76 +81,59 @@ def run_certified_connected_co_rsi(
     protect_pds: bool = False,
     device: torch.device | str = "cpu",
 ) -> tuple[np.ndarray, dict]:
-    """Certified Connected-KE Exact-LOO Co-RSI v2 + Empirical-Bayes Gene Shrinkage + Theorem 3 Outer Gate."""
+    """Certified Connected-KE Exact-LOO Co-RSI v2 + Empirical-Bayes Shrinkage + Theorem 3 Gate."""
     mu_y = y_all[tr].mean(axis=0)
     res_loo = (y_all[tr] - base_loo).astype(np.float64)
 
-    # 1. Expand AOP KE subspace from genuine Exact-LOO residuals (Theorem 6b)
+    # 1-2. Expand AOP KE subspace from exact-LOO residuals (Theorem 6b) & fit residual RKHS
     M_exp = expand_aop_ke_subspace(M_aop, res_loo, n_new=n_new_ke)
-    mie_exp = np.concatenate([c @ M_exp for c in coreg_list], axis=1)
-    h_aop_exp, J_exp = build_aop_ising_v2_field(mie_exp, y_all[tr], tr, M_exp, ridge_cal=14.0)
-
-    # 2. Exact-LOO Spectral RKHS on expanded connected AOP-Ising residuals
-    k_aop = make_psd_kernels(h_aop_exp, tr)["rbf25"]
-    bands = adaptive_spectral_bands(y_all.shape[1])
+    h_aop_exp, J_exp = build_aop_ising_v2_field(
+        np.concatenate([c @ M_exp for c in coreg_list], axis=1), y_all[tr], tr, M_exp, ridge_cal=14.0
+    )
+    Ka, Kt = make_psd_kernels(h_aop_exp, tr)["rbf25"]
     za_aop, _, _, _, _ = spectral_rkhs_exact_loo(
-        k_aop[0], k_aop[1], res_loo @ U_Y, device=device, bands=bands
+        Ka, Kt, res_loo @ U_Y, device=device, bands=adaptive_spectral_bands(y_all.shape[1])
     )
     r_aop_all = za_aop @ U_Y.T
 
     # 3. Empirical-Bayes per-gene shrinkage strictly on tr LOO
-    dl = base_loo - mu_y[None, :]
-    dt = y_all[tr] - mu_y[None, :]
-    num_g = np.sum(dl * dt, axis=0)
+    dl, dt = base_loo - mu_y[None, :], y_all[tr] - mu_y[None, :]
     den_g = np.sum(dl * dl, axis=0)
     prior_s = float(np.median(den_g)) * 0.8 + 1e-4
-    a_eb = np.clip((num_g + prior_s) / (den_g + prior_s), 0.78, 1.28)
+    a_eb = np.clip((np.sum(dl * dt, axis=0) + prior_s) / (den_g + prior_s), 0.78, 1.28)
     eb_pred = mu_y[None, :] + (base_pred - mu_y[None, :]) * a_eb[None, :]
 
-    # 4. Inner Panel I candidate selection
-    cis_in = None if cis_all is None else cis_all[inner]
-    cis_out = None if cis_all is None else cis_all[outer]
-    inc_in = per_target_metrics(base_pred[inner], y_all[inner], cis_in)
-    inc_pds = float(compute_pds(base_pred[inner], y_all[inner], cis_in).mean())
-    best_sc = float(inc_in[:, 0].mean()) + (0.20 * inc_pds if protect_pds else 0.0)
-    best_cand = base_pred.copy()
-    best_cfg = dict(eb=0.0, w_aop=0.0, w_aux=0.0)
+    def _score(pred: np.ndarray, idx: np.ndarray):
+        cis_s = None if cis_all is None else cis_all[idx]
+        m = per_target_metrics(pred[idx], y_all[idx], cis_s)
+        pds = compute_pds(pred[idx], y_all[idx], cis_s) if protect_pds else np.zeros(len(idx))
+        return m, pds, m[:, 0] + (0.20 * pds if protect_pds else 0.0)
 
-    aux_grid = (0.0, 0.08, 0.16) if (aux_high_pds_pred is not None and protect_pds) else (
-        (0.0, 0.05) if aux_high_pds_pred is not None else (0.0,)
+    # 4. Inner Panel I candidate selection
+    inc_m, inc_pds_v, inc_s = _score(base_pred, inner)
+    inc_mae, inc_pds = float(inc_m[:, 1].mean()), float(inc_pds_v.mean())
+    best_sc, best_cand, best_cfg = float(inc_s.mean()), base_pred, dict(eb=0.0, w_aop=0.0, w_aux=0.0)
+
+    aux_grid = (
+        (0.0, 0.08, 0.16) if (aux_high_pds_pred is not None and protect_pds)
+        else ((0.0, 0.05) if aux_high_pds_pred is not None else (0.0,))
     )
-    for eb_m in (0.0, 0.5, 1.0):
-        b0 = (1.0 - eb_m) * base_pred + eb_m * eb_pred
-        for w_aop in (0.0, 0.25, 0.50, 0.80, 1.0):
-            for w_aux in aux_grid:
-                if eb_m == 0.0 and w_aop == 0.0 and w_aux == 0.0:
-                    continue
-                cand = b0 + w_aop * r_aop_all
-                if aux_high_pds_pred is not None and w_aux > 0.0:
-                    cand = (1.0 - w_aux) * cand + w_aux * aux_high_pds_pred
-                m_in = per_target_metrics(cand[inner], y_all[inner], cis_in)
-                if m_in[:, 1].mean() <= inc_in[:, 1].mean() * (1.005 if protect_pds else 1.002):
-                    pds_c = float(compute_pds(cand[inner], y_all[inner], cis_in).mean())
-                    sc = float(m_in[:, 0].mean()) + (0.20 * pds_c if protect_pds else 0.0)
-                    if (not protect_pds or pds_c >= inc_pds - 0.002) and sc > best_sc:
-                        best_sc = sc
-                        best_cand = cand
-                        best_cfg = dict(eb=eb_m, w_aop=w_aop, w_aux=w_aux)
+    for eb_m, w_aop, w_aux in product((0.0, 0.5, 1.0), (0.0, 0.25, 0.50, 0.80, 1.0), aux_grid):
+        if eb_m == w_aop == w_aux == 0.0:
+            continue
+        cand = (1.0 - eb_m) * base_pred + eb_m * eb_pred + w_aop * r_aop_all
+        if aux_high_pds_pred is not None and w_aux > 0.0:
+            cand = (1.0 - w_aux) * cand + w_aux * aux_high_pds_pred
+        m_in, pds_in, sc_v = _score(cand, inner)
+        if m_in[:, 1].mean() <= inc_mae * (1.005 if protect_pds else 1.002):
+            if (not protect_pds or pds_in.mean() >= inc_pds - 0.002) and sc_v.mean() > best_sc:
+                best_sc, best_cand, best_cfg = float(sc_v.mean()), cand, dict(eb=eb_m, w_aop=w_aop, w_aux=w_aux)
 
     # 5. Outer Panel O Theorem 3 Certification Gate (K=1, FWER <= 0.05)
-    inc_out = per_target_metrics(base_pred[outer], y_all[outer], cis_out)
-    cand_out = per_target_metrics(best_cand[outer], y_all[outer], cis_out)
-    if protect_pds:
-        s_inc = inc_out[:, 0] + 0.20 * compute_pds(base_pred[outer], y_all[outer], cis_out)
-        s_cnd = cand_out[:, 0] + 0.20 * compute_pds(best_cand[outer], y_all[outer], cis_out)
-    else:
-        s_inc, s_cnd = inc_out[:, 0], cand_out[:, 0]
-
-    gate = certify_outer_gate(s_inc, s_cnd, alpha=0.05, k_tests=1)
-    has_change = best_cfg["eb"] > 0 or best_cfg["w_aop"] > 0 or best_cfg["w_aux"] > 0
+    has_change = any(v > 0.0 for v in best_cfg.values())
+    gate = certify_outer_gate(_score(base_pred, outer)[2], _score(best_cand, outer)[2], alpha=0.05, k_tests=1) if has_change else dict(promoted=False, mean_delta=0.0, lcb=0.0)
     promoted = bool(has_change and gate["promoted"])
-    final_pred = best_cand if promoted else base_pred
-    return final_pred, dict(
+    return (best_cand if promoted else base_pred), dict(
         promoted=promoted,
         outer_delta=round(float(gate["mean_delta"]), 6),
         outer_lcb=round(float(gate["lcb"]), 6),
