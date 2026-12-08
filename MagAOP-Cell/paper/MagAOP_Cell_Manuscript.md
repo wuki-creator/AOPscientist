@@ -18,7 +18,7 @@ Predicting how an unseen genetic or chemical perturbation reshapes single-cell g
 
 Two structural roadblocks have stalled progress. First, deep perturbation models routinely fail to surpass regularized linear baselines on genome-scale Perturb-seq [5, 6] because high-dimensional readouts ($G \gg N$) reward shrinkage toward shared global stress modes, collapsing target-specific perturbation discrimination (PDS). Second, uncertified recursive self-improvement (RSI) loops suffer from *in-sample residual collapse* and false-promotion inflation when repeatedly selecting candidates on fixed validation panels—a selective-inference failure analogous to challenges tackled by prediction-powered inference [7].
 
-We resolve both obstacles with **`MagAOP-Cell`** (`v1` $\to$ `v2.5`), a modular, backbone-agnostic virtual cell uniting control-only AOP-Ising cascade priors, signed magnetic-dipole physics with exact 2D Givens Larmor rotation, zero-overfit spectral multi-kernel RKHS, and formally certified RSI. Every mathematical guarantee is machine-checked in Lean 4.37.0-rc2 + Mathlib (37 theorems; full proof index and cryptographic seals in Methods).
+We resolve both obstacles with **`MagAOP-Cell`** (`v1` $\to$ `v2.5`), a modular, backbone-agnostic virtual cell uniting control-only AOP-Ising cascade priors, signed magnetic-dipole physics with exact 2D Givens Larmor rotation, zero-overfit spectral multi-kernel RKHS, and formally certified RSI (**Scheme 1**). Every mathematical guarantee is machine-checked in Lean 4.37.0-rc2 + Mathlib (37 theorems; full proof index and cryptographic seals in Methods).
 
 ---
 
@@ -37,6 +37,9 @@ All core guarantees below are machine-checked in **Lean 4.37.0-rc2 + Mathlib** (
 3. **Spectral Multi-Kernel Fusion, Continuous Geometric Dial & Certified RSI Gate (Theorems 1–3, 6–8):**
    $$\hat{\mathbf{y}}_\tau(p) = \mu_y + \sum_{j=1}^{G} \bigl(R_j^2\bigr)^{-\tau\,\tilde{c}_p\,\frac{R_j^2}{R_j^2 + R_{\text{tot}}^2}}\hat{z}_j(p)\,u_j, \qquad \text{Promote iff } L_t = \overline{\Delta s}_t - t_{1-\alpha_t}\frac{\hat{\sigma}_t}{\sqrt{|\mathcal{O}_t|}} > 0 \implies \text{FWER} \le \alpha$$
    Unites exact-LOO spectral RKHS fields, `AOP-Ising v2`, and optional cross-fitted neural dipole backbones with a continuous $\tau \in [0,1]$ Pareto dial (whose zero-knob geometric form interpolates exact Bayes MMSE at $\tau=0$, Bures–Wasserstein variance-matching at $\tau=0.5$, and $L_1$-Voronoi de-shrinkage at $\tau=1$), guarded by an Inner-Select ($\mathcal{I}$) / Outer-Certify ($\mathcal{O}$, $K=1$) gate enforcing $\text{FWER} \le 0.05$, geometric contraction $\mathcal{R}(f^{(T)}) \le \mathcal{R}(f^{(0)})\exp(-\sum_t \rho_t^2)$, and post-saturation abstention.
+
+![Scheme 1: End-to-End MagAOP-Cell Pipeline, Zero-Leakage Physics & Certified RSI Flowchart](figures/scheme1_workflow_flowchart.png)
+*Scheme 1. End-to-end `MagAOP-Cell` workflow flowchart across four stages: zero-leakage sealed inputs and control-only AOP-Ising cascade priors (Stage 1), signed magnetic-dipole physics, 6-band spectral RKHS, continuous geometric dial $\tau \in [0,1]$, and full-covariance `SCGen` (Stage 2), Inner-Select / Outer-Certify RSI backed by 37 Lean 4 theorems (Stage 3), and record benchmarks, zero-shot biological discovery, and live-PubMed triage (Stage 4).*
 
 ---
 

@@ -5,7 +5,7 @@
 | Pillar | Scope | Manuscript | Formal Proofs (Lean 4.37.0-rc2) | One-Command Verify |
 | :--- | :--- | :--- | :--- | :--- |
 | **Core AOPscientist** | AOP→Virtual-Cell decomposition, 10 registry cases, Jurkat Perturb-seq RSI | [PDF](paper/AOP_Virtual_Cell.pdf) · [Word](paper/AOP_Virtual_Cell.docx) · [TeX](paper/manuscript.txt) | [20 theorems](research/AOP/RSI%E5%BD%A2%E5%BC%8F%E9%AA%8C%E8%AF%81/RiskEvidence.lean) | `python verify_publication.py` |
-| **MagAOP-Cell (v2.5)** | Genome-scale K562 (310k cells) + HepG2 drugs, AOP-Ising dipole physics, `SCGen`, continuous Pareto slider | [PDF](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.pdf) · [Manuscript + 9 Figs](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md) | [17 theorems](MagAOP-Cell/proofs/CRD_RSI_Theorems.lean) (**37 total**) | `python MagAOP-Cell/verify_magaop.py` |
+| **MagAOP-Cell (v2.5)** | Genome-scale K562 (310k cells) + HepG2 drugs, AOP-Ising dipole physics, `SCGen`, continuous Pareto slider | [PDF](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.pdf) · [Manuscript + Scheme 1 + 9 Figs](MagAOP-Cell/paper/MagAOP_Cell_Manuscript.md) | [17 theorems](MagAOP-Cell/proofs/CRD_RSI_Theorems.lean) (**37 total**) | `python MagAOP-Cell/verify_magaop.py` |
 
 ---
 

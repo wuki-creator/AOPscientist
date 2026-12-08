@@ -79,7 +79,7 @@ def verify_manuscript() -> int:
         assert bad not in text, f"Manuscript contains local absolute path token: {bad}"
 
     refs = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", text)
-    assert len(refs) == 9, f"Expected 9 figure references in manuscript, found {len(refs)}"
+    assert len(refs) == 10, f"Expected 10 figure/scheme references in manuscript, found {len(refs)}"
     for rel in refs:
         p = (ms.parent / rel).resolve()
         assert p.exists(), f"Broken figure link: {rel}"
