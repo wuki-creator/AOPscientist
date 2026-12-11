@@ -101,6 +101,68 @@ def compute_w2_sq(
     ctrl_var: np.ndarray,
 ) -> float:
     """Diagonal Gaussian Wasserstein-2 squared distance (Theorem 4)."""
+    # identical clipping range on both sides (the model head is bounded to [-2, 2] by construction)
     true_std = np.sqrt(ctrl_var[None, :] * np.exp(np.clip(true_logvar, -6.0, 6.0)))
-    pred_std = np.sqrt(ctrl_var[None, :] * np.exp(np.clip(pred_logvar, -2.0, 2.0)))
+    pred_std = np.sqrt(ctrl_var[None, :] * np.exp(np.clip(pred_logvar, -6.0, 6.0)))
     return float(np.mean((pred_mean - true_mean) ** 2 + (pred_std - true_std) ** 2))
+
+
+def make_cv_split(
+    target_ids: np.ndarray,
+    fold: int,
+    n_folds: int = 5,
+) -> tuple[np.ndarray, np.ndarray, np.ndarray, np.ndarray]:
+    """Hash-ordered K-fold split over perturbations: every perturbation is tested exactly once.
+
+    Returns (tr, inner, outer, test); inner/outer are disjoint calibration panels drawn from the
+    non-test perturbations with a fold-specific seed.
+    """
+    order = np.argsort(np.asarray(target_ids))
+    test = order[fold::n_folds]
+    rest = np.setdiff1d(order, test)
+    perm = np.random.default_rng(fold).permutation(rest)
+    m = max(2, len(perm) // 8)
+    return perm[2 * m :], perm[:m], perm[m : 2 * m], test
+
+
+def _pearson_rows(a: np.ndarray, b: np.ndarray) -> np.ndarray:
+    a = a - a.mean(axis=1, keepdims=True)
+    b = b - b.mean(axis=1, keepdims=True)
+    den = np.linalg.norm(a, axis=1) * np.linalg.norm(b, axis=1)
+    return np.divide((a * b).sum(axis=1), den, out=np.zeros(len(a)), where=den > 1e-12)
+
+
+def extended_metrics(
+    pred: np.ndarray,
+    y: np.ndarray,
+    ref_mean: np.ndarray,
+    cis: np.ndarray | None = None,
+    n_de: int = 20,
+) -> dict[str, np.ndarray]:
+    """Per-perturbation metrics that are robust to the systematic (average) perturbation effect.
+
+    * ``pearson_delta``      Pearson(pred, y) over all read-out genes (= dPCC, cis gene removed)
+    * ``pearson_delta_de``   Pearson over the ``n_de`` genes with the largest |true effect|
+    * ``direction_de``       fraction of those genes whose sign is predicted correctly
+    * ``centered_pearson``   Pearson(pred - ref_mean, y - ref_mean): the Systema-style score that
+                             credits only perturbation-specific signal beyond the training mean
+    * ``mse``                mean squared error
+    """
+    pred, y = np.asarray(pred, np.float64), np.asarray(y, np.float64)
+    N, G = y.shape
+    valid = np.ones((N, G), dtype=bool)
+    if cis is not None:
+        c = np.asarray(cis)
+        ok = (c >= 0) & (c < G)
+        valid[np.flatnonzero(ok), c[ok]] = False
+    out = {k: np.zeros(N) for k in ("pearson_delta", "pearson_delta_de", "direction_de", "centered_pearson", "mse")}
+    for i in range(N):
+        v = valid[i]
+        p, t, r = pred[i, v], y[i, v], ref_mean[v]
+        top = np.argsort(-np.abs(t))[: min(n_de, len(t))]
+        out["pearson_delta"][i] = _pearson_rows(p[None], t[None])[0]
+        out["pearson_delta_de"][i] = _pearson_rows(p[None, top], t[None, top])[0]
+        out["direction_de"][i] = float(np.mean(np.sign(p[top]) == np.sign(t[top])))
+        out["centered_pearson"][i] = _pearson_rows((p - r)[None], (t - r)[None])[0]
+        out["mse"][i] = float(np.mean((p - t) ** 2))
+    return out

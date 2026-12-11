@@ -1,0 +1,17 @@
+{
+  "frozen_at": "2026-12-11T02:17:03+00:00",
+  "primary_output": "precision_corsi",
+  "external_datasets_untouched": [
+    "Norman2019 (K562 CRISPRa, singles + pairs)",
+    "Adamson2016 (K562 CRISPRi UPR screen)",
+    "Replogle2022 RPE1 essential (CRISPRi)"
+  ],
+  "protocol": "5-fold hash-ordered CV over perturbations; epochs=95; backbone=vae; no tuning on external data",
+  "sha256": {
+    "aop_ising.py": "020d56f928271ac85c1ec2c7f8beafa1b5b536b331dca5be0111a2f0876d85ab",
+    "losses.py": "f000beac2beb229eb69e4071434b9628ec1110cf902a3e7ea143418c6f4c2b89",
+    "model.py": "1cb92586a35cf8f24b359e63c090dd01ac4252064865b9098aa71de953697581",
+    "rsi.py": "3f723f1f65020714f98f0269586e84d98b6d97f4552d7473ced20b7238569faa",
+    "trainer.py": "ef188ce8c50041669d81cd2c17853c11653258f7017db89c3f390c001e24e431"
+  }
+}
