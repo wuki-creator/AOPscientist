@@ -1,4 +1,8 @@
-# MagAOP-Cell (v2.5)
+# MagAOP-Cell
+
+See the [control and ontology benchmark](CONTROL.md) for a CPU model, batch-restricted preprocessing and matched baseline comparisons. The v2.5 release below is retained for historical replication. Its batch holdout used a readout panel selected using controls across all batches. Its HepG2 experiment supplied part of the treated expression profile as input.
+
+## Historical v2.5 release
 
 **Physics-informed, zero-leakage virtual cell for unseen genetic and chemical perturbations — uniting control-only AOP-Ising cascade fields, exact Givens-Larmor dipole physics, full-covariance single-cell generation (`SCGen`), and Lean 4-certified RSI.**
 

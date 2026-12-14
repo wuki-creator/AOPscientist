@@ -13,11 +13,13 @@ def ridge_loo(X: np.ndarray, y: np.ndarray, tr: np.ndarray,
               lams: tuple[float, ...] = (1e-2, 1e-1, 1.0, 10.0, 100.0, 1e3, 1e4)) -> tuple[np.ndarray, float]:
     """Linear (ridge) map from a perturbation embedding to its effect; lambda chosen by exact LOO on `tr`.
 
-    This is the linear baseline of Ahlmann-Eltze, Huber & Anders (Nat. Methods 2025) with the
-    perturbation embedding supplied by `X` (e.g. control co-expression PCA of the target gene).
+    This reference implementation uses the supplied embedding and an unpenalized intercept.
     """
-    mu_x, mu_y = X[tr].mean(0), y[tr].mean(0)
-    Xc, Yc = (X - mu_x).astype(np.float64), (y[tr] - mu_y).astype(np.float64)
+    if len(tr) < 2 or not len(lams) or any(not np.isfinite(a) or a <= 0 for a in lams):
+        raise ValueError("Need at least two training rows and finite positive penalties")
+    X, Y_train = np.asarray(X, np.float64), np.asarray(y[tr], np.float64)
+    mu_x, mu_y = X[tr].mean(0), Y_train.mean(0)
+    Xc, Yc = X - mu_x, Y_train - mu_y
     Xt = Xc[tr]
     U, s, Vt = np.linalg.svd(Xt, full_matrices=False)
     UtY = U.T @ Yc
@@ -25,8 +27,9 @@ def ridge_loo(X: np.ndarray, y: np.ndarray, tr: np.ndarray,
     for lam in lams:
         d = s ** 2 / (s ** 2 + lam)
         fit = U @ (d[:, None] * UtY)
-        h = np.sum(U ** 2 * d[None, :], axis=1)
-        loo = (Yc - fit) / np.maximum(1.0 - h, 1e-6)[:, None]
+        # Centering fits an intercept. Its leverage must be deleted along with each row.
+        h = 1.0 / len(tr) + np.sum(U ** 2 * d[None, :], axis=1)
+        loo = (Yc - fit) / np.maximum(1.0 - h, np.finfo(float).eps)[:, None]
         mse = float(np.mean(loo ** 2))
         if mse < best[0]:
             best = (mse, lam)

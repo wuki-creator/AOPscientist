@@ -1,4 +1,14 @@
-# AOPscientist · MagAOP-Cell (v2.5)
+# AOPscientist · MagAOP-Cell
+
+## Predicting held-out CRISPRi responses
+
+[Reproducible benchmark and CPU implementation](MagAOP-Cell/CONTROL.md) · [Model](MagAOP-Cell/magaop_cell/control_stack.py) · [Tests](MagAOP-Cell/tests/test_control_stack.py)
+
+This branch adds a separate control and Gene Ontology kernel model. It evaluates target holdout, functional group holdout and batch shift, with feature-matched linear controls and paired uncertainty. Training batches determine the readout genes. The original v2.5 model files remain frozen.
+
+## Historical v2.5 release
+
+The claims, slides and numbers below describe the original experiments. Treat them as archival. The archive verifier checks stored artifacts, and does not rerun training or establish biological causality. The original readout selection used all batches. HepG2 prediction used a measured subset of the treated response. See [interpretation limits](MagAOP-Cell/CONTROL.md#interpretation).
 
 **Physics-informed, zero-leakage virtual cell for unseen genetic and chemical perturbations — uniting control-only AOP-Ising cascade fields, exact Givens-Larmor dipole physics, full-covariance single-cell generation (`SCGen`), and Lean 4-certified RSI.**
 

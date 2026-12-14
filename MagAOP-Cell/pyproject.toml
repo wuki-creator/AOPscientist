@@ -18,7 +18,8 @@ dependencies = [
 
 [project.optional-dependencies]
 data = ["h5py>=3.8"]
-dev = ["pytest>=7.0"]
+dev = ["pytest>=7.0", "h5py>=3.8"]
+figures = ["matplotlib>=3.7"]
 
 [tool.setuptools.packages.find]
 where = ["."]
