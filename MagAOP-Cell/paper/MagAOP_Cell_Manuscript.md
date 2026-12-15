@@ -1,9 +1,9 @@
 # Pathway-informed spectral-neural perturbation prediction with out-of-fold certification
 
-[Author 1 Name]¹\*, [Author 2 Name]¹, [Corresponding Author Name]¹\*
+Zizhuo Wu¹\*
 
-¹[Department / Institution Placeholder, City, Country]  
-\*e-mail: [corresponding.author@institution.edu]
+¹Shenzhen Huahaili Biotechnology Co., Ltd. (深圳华海丽生物科技有限公司), Shenzhen, China  
+\*e-mail: wuzizhuosysu@sina.com
 
 ---
 
@@ -177,15 +177,15 @@ Source code, SHA-256 frozen model manifest (`FROZEN.json`), unit tests (`pytest`
 
 ## Acknowledgements and AI disclosure
 
-[Funding and institutional acknowledgements placeholder.] Portions of code engineering, external evaluation pipeline scripting, figure generation, and manuscript editing were assisted by an AI coding assistant (Google Antigravity / Gemini); all experimental outputs, frozen checksums, statistical summaries, and scientific claims were independently verified against raw benchmark artifacts in `results/external/`.
+Portions of code engineering, external evaluation pipeline scripting, figure generation, and manuscript editing were assisted by an AI coding assistant (Google Antigravity / Gemini); all experimental outputs, frozen checksums, statistical summaries, and scientific claims were independently verified by the author against raw benchmark artifacts in `results/external/`.
 
 ## Author contributions
 
-[Author 1 Name] and [Corresponding Author Name] conceived the study, directed computational experiments, verified all statistical analyses, and approved the final manuscript.
+Z.W. conceived the study, performed and verified all computational experiments and statistical analyses, and wrote and approved the manuscript.
 
 ## Competing interests
 
-The authors declare no competing interests.
+Z.W. is an employee of Shenzhen Huahaili Biotechnology Co., Ltd. The author declares no other competing interests.
 
 ---
 
