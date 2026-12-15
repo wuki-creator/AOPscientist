@@ -1,0 +1,578 @@
+{
+  "dixit2016": {
+    "key": "dixit2016",
+    "doi": "10.1016/j.cell.2016.11.038",
+    "title": "Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens",
+    "authors": "Dixit, A. et al.",
+    "journal": "Cell",
+    "year": "2016",
+    "citation": "Dixit, A. et al. Perturb-Seq: Dissecting Molecular Circuits with Scalable Single-Cell RNA Profiling of Pooled Genetic Screens. *Cell* **167**, 1853–1866.e17 (2016)."
+  },
+  "adamson2016": {
+    "key": "adamson2016",
+    "doi": "10.1016/j.cell.2016.11.048",
+    "title": "A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response",
+    "authors": "Adamson, B. et al.",
+    "journal": "Cell",
+    "year": "2016",
+    "citation": "Adamson, B. et al. A Multiplexed Single-Cell CRISPR Screening Platform Enables Systematic Dissection of the Unfolded Protein Response. *Cell* **167**, 1867–1882.e21 (2016)."
+  },
+  "jaitin2016": {
+    "key": "jaitin2016",
+    "doi": "10.1016/j.cell.2016.11.039",
+    "title": "Dissecting Immune Circuits by Linking CRISPR-Pooled Screens with Single-Cell RNA-Seq",
+    "authors": "Jaitin, D. A. et al.",
+    "journal": "Cell",
+    "year": "2016",
+    "citation": "Jaitin, D. A. et al. Dissecting Immune Circuits by Linking CRISPR-Pooled Screens with Single-Cell RNA-Seq. *Cell* **167**, 1883–1896.e15 (2016)."
+  },
+  "datlinger2017": {
+    "key": "datlinger2017",
+    "doi": "10.1038/nmeth.4177",
+    "title": "Pooled CRISPR screening with single-cell transcriptome readout",
+    "authors": "Datlinger, P. et al.",
+    "journal": "Nature Methods",
+    "year": "2017",
+    "citation": "Datlinger, P. et al. Pooled CRISPR screening with single-cell transcriptome readout. *Nat. Methods* **14**, 297–301 (2017)."
+  },
+  "replogle2020": {
+    "key": "replogle2020",
+    "doi": "10.1038/s41587-020-0470-y",
+    "title": "Combinatorial single-cell CRISPR screens by direct guide RNA capture and targeted sequencing",
+    "authors": "Replogle, J. M. et al.",
+    "journal": "Nature Biotechnology",
+    "year": "2020",
+    "citation": "Replogle, J. M. et al. Combinatorial single-cell CRISPR screens by direct guide RNA capture and targeted sequencing. *Nat. Biotechnol.* **38**, 954–961 (2020)."
+  },
+  "replogle2022": {
+    "key": "replogle2022",
+    "doi": "10.1016/j.cell.2022.05.013",
+    "title": "Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq",
+    "authors": "Replogle, J. M. et al.",
+    "journal": "Cell",
+    "year": "2022",
+    "citation": "Replogle, J. M. et al. Mapping information-rich genotype-phenotype landscapes with genome-scale Perturb-seq. *Cell* **185**, 2559–2575.e28 (2022)."
+  },
+  "norman2019": {
+    "key": "norman2019",
+    "doi": "10.1126/science.aax4438",
+    "title": "Exploring genetic interaction manifolds constructed from rich single-cell phenotypes",
+    "authors": "Norman, T. M. et al.",
+    "journal": "Science",
+    "year": "2019",
+    "citation": "Norman, T. M. et al. Exploring genetic interaction manifolds constructed from rich single-cell phenotypes. *Science* **365**, 786–793 (2019)."
+  },
+  "gasperini2019": {
+    "key": "gasperini2019",
+    "doi": "10.1016/j.cell.2018.11.029",
+    "title": "A Genome-wide Framework for Mapping Gene Regulation via Cellular Genetic Screens",
+    "authors": "Gasperini, M. et al.",
+    "journal": "Cell",
+    "year": "2019",
+    "citation": "Gasperini, M. et al. A Genome-wide Framework for Mapping Gene Regulation via Cellular Genetic Screens. *Cell* **176**, 377–390.e19 (2019)."
+  },
+  "frangieh2021": {
+    "key": "frangieh2021",
+    "doi": "10.1038/s41588-021-00779-1",
+    "title": "Multimodal pooled Perturb-CITE-seq screens in patient models define mechanisms of cancer immune evasion",
+    "authors": "Frangieh, C. J. et al.",
+    "journal": "Nature Genetics",
+    "year": "2021",
+    "citation": "Frangieh, C. J. et al. Multimodal pooled Perturb-CITE-seq screens in patient models define mechanisms of cancer immune evasion. *Nat. Genet.* **53**, 332–341 (2021)."
+  },
+  "srivatsan2020": {
+    "key": "srivatsan2020",
+    "doi": "10.1126/science.aax6234",
+    "title": "Massively multiplex chemical transcriptomics at single-cell resolution",
+    "authors": "Srivatsan, S. R. et al.",
+    "journal": "Science",
+    "year": "2020",
+    "citation": "Srivatsan, S. R. et al. Massively multiplex chemical transcriptomics at single-cell resolution. *Science* **367**, 45–51 (2020)."
+  },
+  "schraivogel2020": {
+    "key": "schraivogel2020",
+    "doi": "10.1038/s41592-020-0837-5",
+    "title": "Targeted Perturb-seq enables genome-scale genetic screens in single cells",
+    "authors": "Schraivogel, D. et al.",
+    "journal": "Nature Methods",
+    "year": "2020",
+    "citation": "Schraivogel, D. et al. Targeted Perturb-seq enables genome-scale genetic screens in single cells. *Nat. Methods* **17**, 629–635 (2020)."
+  },
+  "qi2013": {
+    "key": "qi2013",
+    "doi": "10.1016/j.cell.2013.02.022",
+    "title": "Repurposing CRISPR as an RNA-Guided Platform for Sequence-Specific Control of Gene Expression",
+    "authors": "Qi, L. S. et al.",
+    "journal": "Cell",
+    "year": "2013",
+    "citation": "Qi, L. S. et al. Repurposing CRISPR as an RNA-Guided Platform for Sequence-Specific Control of Gene Expression. *Cell* **152**, 1173–1183 (2013)."
+  },
+  "gilbert2013": {
+    "key": "gilbert2013",
+    "doi": "10.1016/j.cell.2013.06.044",
+    "title": "CRISPR-Mediated Modular RNA-Guided Regulation of Transcription in Eukaryotes",
+    "authors": "Gilbert, L. A. et al.",
+    "journal": "Cell",
+    "year": "2013",
+    "citation": "Gilbert, L. A. et al. CRISPR-Mediated Modular RNA-Guided Regulation of Transcription in Eukaryotes. *Cell* **154**, 442–451 (2013)."
+  },
+  "gilbert2014": {
+    "key": "gilbert2014",
+    "doi": "10.1016/j.cell.2014.09.029",
+    "title": "Genome-Scale CRISPR-Mediated Control of Gene Repression and Activation",
+    "authors": "Gilbert, L. A. et al.",
+    "journal": "Cell",
+    "year": "2014",
+    "citation": "Gilbert, L. A. et al. Genome-Scale CRISPR-Mediated Control of Gene Repression and Activation. *Cell* **159**, 647–661 (2014)."
+  },
+  "peidli2024": {
+    "key": "peidli2024",
+    "doi": "10.1038/s41592-023-02144-y",
+    "title": "scPerturb: harmonized single-cell perturbation data",
+    "authors": "Peidli, S. et al.",
+    "journal": "Nature Methods",
+    "year": "2024",
+    "citation": "Peidli, S. et al. scPerturb: harmonized single-cell perturbation data. *Nat. Methods* **21**, 531–540 (2024)."
+  },
+  "rood2024": {
+    "key": "rood2024",
+    "doi": "10.1016/j.cell.2024.07.035",
+    "title": "Toward a foundation model of causal cell and tissue biology with a Perturbation Cell and Tissue Atlas",
+    "authors": "Rood, J. E., Hupalowska, A. & Regev, A.",
+    "journal": "Cell",
+    "year": "2024",
+    "citation": "Rood, J. E., Hupalowska, A. & Regev, A. Toward a foundation model of causal cell and tissue biology with a Perturbation Cell and Tissue Atlas. *Cell* **187**, 4520–4545 (2024)."
+  },
+  "regev2017": {
+    "key": "regev2017",
+    "doi": "10.7554/eLife.27041",
+    "title": "The Human Cell Atlas",
+    "authors": "Regev, A. et al.",
+    "journal": "eLife",
+    "year": "2017",
+    "citation": "Regev, A. et al. The Human Cell Atlas. *eLife* **6**, e27041 (2017)."
+  },
+  "bunne2024": {
+    "key": "bunne2024",
+    "doi": "10.1016/j.cell.2024.11.015",
+    "title": "How to build the virtual cell with artificial intelligence: Priorities and opportunities",
+    "authors": "Bunne, C. et al.",
+    "journal": "Cell",
+    "year": "2024",
+    "citation": "Bunne, C. et al. How to build the virtual cell with artificial intelligence: Priorities and opportunities. *Cell* **187**, 7045–7063 (2024)."
+  },
+  "lotfollahi2019": {
+    "key": "lotfollahi2019",
+    "doi": "10.1038/s41592-019-0494-8",
+    "title": "scGen predicts single-cell perturbation responses",
+    "authors": "Lotfollahi, M., Wolf, F. A. & Theis, F. J.",
+    "journal": "Nature Methods",
+    "year": "2019",
+    "citation": "Lotfollahi, M., Wolf, F. A. & Theis, F. J. scGen predicts single-cell perturbation responses. *Nat. Methods* **16**, 715–721 (2019)."
+  },
+  "lotfollahi2023cpa": {
+    "key": "lotfollahi2023cpa",
+    "doi": "10.15252/msb.202211517",
+    "title": "Predicting cellular responses to complex perturbations in high‐throughput screens",
+    "authors": "Lotfollahi, M. et al.",
+    "journal": "Molecular Systems Biology",
+    "year": "2023",
+    "citation": "Lotfollahi, M. et al. Predicting cellular responses to complex perturbations in high‐throughput screens. *Mol. Syst. Biol.* **19**, MSB202211517 (2023)."
+  },
+  "roohani2024": {
+    "key": "roohani2024",
+    "doi": "10.1038/s41587-023-01905-6",
+    "title": "Predicting transcriptional outcomes of novel multigene perturbations with GEARS",
+    "authors": "Roohani, Y., Huang, K. & Leskovec, J.",
+    "journal": "Nature Biotechnology",
+    "year": "2024",
+    "citation": "Roohani, Y., Huang, K. & Leskovec, J. Predicting transcriptional outcomes of novel multigene perturbations with GEARS. *Nat. Biotechnol.* **42**, 927–935 (2024)."
+  },
+  "bunne2023": {
+    "key": "bunne2023",
+    "doi": "10.1038/s41592-023-01969-x",
+    "title": "Learning single-cell perturbation responses using neural optimal transport",
+    "authors": "Bunne, C. et al.",
+    "journal": "Nature Methods",
+    "year": "2023",
+    "citation": "Bunne, C. et al. Learning single-cell perturbation responses using neural optimal transport. *Nat. Methods* **20**, 1759–1768 (2023)."
+  },
+  "kamimoto2023": {
+    "key": "kamimoto2023",
+    "doi": "10.1038/s41586-022-05688-9",
+    "title": "Dissecting cell identity via network inference and in silico gene perturbation",
+    "authors": "Kamimoto, K. et al.",
+    "journal": "Nature",
+    "year": "2023",
+    "citation": "Kamimoto, K. et al. Dissecting cell identity via network inference and in silico gene perturbation. *Nature* **614**, 742–751 (2023)."
+  },
+  "lopez2018": {
+    "key": "lopez2018",
+    "doi": "10.1038/s41592-018-0229-2",
+    "title": "Deep generative modeling for single-cell transcriptomics",
+    "authors": "Lopez, R., Regier, J., Cole, M. B., Jordan, M. I. & Yosef, N.",
+    "journal": "Nature Methods",
+    "year": "2018",
+    "citation": "Lopez, R., Regier, J., Cole, M. B., Jordan, M. I. & Yosef, N. Deep generative modeling for single-cell transcriptomics. *Nat. Methods* **15**, 1053–1058 (2018)."
+  },
+  "ji2021": {
+    "key": "ji2021",
+    "doi": "10.1016/j.cels.2021.05.016",
+    "title": "Machine learning for perturbational single-cell omics",
+    "authors": "Ji, Y., Lotfollahi, M., Wolf, F. A. & Theis, F. J.",
+    "journal": "Cell Systems",
+    "year": "2021",
+    "citation": "Ji, Y., Lotfollahi, M., Wolf, F. A. & Theis, F. J. Machine learning for perturbational single-cell omics. *Cell Syst.* **12**, 522–537 (2021)."
+  },
+  "lotfollahi2023expimap": {
+    "key": "lotfollahi2023expimap",
+    "doi": "10.1038/s41556-022-01072-x",
+    "title": "Biologically informed deep learning to query gene programs in single-cell atlases",
+    "authors": "Lotfollahi, M. et al.",
+    "journal": "Nature Cell Biology",
+    "year": "2023",
+    "citation": "Lotfollahi, M. et al. Biologically informed deep learning to query gene programs in single-cell atlases. *Nat. Cell Biol.* (2023). doi:10.1038/s41556-022-01072-x"
+  },
+  "theodoris2023": {
+    "key": "theodoris2023",
+    "doi": "10.1038/s41586-023-06139-9",
+    "title": "Transfer learning enables predictions in network biology",
+    "authors": "Theodoris, C. V. et al.",
+    "journal": "Nature",
+    "year": "2023",
+    "citation": "Theodoris, C. V. et al. Transfer learning enables predictions in network biology. *Nature* **618**, 616–624 (2023)."
+  },
+  "cui2024": {
+    "key": "cui2024",
+    "doi": "10.1038/s41592-024-02201-0",
+    "title": "scGPT: toward building a foundation model for single-cell multi-omics using generative AI",
+    "authors": "Cui, H. et al.",
+    "journal": "Nature Methods",
+    "year": "2024",
+    "citation": "Cui, H. et al. scGPT: toward building a foundation model for single-cell multi-omics using generative AI. *Nat. Methods* **21**, 1470–1480 (2024)."
+  },
+  "hao2024": {
+    "key": "hao2024",
+    "doi": "10.1038/s41592-024-02305-7",
+    "title": "Large-scale foundation model on single-cell transcriptomics",
+    "authors": "Hao, M. et al.",
+    "journal": "Nature Methods",
+    "year": "2024",
+    "citation": "Hao, M. et al. Large-scale foundation model on single-cell transcriptomics. *Nat. Methods* **21**, 1481–1491 (2024)."
+  },
+  "chen2025": {
+    "key": "chen2025",
+    "doi": "10.1038/s41551-024-01284-6",
+    "title": "Simple and effective embedding model for single-cell biology built from ChatGPT",
+    "authors": "Chen, Y. & Zou, J.",
+    "journal": "Nature Biomedical Engineering",
+    "year": "2025",
+    "citation": "Chen, Y. & Zou, J. Simple and effective embedding model for single-cell biology built from ChatGPT. *Nat. Biomed. Eng.* **9**, 483–493 (2025)."
+  },
+  "szalata2024": {
+    "key": "szalata2024",
+    "doi": "10.1038/s41592-024-02353-z",
+    "title": "Transformers in single-cell omics: a review and new perspectives",
+    "authors": "Szałata, A. et al.",
+    "journal": "Nature Methods",
+    "year": "2024",
+    "citation": "Szałata, A. et al. Transformers in single-cell omics: a review and new perspectives. *Nat. Methods* **21**, 1430–1443 (2024)."
+  },
+  "kedzierska2025": {
+    "key": "kedzierska2025",
+    "doi": "10.1186/s13059-025-03574-x",
+    "title": "Zero-shot evaluation reveals limitations of single-cell foundation models",
+    "authors": "Kedzierska, K. Z., Crawford, L., Amini, A. P. & Lu, A. X.",
+    "journal": "Genome Biology",
+    "year": "2025",
+    "citation": "Kedzierska, K. Z., Crawford, L., Amini, A. P. & Lu, A. X. Zero-shot evaluation reveals limitations of single-cell foundation models. *Genome Biol.* **26**, 101 (2025)."
+  },
+  "boiarsky2024": {
+    "key": "boiarsky2024",
+    "doi": "10.1038/s42256-024-00949-w",
+    "title": "Deeper evaluation of a single-cell foundation model",
+    "authors": "Boiarsky, R. et al.",
+    "journal": "Nature Machine Intelligence",
+    "year": "2024",
+    "citation": "Boiarsky, R. et al. Deeper evaluation of a single-cell foundation model. *Nat. Mach. Intell.* **6**, 1443–1446 (2024)."
+  },
+  "ahlmann2025": {
+    "key": "ahlmann2025",
+    "doi": "10.1038/s41592-025-02772-6",
+    "title": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines",
+    "authors": "Ahlmann-Eltze, C., Huber, W. & Anders, S.",
+    "journal": "Nature Methods",
+    "year": "2025",
+    "citation": "Ahlmann-Eltze, C., Huber, W. & Anders, S. Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines. *Nat. Methods* **22**, 1657–1661 (2025)."
+  },
+  "vinas2025": {
+    "key": "vinas2025",
+    "doi": "10.1038/s41587-025-02777-8",
+    "title": "Systema: a framework for evaluating genetic perturbation response prediction beyond systematic variation",
+    "authors": "Viñas Torné, R. et al.",
+    "journal": "Nature Biotechnology",
+    "year": "2026",
+    "citation": "Viñas Torné, R. et al. Systema: a framework for evaluating genetic perturbation response prediction beyond systematic variation. *Nat. Biotechnol.* **44**, 1050–1059 (2026)."
+  },
+  "ankley2010": {
+    "key": "ankley2010",
+    "doi": "10.1002/etc.34",
+    "title": "Adverse outcome pathways: A conceptual framework to support ecotoxicology research and risk assessment",
+    "authors": "Ankley, G. T. et al.",
+    "journal": "Environmental Toxicology and Chemistry",
+    "year": "2010",
+    "citation": "Ankley, G. T. et al. Adverse outcome pathways: A conceptual framework to support ecotoxicology research and risk assessment. *Environ. Toxicol. Chem.* **29**, 730–741 (2010)."
+  },
+  "villeneuve2014": {
+    "key": "villeneuve2014",
+    "doi": "10.1093/toxsci/kfu199",
+    "title": "Adverse Outcome Pathway (AOP) Development I: Strategies and Principles",
+    "authors": "Villeneuve, D. L. et al.",
+    "journal": "Toxicological Sciences",
+    "year": "2014",
+    "citation": "Villeneuve, D. L. et al. Adverse Outcome Pathway (AOP) Development I: Strategies and Principles. *Toxicol. Sci.* **142**, 312–320 (2014)."
+  },
+  "vinken2013": {
+    "key": "vinken2013",
+    "doi": "10.1016/j.tox.2013.08.011",
+    "title": "The adverse outcome pathway concept: A pragmatic tool in toxicology",
+    "authors": "Vinken, M.",
+    "journal": "Toxicology",
+    "year": "2013",
+    "citation": "Vinken, M. The adverse outcome pathway concept: A pragmatic tool in toxicology. *Toxicology* **312**, 158–165 (2013)."
+  },
+  "walter2011": {
+    "key": "walter2011",
+    "doi": "10.1126/science.1209126",
+    "title": "Unfolded Proteins Are Ire1-Activating Ligands That Directly Induce the Unfolded Protein Response",
+    "authors": "Gardner, B. M. & Walter, P.",
+    "journal": "Science",
+    "year": "2011",
+    "citation": "Gardner, B. M. & Walter, P. Unfolded Proteins Are Ire1-Activating Ligands That Directly Induce the Unfolded Protein Response. *Science* **333**, 1891–1894 (2011)."
+  },
+  "hetz2012": {
+    "key": "hetz2012",
+    "doi": "10.1038/nrm3270",
+    "title": "The unfolded protein response: controlling cell fate decisions under ER stress and beyond",
+    "authors": "Hetz, C.",
+    "journal": "Nature Reviews Molecular Cell Biology",
+    "year": "2012",
+    "citation": "Hetz, C. The unfolded protein response: controlling cell fate decisions under ER stress and beyond. *Nat. Rev. Mol. Cell Biol.* **13**, 89–102 (2012)."
+  },
+  "ashburner2000": {
+    "key": "ashburner2000",
+    "doi": "10.1038/75556",
+    "title": "Gene Ontology: tool for the unification of biology",
+    "authors": "Ashburner, M. et al.",
+    "journal": "Nature Genetics",
+    "year": "2000",
+    "citation": "Ashburner, M. et al. Gene Ontology: tool for the unification of biology. *Nat. Genet.* **25**, 25–29 (2000)."
+  },
+  "subramanian2005": {
+    "key": "subramanian2005",
+    "doi": "10.1073/pnas.0506580102",
+    "title": "Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles",
+    "authors": "Subramanian, A. et al.",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "year": "2005",
+    "citation": "Subramanian, A. et al. Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. *Proc. Natl. Acad. Sci. U.S.A.* **102**, 15545–15550 (2005)."
+  },
+  "liberzon2015": {
+    "key": "liberzon2015",
+    "doi": "10.1016/j.cels.2015.12.004",
+    "title": "The Molecular Signatures Database Hallmark Gene Set Collection",
+    "authors": "Liberzon, A. et al.",
+    "journal": "Cell Systems",
+    "year": "2015",
+    "citation": "Liberzon, A. et al. The Molecular Signatures Database Hallmark Gene Set Collection. *Cell Syst.* **1**, 417–425 (2015)."
+  },
+  "szklarczyk2019": {
+    "key": "szklarczyk2019",
+    "doi": "10.1093/nar/gky1131",
+    "title": "STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets",
+    "authors": "Szklarczyk, D. et al.",
+    "journal": "Nucleic Acids Research",
+    "year": "2019",
+    "citation": "Szklarczyk, D. et al. STRING v11: protein–protein association networks with increased coverage, supporting functional discovery in genome-wide experimental datasets. *Nucleic Acids Res.* **47**, D607–D613 (2019)."
+  },
+  "hoerl1970": {
+    "key": "hoerl1970",
+    "doi": "10.1080/00401706.1970.10488634",
+    "title": "Ridge Regression: Biased Estimation for Nonorthogonal Problems",
+    "authors": "Hoerl, A. E. & Kennard, R. W.",
+    "journal": "Technometrics",
+    "year": "1970",
+    "citation": "Hoerl, A. E. & Kennard, R. W. Ridge Regression: Biased Estimation for Nonorthogonal Problems. *Technometrics* **12**, 55–67 (1970)."
+  },
+  "hofmann2008": {
+    "key": "hofmann2008",
+    "doi": "10.1214/009053607000000677",
+    "title": "Kernel methods in machine learning",
+    "authors": "Hofmann, T., Schölkopf, B. & Smola, A. J.",
+    "journal": "The Annals of Statistics",
+    "year": "2008",
+    "citation": "Hofmann, T., Schölkopf, B. & Smola, A. J. Kernel methods in machine learning. *Ann. Statist.* **36**, 1171–1220 (2008)."
+  },
+  "smola2003": {
+    "key": "smola2003",
+    "doi": "10.1007/978-3-540-45167-9_12",
+    "title": "Kernels and Regularization on Graphs",
+    "authors": "Smola, A. J. & Kondor, R.",
+    "journal": "Lecture Notes in Computer Science",
+    "year": "2003",
+    "citation": "Smola, A. J. & Kondor, R. Kernels and Regularization on Graphs. In *Lect. Notes Comput. Sci.* (Springer Berlin Heidelberg, 2003), 144–158."
+  },
+  "hastie2009": {
+    "key": "hastie2009",
+    "doi": "10.1007/978-0-387-84858-7",
+    "title": "The Elements of Statistical Learning",
+    "authors": "Hastie, T., Tibshirani, R. & Friedman, J.",
+    "journal": "Springer Series in Statistics",
+    "year": "2009",
+    "citation": "Hastie, T., Tibshirani, R. & Friedman, J. *The Elements of Statistical Learning* 2nd edn (Springer, 2009)."
+  },
+  "varma2006": {
+    "key": "varma2006",
+    "doi": "10.1186/1471-2105-7-91",
+    "title": "Bias in error estimation when using cross-validation for model selection",
+    "authors": "Varma, S. & Simon, R.",
+    "journal": "BMC Bioinformatics",
+    "year": "2006",
+    "citation": "Varma, S. & Simon, R. Bias in error estimation when using cross-validation for model selection. *BMC Bioinformatics* **7**, 91 (2006)."
+  },
+  "bates2024": {
+    "key": "bates2024",
+    "doi": "10.1080/01621459.2023.2197686",
+    "title": "Cross-Validation: What Does It Estimate and How Well Does It Do It?",
+    "authors": "Bates, S., Hastie, T. & Tibshirani, R.",
+    "journal": "Journal of the American Statistical Association",
+    "year": "2024",
+    "citation": "Bates, S., Hastie, T. & Tibshirani, R. Cross-Validation: What Does It Estimate and How Well Does It Do It? *J. Am. Stat. Assoc.* **119**, 1434–1445 (2024)."
+  },
+  "dwork2015": {
+    "key": "dwork2015",
+    "doi": "10.1126/science.aaa9375",
+    "title": "The reusable holdout: Preserving validity in adaptive data analysis",
+    "authors": "Dwork, C. et al.",
+    "journal": "Science",
+    "year": "2015",
+    "citation": "Dwork, C. et al. The reusable holdout: Preserving validity in adaptive data analysis. *Science* **349**, 636–638 (2015)."
+  },
+  "angelopoulos2023": {
+    "key": "angelopoulos2023",
+    "doi": "10.1126/science.adi6000",
+    "title": "Prediction-powered inference",
+    "authors": "Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I. & Zrnic, T.",
+    "journal": "Science",
+    "year": "2023",
+    "citation": "Angelopoulos, A. N., Bates, S., Fannjiang, C., Jordan, M. I. & Zrnic, T. Prediction-powered inference. *Science* **382**, 669–674 (2023)."
+  },
+  "angelopoulos2023cp": {
+    "key": "angelopoulos2023cp",
+    "doi": "10.1561/2200000101",
+    "title": "Conformal Prediction: A Gentle Introduction",
+    "authors": "Angelopoulos, A. N. & Bates, S.",
+    "journal": "Foundations and Trends® in Machine Learning",
+    "year": "2023",
+    "citation": "Angelopoulos, A. N. & Bates, S. Conformal Prediction: A Gentle Introduction. *Found. Trends Mach. Learn.* **16**, 494–591 (2023)."
+  },
+  "wilcoxon1945": {
+    "key": "wilcoxon1945",
+    "doi": "10.2307/3001968",
+    "title": "Individual Comparisons by Ranking Methods",
+    "authors": "Wilcoxon, F.",
+    "journal": "Biometrics Bulletin",
+    "year": "1945",
+    "citation": "Wilcoxon, F. Individual Comparisons by Ranking Methods. *Biometrics Bull.* **1**, 80 (1945)."
+  },
+  "benjamini1995": {
+    "key": "benjamini1995",
+    "doi": "10.1111/j.2517-6161.1995.tb02031.x",
+    "title": "Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing",
+    "authors": "Benjamini, Y. & Hochberg, Y.",
+    "journal": "Journal of the Royal Statistical Society Series B: Statistical Methodology",
+    "year": "1995",
+    "citation": "Benjamini, Y. & Hochberg, Y. Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. *J. R. Stat. Soc. B* **57**, 289–300 (1995)."
+  },
+  "efron1979": {
+    "key": "efron1979",
+    "doi": "10.1214/aos/1176344552",
+    "title": "Bootstrap Methods: Another Look at the Jackknife",
+    "authors": "Efron, B.",
+    "journal": "The Annals of Statistics",
+    "year": "1979",
+    "citation": "Efron, B. Bootstrap Methods: Another Look at the Jackknife. *Ann. Statist.* **7**, 1–26 (1979)."
+  },
+  "wolf2018": {
+    "key": "wolf2018",
+    "doi": "10.1186/s13059-017-1382-0",
+    "title": "SCANPY: large-scale single-cell gene expression data analysis",
+    "authors": "Wolf, F. A., Angerer, P. & Theis, F. J.",
+    "journal": "Genome Biology",
+    "year": "2018",
+    "citation": "Wolf, F. A., Angerer, P. & Theis, F. J. SCANPY: large-scale single-cell gene expression data analysis. *Genome Biol.* **19**, 15 (2018)."
+  },
+  "virshup2023": {
+    "key": "virshup2023",
+    "doi": "10.1038/s41587-023-01733-8",
+    "title": "The scverse project provides a computational ecosystem for single-cell omics data analysis",
+    "authors": "Virshup, I. et al.",
+    "journal": "Nature Biotechnology",
+    "year": "2023",
+    "citation": "Virshup, I. et al. The scverse project provides a computational ecosystem for single-cell omics data analysis. *Nat. Biotechnol.* **41**, 604–606 (2023)."
+  },
+  "harris2020": {
+    "key": "harris2020",
+    "doi": "10.1038/s41586-020-2649-2",
+    "title": "Array programming with NumPy",
+    "authors": "Harris, C. R. et al.",
+    "journal": "Nature",
+    "year": "2020",
+    "citation": "Harris, C. R. et al. Array programming with NumPy. *Nature* **585**, 357–362 (2020)."
+  },
+  "virtanen2020": {
+    "key": "virtanen2020",
+    "doi": "10.1038/s41592-019-0686-2",
+    "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+    "authors": "Virtanen, P. et al.",
+    "journal": "Nature Methods",
+    "year": "2020",
+    "citation": "Virtanen, P. et al. SciPy 1.0: fundamental algorithms for scientific computing in Python. *Nat. Methods* **17**, 261–272 (2020)."
+  },
+  "hunter2007": {
+    "key": "hunter2007",
+    "doi": "10.1109/MCSE.2007.55",
+    "title": "Matplotlib: A 2D Graphics Environment",
+    "authors": "Hunter, J. D.",
+    "journal": "Computing in Science & Engineering",
+    "year": "2007",
+    "citation": "Hunter, J. D. Matplotlib: A 2D Graphics Environment. *Comput. Sci. Eng.* **9**, 90–95 (2007)."
+  },
+  "demoura2021": {
+    "key": "demoura2021",
+    "doi": "10.1007/978-3-030-79876-5_37",
+    "title": "The Lean 4 Theorem Prover and Programming Language",
+    "authors": "Moura, L. d. & Ullrich, S.",
+    "journal": "Lecture Notes in Computer Science",
+    "year": "2021",
+    "citation": "Moura, L. d. & Ullrich, S. The Lean 4 Theorem Prover and Programming Language. In *Lect. Notes Comput. Sci.* (Springer International Publishing, 2021), 625–635."
+  },
+  "luecken2019": {
+    "key": "luecken2019",
+    "doi": "10.15252/msb.20188746",
+    "title": "Current best practices in single‐cell RNA‐seq analysis: a tutorial",
+    "authors": "Luecken, M. D. & Theis, F. J.",
+    "journal": "Molecular Systems Biology",
+    "year": "2019",
+    "citation": "Luecken, M. D. & Theis, F. J. Current best practices in single‐cell RNA‐seq analysis: a tutorial. *Mol. Syst. Biol.* **15**, MSB188746 (2019)."
+  },
+  "holm1979": {
+    "key": "holm1979",
+    "doi": "10.2307/4615733",
+    "title": "A simple sequentially rejective multiple test procedure",
+    "authors": "Holm, S.",
+    "journal": "Scandinavian Journal of Statistics",
+    "year": "1979",
+    "citation": "Holm, S. A simple sequentially rejective multiple test procedure. *Scand. J. Stat.* **6**, 65–70 (1979)."
+  }
+}

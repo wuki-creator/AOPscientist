@@ -28,7 +28,7 @@ The repository includes two Lean 4 proof modules containing 37 machine-checked t
 
 All models used five folds, 95 training epochs and the variational residual backbone under the frozen codebase manifest. Bold indicates the primary precision-gated model.
 
-| Benchmark | $n$ | Method | Pearson Δ | Pearson Δ (DE) | Centred Pearson | DE direction | PDS | MSE |
+| Benchmark | $n$ | Method | Pearson Δ | Pearson Δ (DE) | Centered Pearson | DE direction | PDS | MSE |
 |---|---:|---|---:|---:|---:|---:|---:|---:|
 | K562 (core) | 1,835 | Perturbation mean | 0.2785 | 0.4002 | 0.0000 | 0.7154 | 0.5015 | 0.01148 |
 | | | Linear ridge | 0.3193 | 0.4459 | 0.1991 | 0.7375 | 0.5391 | 0.01077 |
@@ -87,40 +87,40 @@ All models used five folds, 95 training epochs and the variational residual back
 
 ## Supplementary Table 2: Holm–Bonferroni Corrected Paired Perturbation Statistics
 
-Two-sided Wilcoxon signed-rank test across independent perturbations with Holm–Bonferroni correction and 2,000-resample stratified bootstrap 95% confidence intervals (MagAOP-Cell precision mode minus the stated baseline).
+Two-sided Wilcoxon signed-rank test across independent perturbations with Holm–Bonferroni correction and 10,000-resample stratified bootstrap 95% confidence intervals (MagAOP-Cell precision mode minus the stated baseline).
 
 | Benchmark | Baseline | Metric | Gain | 95% CI | Win rate | $P_{\mathrm{Holm}}$ |
 |---|---|---|---:|---|---:|---:|
 | K562 (core) | Linear ridge | Pearson Δ | +0.0151 | +0.0121 to +0.0183 | 0.58 | $8.81\times 10^{-18}$ |
-| | Linear ridge | Centred Pearson | +0.0238 | +0.0176 to +0.0300 | 0.58 | $1.18\times 10^{-13}$ |
+| | Linear ridge | Centered Pearson | +0.0238 | +0.0176 to +0.0300 | 0.58 | $1.18\times 10^{-13}$ |
 | | Linear ridge | PDS | +0.0257 | +0.0221 to +0.0295 | 0.57 | $1.28\times 10^{-40}$ |
 | Norman et al. (core) | Additive | Pearson Δ | +0.0793 | +0.0603 to +0.1005 | 0.84 | $4.99\times 10^{-22}$ |
-| | Additive | Centred Pearson | +0.1282 | +0.0952 to +0.1621 | 0.77 | $1.17\times 10^{-16}$ |
+| | Additive | Centered Pearson | +0.1282 | +0.0952 to +0.1621 | 0.77 | $1.17\times 10^{-16}$ |
 | | Additive | PDS | +0.0812 | +0.0522 to +0.1107 | 0.46 | $3.05\times 10^{-6}$ |
 | Norman vs GEARS | GEARS v0.1.2 | Pearson Δ | +0.1375 | +0.1197 to +0.1566 | 0.93 | $2.89\times 10^{-32}$ |
-| | GEARS v0.1.2 | Centred Pearson | +0.1598 | +0.1262 to +0.1933 | 0.81 | $1.35\times 10^{-17}$ |
+| | GEARS v0.1.2 | Centered Pearson | +0.1598 | +0.1262 to +0.1933 | 0.81 | $1.35\times 10^{-17}$ |
 | | GEARS v0.1.2 | PDS | +0.0927 | +0.0624 to +0.1236 | 0.61 | $1.10\times 10^{-8}$ |
 | Adamson et al. (core) | Linear ridge | Pearson Δ | +0.0731 | +0.0413 to +0.1088 | 0.69 | $9.71\times 10^{-5}$ |
-| | Linear ridge | Centred Pearson | +0.1028 | +0.0497 to +0.1618 | 0.68 | $1.57\times 10^{-3}$ |
+| | Linear ridge | Centered Pearson | +0.1028 | +0.0497 to +0.1618 | 0.68 | $1.57\times 10^{-3}$ |
 | | Linear ridge | PDS | +0.0096 | −0.0210 to +0.0400 | 0.31 | 0.610 (n.s.) |
 | Adamson vs GEARS | GEARS v0.1.2 | Pearson Δ | +0.1169 | +0.0873 to +0.1472 | 0.80 | $4.94\times 10^{-9}$ |
-| | GEARS v0.1.2 | Centred Pearson | +0.0384 | −0.0738 to +0.1506 | 0.57 | 1.00 (n.s.) |
+| | GEARS v0.1.2 | Centered Pearson | +0.0384 | −0.0738 to +0.1506 | 0.57 | 1.00 (n.s.) |
 | | GEARS v0.1.2 | PDS | +0.0050 | −0.0381 to +0.0491 | 0.24 | 1.00 (n.s.) |
 | RPE1 (core) | Linear ridge | Pearson Δ | +0.0063 | +0.0047 to +0.0081 | 0.61 | $3.62\times 10^{-24}$ |
-| | Linear ridge | Centred Pearson | +0.0456 | +0.0314 to +0.0597 | 0.61 | $5.72\times 10^{-18}$ |
+| | Linear ridge | Centered Pearson | +0.0456 | +0.0314 to +0.0597 | 0.61 | $5.72\times 10^{-18}$ |
 | | Linear ridge | PDS | +0.0177 | +0.0131 to +0.0222 | 0.55 | $7.01\times 10^{-14}$ |
 | RPE1 shared targets | Linear ridge | PDS | +0.0056 | +0.0003 to +0.0112 | 0.48 | 0.892 (n.s.) |
 | RPE1 + K562 prior | Linear ridge + K562 prior | Pearson Δ | +0.0075 | +0.0052 to +0.0099 | 0.66 | $2.42\times 10^{-28}$ |
-| | Linear ridge + K562 prior | Centred Pearson | +0.0352 | +0.0269 to +0.0435 | 0.67 | $1.80\times 10^{-33}$ |
+| | Linear ridge + K562 prior | Centered Pearson | +0.0352 | +0.0269 to +0.0435 | 0.67 | $1.80\times 10^{-33}$ |
 | | Linear ridge + K562 prior | PDS | +0.0124 | +0.0069 to +0.0181 | 0.52 | $9.79\times 10^{-6}$ |
-| K562 + GenePT | Linear ridge + GenePT | Centred Pearson | +0.0821 | +0.0739 to +0.0904 | 0.72 | $4.78\times 10^{-89}$ |
-| RPE1 + GenePT | Linear ridge + GenePT | Centred Pearson | +0.0988 | +0.0838 to +0.1140 | 0.68 | $5.15\times 10^{-51}$ |
-| Adamson + GenePT | Linear ridge + GenePT | Centred Pearson | +0.1209 | +0.0409 to +0.2024 | 0.59 | 0.121 (n.s.) |
-| Norman + GenePT | Linear ridge + GenePT | Centred Pearson | +0.1339 | +0.1037 to +0.1641 | 0.83 | $4.14\times 10^{-21}$ |
-| K562 + scGPT | Linear ridge + scGPT | Centred Pearson | +0.0475 | +0.0402 to +0.0548 | 0.64 | $1.78\times 10^{-40}$ |
-| RPE1 + scGPT | Linear ridge + scGPT | Centred Pearson | +0.0506 | +0.0354 to +0.0659 | 0.64 | $1.29\times 10^{-21}$ |
-| Adamson + scGPT | Linear ridge + scGPT | Centred Pearson | +0.0968 | +0.0278 to +0.1660 | 0.59 | 0.159 (n.s.) |
-| Norman + scGPT | Linear ridge + scGPT | Centred Pearson | +0.1150 | +0.0854 to +0.1449 | 0.82 | $4.87\times 10^{-17}$ |
+| K562 + GenePT | Linear ridge + GenePT | Centered Pearson | +0.0821 | +0.0739 to +0.0904 | 0.72 | $4.78\times 10^{-89}$ |
+| RPE1 + GenePT | Linear ridge + GenePT | Centered Pearson | +0.0988 | +0.0838 to +0.1140 | 0.68 | $5.15\times 10^{-51}$ |
+| Adamson + GenePT | Linear ridge + GenePT | Centered Pearson | +0.1209 | +0.0409 to +0.2024 | 0.59 | 0.121 (n.s.) |
+| Norman + GenePT | Linear ridge + GenePT | Centered Pearson | +0.1339 | +0.1037 to +0.1641 | 0.83 | $4.14\times 10^{-21}$ |
+| K562 + scGPT | Linear ridge + scGPT | Centered Pearson | +0.0475 | +0.0402 to +0.0548 | 0.64 | $1.78\times 10^{-40}$ |
+| RPE1 + scGPT | Linear ridge + scGPT | Centered Pearson | +0.0506 | +0.0354 to +0.0659 | 0.64 | $1.29\times 10^{-21}$ |
+| Adamson + scGPT | Linear ridge + scGPT | Centered Pearson | +0.0968 | +0.0278 to +0.1660 | 0.59 | 0.159 (n.s.) |
+| Norman + scGPT | Linear ridge + scGPT | Centered Pearson | +0.1150 | +0.0854 to +0.1449 | 0.82 | $4.87\times 10^{-17}$ |
 
 ---
 
