@@ -1,0 +1,337 @@
+{
+  "source": "cv_norman_preds.npz",
+  "external_method": "gears",
+  "n_total": 230,
+  "n_covered": 228,
+  "summary": {
+    "mean": {
+      "pearson_delta": 0.55239,
+      "pearson_delta_de": 0.58818,
+      "direction_de": 0.82105,
+      "centered_pearson": 0.0,
+      "mse": 0.01873,
+      "mae": 0.08994,
+      "pds": 0.5
+    },
+    "linear": {
+      "pearson_delta": 0.71139,
+      "pearson_delta_de": 0.77404,
+      "direction_de": 0.90614,
+      "centered_pearson": 0.55009,
+      "mse": 0.01255,
+      "mae": 0.07723,
+      "pds": 0.722
+    },
+    "additive": {
+      "pearson_delta": 0.72067,
+      "pearson_delta_de": 0.78456,
+      "direction_de": 0.91272,
+      "centered_pearson": 0.56467,
+      "mse": 0.01168,
+      "mae": 0.07444,
+      "pds": 0.76923
+    },
+    "magaop_precision_corsi": {
+      "pearson_delta": 0.79987,
+      "pearson_delta_de": 0.8518,
+      "direction_de": 0.95088,
+      "centered_pearson": 0.694,
+      "mse": 0.00821,
+      "mae": 0.06239,
+      "pds": 0.85149
+    },
+    "magaop_pareto_corsi": {
+      "pearson_delta": 0.80248,
+      "pearson_delta_de": 0.85519,
+      "direction_de": 0.95329,
+      "centered_pearson": 0.68892,
+      "mse": 0.00833,
+      "mae": 0.0626,
+      "pds": 0.86198
+    },
+    "magaop_neural_e2e": {
+      "pearson_delta": 0.75092,
+      "pearson_delta_de": 0.80456,
+      "direction_de": 0.92807,
+      "centered_pearson": 0.60528,
+      "mse": 0.01065,
+      "mae": 0.07111,
+      "pds": 0.80732
+    },
+    "gears": {
+      "pearson_delta": 0.66234,
+      "pearson_delta_de": 0.76319,
+      "direction_de": 0.89825,
+      "centered_pearson": 0.53416,
+      "mse": 0.01129,
+      "mae": 0.0732,
+      "pds": 0.75874
+    }
+  },
+  "groups": {
+    "single": {
+      "n": 100,
+      "mean": {
+        "pearson_delta": 0.4938,
+        "pearson_delta_de": 0.51998,
+        "direction_de": 0.797,
+        "centered_pearson": 0.0,
+        "mse": 0.01311,
+        "mae": 0.07752,
+        "pds": 0.59395
+      },
+      "linear": {
+        "pearson_delta": 0.58579,
+        "pearson_delta_de": 0.63941,
+        "direction_de": 0.8575,
+        "centered_pearson": 0.35571,
+        "mse": 0.01252,
+        "mae": 0.07745,
+        "pds": 0.73546
+      },
+      "additive": {
+        "pearson_delta": 0.58579,
+        "pearson_delta_de": 0.63941,
+        "direction_de": 0.8575,
+        "centered_pearson": 0.35571,
+        "mse": 0.01252,
+        "mae": 0.07745,
+        "pds": 0.73546
+      },
+      "magaop_precision_corsi": {
+        "pearson_delta": 0.70135,
+        "pearson_delta_de": 0.74959,
+        "direction_de": 0.9125,
+        "centered_pearson": 0.54364,
+        "mse": 0.00897,
+        "mae": 0.06472,
+        "pds": 0.79289
+      },
+      "magaop_pareto_corsi": {
+        "pearson_delta": 0.70251,
+        "pearson_delta_de": 0.75215,
+        "direction_de": 0.9145,
+        "centered_pearson": 0.53155,
+        "mse": 0.00983,
+        "mae": 0.06727,
+        "pds": 0.7889
+      },
+      "magaop_neural_e2e": {
+        "pearson_delta": 0.63101,
+        "pearson_delta_de": 0.67128,
+        "direction_de": 0.8765,
+        "centered_pearson": 0.41953,
+        "mse": 0.01174,
+        "mae": 0.07562,
+        "pds": 0.73828
+      },
+      "gears": {
+        "pearson_delta": 0.57058,
+        "pearson_delta_de": 0.67509,
+        "direction_de": 0.8695,
+        "centered_pearson": 0.47115,
+        "mse": 0.00942,
+        "mae": 0.06616,
+        "pds": 0.76719
+      }
+    },
+    "combo_seen0": {
+      "n": 2,
+      "mean": {
+        "pearson_delta": 0.714,
+        "pearson_delta_de": 0.85578,
+        "direction_de": 0.95,
+        "centered_pearson": 0.0,
+        "mse": 0.0322,
+        "mae": 0.12286,
+        "pds": 0.18939
+      },
+      "linear": {
+        "pearson_delta": 0.9406,
+        "pearson_delta_de": 0.98084,
+        "direction_de": 1.0,
+        "centered_pearson": 0.85005,
+        "mse": 0.01687,
+        "mae": 0.09422,
+        "pds": 0.59217
+      },
+      "additive": {
+        "pearson_delta": 0.9406,
+        "pearson_delta_de": 0.98084,
+        "direction_de": 1.0,
+        "centered_pearson": 0.85005,
+        "mse": 0.01687,
+        "mae": 0.09422,
+        "pds": 0.59217
+      },
+      "magaop_precision_corsi": {
+        "pearson_delta": 0.93294,
+        "pearson_delta_de": 0.98108,
+        "direction_de": 0.975,
+        "centered_pearson": 0.85119,
+        "mse": 0.01169,
+        "mae": 0.07314,
+        "pds": 0.72727
+      },
+      "magaop_pareto_corsi": {
+        "pearson_delta": 0.93198,
+        "pearson_delta_de": 0.98102,
+        "direction_de": 0.975,
+        "centered_pearson": 0.85165,
+        "mse": 0.01091,
+        "mae": 0.07162,
+        "pds": 0.73864
+      },
+      "magaop_neural_e2e": {
+        "pearson_delta": 0.93282,
+        "pearson_delta_de": 0.97671,
+        "direction_de": 0.975,
+        "centered_pearson": 0.85998,
+        "mse": 0.0126,
+        "mae": 0.07712,
+        "pds": 0.70455
+      },
+      "gears": {
+        "pearson_delta": 0.73191,
+        "pearson_delta_de": 0.93041,
+        "direction_de": 0.95,
+        "centered_pearson": 0.40299,
+        "mse": 0.02855,
+        "mae": 0.11216,
+        "pds": 0.55682
+      }
+    },
+    "combo_seen1": {
+      "n": 39,
+      "mean": {
+        "pearson_delta": 0.54616,
+        "pearson_delta_de": 0.57447,
+        "direction_de": 0.81154,
+        "centered_pearson": 0.0,
+        "mse": 0.02649,
+        "mae": 0.10714,
+        "pds": 0.39641
+      },
+      "linear": {
+        "pearson_delta": 0.76942,
+        "pearson_delta_de": 0.84021,
+        "direction_de": 0.91795,
+        "centered_pearson": 0.68689,
+        "mse": 0.01486,
+        "mae": 0.08371,
+        "pds": 0.64605
+      },
+      "additive": {
+        "pearson_delta": 0.76942,
+        "pearson_delta_de": 0.84021,
+        "direction_de": 0.91795,
+        "centered_pearson": 0.68689,
+        "mse": 0.01486,
+        "mae": 0.08371,
+        "pds": 0.64605
+      },
+      "magaop_precision_corsi": {
+        "pearson_delta": 0.86084,
+        "pearson_delta_de": 0.89719,
+        "direction_de": 0.97051,
+        "centered_pearson": 0.83055,
+        "mse": 0.0082,
+        "mae": 0.06192,
+        "pds": 0.87337
+      },
+      "magaop_pareto_corsi": {
+        "pearson_delta": 0.86733,
+        "pearson_delta_de": 0.90543,
+        "direction_de": 0.97179,
+        "centered_pearson": 0.8299,
+        "mse": 0.0077,
+        "mae": 0.06034,
+        "pds": 0.89867
+      },
+      "magaop_neural_e2e": {
+        "pearson_delta": 0.81636,
+        "pearson_delta_de": 0.87802,
+        "direction_de": 0.95,
+        "centered_pearson": 0.74868,
+        "mse": 0.01007,
+        "mae": 0.06937,
+        "pds": 0.84009
+      },
+      "gears": {
+        "pearson_delta": 0.70899,
+        "pearson_delta_de": 0.77907,
+        "direction_de": 0.92051,
+        "centered_pearson": 0.57404,
+        "mse": 0.01376,
+        "mae": 0.08247,
+        "pds": 0.73623
+      }
+    },
+    "combo_seen2": {
+      "n": 87,
+      "mean": {
+        "pearson_delta": 0.61883,
+        "pearson_delta_de": 0.66656,
+        "direction_de": 0.85,
+        "centered_pearson": 0.0,
+        "mse": 0.02141,
+        "mae": 0.09575,
+        "pds": 0.44558
+      },
+      "linear": {
+        "pearson_delta": 0.82449,
+        "pearson_delta_de": 0.89436,
+        "direction_de": 0.9546,
+        "centered_pearson": 0.7053,
+        "mse": 0.01144,
+        "mae": 0.07368,
+        "pds": 0.74354
+      },
+      "additive": {
+        "pearson_delta": 0.84879,
+        "pearson_delta_de": 0.92193,
+        "direction_de": 0.97184,
+        "centered_pearson": 0.7435,
+        "mse": 0.00916,
+        "mae": 0.06636,
+        "pds": 0.86732
+      },
+      "magaop_precision_corsi": {
+        "pearson_delta": 0.88271,
+        "pearson_delta_de": 0.94596,
+        "direction_de": 0.98563,
+        "centered_pearson": 0.80199,
+        "mse": 0.00726,
+        "mae": 0.05967,
+        "pds": 0.91189
+      },
+      "magaop_pareto_corsi": {
+        "pearson_delta": 0.88533,
+        "pearson_delta_de": 0.94822,
+        "direction_de": 0.98908,
+        "centered_pearson": 0.80286,
+        "mse": 0.00683,
+        "mae": 0.05803,
+        "pds": 0.93237
+      },
+      "magaop_neural_e2e": {
+        "pearson_delta": 0.85524,
+        "pearson_delta_de": 0.92086,
+        "direction_de": 0.97644,
+        "centered_pearson": 0.74865,
+        "mse": 0.0096,
+        "mae": 0.06657,
+        "pds": 0.87434
+      },
+      "gears": {
+        "pearson_delta": 0.74529,
+        "pearson_delta_de": 0.8535,
+        "direction_de": 0.92011,
+        "centered_pearson": 0.59173,
+        "mse": 0.01193,
+        "mae": 0.07624,
+        "pds": 0.76376
+      }
+    }
+  }
+}

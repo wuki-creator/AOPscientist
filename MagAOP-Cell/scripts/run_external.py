@@ -25,6 +25,32 @@ from magaop_cell.trainer import fit_magaop_v2
 MAGAOP_KEYS = ("precision_corsi", "pareto_corsi", "neural_e2e")
 
 
+def score(methods: dict, y, ref_mean, cis, fold_of) -> dict:
+    """Per-perturbation metrics for every method (PDS ranks perturbations within their own test fold)."""
+    per_target = {}
+    for k, p in methods.items():
+        m = extended_metrics(p, y, ref_mean, cis)
+        m["mae"] = per_target_metrics(p, y, cis)[:, 1]
+        m["pds"] = np.zeros(len(y))
+        for fold in np.unique(fold_of):
+            idx = np.flatnonzero(fold_of == fold)
+            m["pds"][idx] = compute_pds(p[idx], y[idx], cis[idx])
+        per_target[k] = m
+    return per_target
+
+
+def summarise(per_target: dict, seen: np.ndarray) -> tuple[dict, dict]:
+    mean = lambda m, mask=slice(None): {mk: round(float(v[mask].mean()), 5) for mk, v in m.items()}
+    summary = {k: mean(m) for k, m in per_target.items()}
+    groups = {}
+    if (seen >= 0).any():
+        for g, mask in {"single": seen < 0, "combo_seen0": seen == 0, "combo_seen1": seen == 1,
+                        "combo_seen2": seen == 2}.items():
+            if mask.any():
+                groups[g] = dict(n=int(mask.sum()), **{k: mean(m, mask) for k, m in per_target.items()})
+    return summary, groups
+
+
 def load(targets: Path, features: Path, extra: Path | None):
     t = np.load(targets, allow_pickle=True)
     f = np.load(features, allow_pickle=True)
@@ -68,6 +94,8 @@ def main() -> None:
     ap.add_argument("--targets", type=Path, required=True)
     ap.add_argument("--features", type=Path, required=True)
     ap.add_argument("--extra-field", type=Path, default=None, help="npz(names, embedding) transfer field")
+    ap.add_argument("--subset-only", action="store_true",
+                    help="restrict to perturbations present in --extra-field but do not use it as input (control arm)")
     ap.add_argument("--name", required=True)
     ap.add_argument("--folds", type=int, default=5)
     ap.add_argument("--epochs", type=int, default=95)
@@ -78,6 +106,8 @@ def main() -> None:
     t0 = time.time()
 
     T, F, ex = load(args.targets, args.features, args.extra_field)
+    if args.subset_only:
+        ex = None
     y, cis, names = T["y"].astype(np.float64), T["cis"], T["names"]
     N, G = y.shape
     lin_X = np.concatenate([F["wb_pca96"], F["res_pca96"], F["wb_coexp25"], F["res_coexp25"]], 1)
@@ -106,23 +136,11 @@ def main() -> None:
             methods.setdefault(k, np.zeros((N, G)))[test] = p[test]
         print(f"[{args.name}] fold {fold} done {time.time() - t0:.0f}s", flush=True)
 
-    per_target = {}
-    for k, p in methods.items():
-        m = extended_metrics(p, y, ref_mean, cis)
-        m["pds"] = np.zeros(N)
-        m["mae"] = per_target_metrics(p, y, cis)[:, 1]
-        for fold in range(args.folds):  # PDS is a within-test-set ranking score
-            idx = np.flatnonzero(fold_of == fold)
-            m["pds"][idx] = compute_pds(p[idx], y[idx], cis[idx])
-        per_target[k] = m
-
-    summary = {k: {mk: round(float(v.mean()), 5) for mk, v in m.items()} for k, m in per_target.items()}
-    groups = {}
-    if (seen >= 0).any():
-        for g, mask in {"single": seen < 0, "combo_seen0": seen == 0, "combo_seen1": seen == 1, "combo_seen2": seen == 2}.items():
-            if mask.any():
-                groups[g] = dict(n=int(mask.sum()), **{k: {mk: round(float(v[mask].mean()), 5) for mk, v in m.items()}
-                                                       for k, m in per_target.items()})
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(str(args.out.with_suffix("")) + "_preds.npz", names=names, y=y, fold=fold_of,
+                        ref_mean=ref_mean, cis=cis, seen=seen, **methods)
+    per_target = score(methods, y, ref_mean, cis, fold_of)
+    summary, groups = summarise(per_target, seen)
     res = dict(dataset=args.name, n_perturbations=int(N), n_genes=int(G), folds=args.folds, epochs=args.epochs,
                transfer_field=str(args.extra_field) if args.extra_field else None,
                summary=summary, groups=groups, folds_info=info, sec=round(time.time() - t0, 1))

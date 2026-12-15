@@ -1,88 +1,48 @@
-# MagAOP-Cell (v2.5)
+# MagAOP-Cell
 
-**Physics-informed, zero-leakage virtual cell for unseen genetic and chemical perturbations — uniting control-only AOP-Ising cascade fields, exact Givens-Larmor dipole physics, full-covariance single-cell generation (`SCGen`), and Lean 4-certified RSI.**
+**Pathway-informed spectral-neural perturbation prediction with out-of-fold certification**
 
-[Manuscript (PDF)](paper/MagAOP_Cell_Manuscript.pdf) · [Slides (14-Slide PPTX)](paper/MagAOP_Cell_Advisor_Presentation.pptx) · [Markdown (Scheme 1 + Figs 1–9)](paper/MagAOP_Cell_Manuscript.md) · [Lean 4 Proofs (37 Theorems)](proofs/) · [Benchmark Receipts](results/) · [AOPscientist Root](../README.md)
+MagAOP-Cell is a hybrid computational framework for predicting single-cell transcriptional perturbation responses across CRISPRi and CRISPRa screens. It combines:
+1. **Stage 1 (Analytical Multi-Kernel Ridge Ensemble):** Closed-form leave-one-out ridge regression over positive semi-definite similarity kernels derived from control-cell co-expression covariances, 13 mechanistic Adverse Outcome Pathway (AOP) regulatory rules smoothed by a graph inverse-resolvent operator, and optional external gene representations (`K562` latent factors, `GenePT`, or `scGPT`).
+2. **Stage 2 (Stop-Gradient Neural Residual & Co-RSI Gate):** A compact residual network (`MagAOPCell`, `355,482` parameters in the single variational encoder mode) conditioned on detached Stage-1 predictions, promoted out-of-fold only when a paired Student-$t$ lower-confidence-bound criterion (**Co-RSI**) certifies improvement; otherwise inference abstains cleanly back to Stage 1.
 
----
+## Frozen-Code External Benchmark Summary (5-fold CV)
 
-## Core Idea in 10 Seconds
+All five core model modules (`aop_ising.py`, `losses.py`, `model.py`, `rsi.py`, `trainer.py`) were SHA-256 frozen in `magaop_cell/FROZEN.json` (`2026-12-11T02:17:03+00:00`) prior to external evaluation (`folds=5`, `epochs=95`, `backbone=vae`, primary `magaop_precision_corsi`).
 
-```text
-Control-Only Atlas (K562 Controls + Unperturbed HepG2 DMSO + Static MSigDB)
-  ├─► AOP-Ising Cascade Prior:  (I - χ J_AOP)⁻¹ h_MIE    [32 control-only KEs, ρ(J) ≤ 0.85, O(M³)]
-  ├─► Spectral Multi-Kernel:    6-band exact-LOO RKHS     [protein complex → pathway, zero LOO leak]
-  └─► Signed Magnetic Dipole:   exact 2D Givens Larmor    [pluggable: VAE / GNN / Transformer / Flow-ODE]
-        │
-        ▼
-Single Model `predict_at_tau(τ ∈ [0, 1])` / Zero-Knob `GeometricParetoDial`
-  ├─► Continuous Precision ↔ PDS Frontier + SCGen Full-Covariance Single Cells
-  └─► Certified Co-RSI Gate (Lean 4 Theorem 3: FWER ≤ 0.05, auto-abstains post-saturation)
-```
+| Benchmark | $n$ | Baseline (`dPCC` / `cPCC` / `PDS`) | MagAOP-Cell (`dPCC` / `cPCC` / `PDS`) | Holm-adjusted contrast |
+|---|---:|---|---|---|
+| **Replogle K562** | 1,835 | Linear: `0.3193` / `0.1991` / `0.5391` | **`0.3345` / `0.2228` / `0.5648`** | `cPCC +0.0238` ($p_{\mathrm{Holm}}=1.18\times 10^{-13}$) |
+| **Norman 2019** (targets dropped) | 230 | Additive: `0.7212` / `0.5610` / `0.7688` | **`0.8005` / `0.6893` / `0.8499`** | `cPCC +0.1282` ($p_{\mathrm{Holm}}=1.17\times 10^{-16}$) |
+| **Norman vs. GEARS 0.1.2** | 228 | GEARS: `0.6623` / `0.5342` / `0.7587` | **`0.7999` / `0.6940` / `0.8515`** | `dPCC +0.1375` ($p_{\mathrm{Holm}}=2.89\times 10^{-32}$) |
+| **Adamson 2016** | 87 | Linear: `0.4430` / `0.2306` / `0.5757` | **`0.5161` / `0.3334` / `0.5853`** | `dPCC +0.0731` ($9.71\times 10^{-5}$); `PDS` n.s. (`0.610`) |
+| **Adamson vs. GEARS 0.1.2** | 82 | GEARS: `0.4038` / `0.2821` / `0.5799` | **`0.5208` / `0.3205` / `0.5849`** | `dPCC +0.1169` ($4.94\times 10^{-9}$); `cPCC`/`PDS` n.s. |
+| **Replogle RPE1** | 1,928 | Linear: `0.5827` / `0.1966` / `0.5473` | **`0.5891` / `0.2422` / `0.5650`** | `cPCC +0.0456` ($5.72\times 10^{-18}$); `dPCC +0.0063` |
+| **K562 -> RPE1 Transfer** | 1,628 | Linear+K562: `0.6532` / `0.5322` / `0.7447` | **`0.6607` / `0.5674` / `0.7571`** | `cPCC +0.0352` ($p_{\mathrm{Holm}}=1.80\times 10^{-33}$) |
+| **K562 + GenePT (128-d)** | 1,820 | Linear+GenePT: `0.3472` / `0.2552` / `0.5733` | **`0.3911` / `0.3373` / `0.6071`** | `cPCC +0.0821` ($p_{\mathrm{Holm}}=4.78\times 10^{-89}$) |
 
-![MagAOP-Cell End-to-End Pipeline, Zero-Leakage Physics & Certified RSI Flowchart](paper/figures/scheme1_workflow_flowchart.png)
-*End-to-end 4-stage pipeline (`Scheme 1`): control-only AOP-Ising cascade priors (Stage 1), signed Givens-Larmor dipoles & continuous `τ ∈ [0, 1]` geometric dial (Stage 2), Inner-Select / Outer-Certify RSI backed by 37 Lean 4 theorems (Stage 3), and record benchmarks, 367-gene screens & live-PubMed triage (Stage 4).*
+- **Conservative gating:** Co-RSI promoted Stage-2 residuals in `7/30` core CV folds (`23/110` across all 22 fivefold runs), safely abstaining back to Stage 1 elsewhere.
+- **Manuscript & Supplement:** See `paper/MagAOP_Cell_Manuscript.md` (`.pdf`) and `paper/MagAOP_Cell_Supplementary.md` (`.pdf`).
 
----
+## Verification & Tests
 
-## Master Benchmark (Replogle K562: 310,385 Cells, 1,835 Perturbations, 367 Sealed Targets, 5 Seeds)
-
-| Architecture / Regime | AOP+RSI | $\Delta\text{PCC} \uparrow$ | MAE $\downarrow$ | Top-50 Jacc $\uparrow$ | VCC PDS $\uparrow$ | 10-Batch OOD $\uparrow$ | $W_2^2 \downarrow$ |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `Orig PerturbVAE` (`S0`) | No | 0.2326 | 0.0801 | 0.1190 | 0.5311 | 0.1609 | 0.01615 |
-| `GEARS-GNN` / `Transformer` (Vanilla) | No | 0.2638 / 0.2847 | 0.0789 / 0.0755 | 0.1310 / 0.1316 | 0.5725 / 0.5042 | 0.1904 / 0.1968 | — |
-| `FlowPerturb-ODE` / `CPA-AE` (Vanilla) | No | 0.3265 / 0.3305 | 0.0725 / 0.0730 | 0.1532 / 0.1625 | 0.5333 / 0.5632 | 0.2261 / 0.2343 | — |
-| `Linear-BioGraph` (*Nat. Methods* '25) | No | 0.3320 | 0.0719 | 0.1629 | 0.5503 | 0.2328 | — |
-| `MagAOP-Cell v1` (Meta-RSI / FlowODE) | v1 | 0.3463 / 0.3468 | 0.0715 / 0.0712 | 0.1712 / 0.1719 | 0.5689 / 0.5682 | 0.2433 / 0.2435 | 0.01305 |
-| `MagAOP-Cell v2` (Precision / Pareto, K562-only) | v2 | 0.3491 / 0.3469 | 0.0708 / 0.0711 | 0.1736 / 0.1760 | 0.5703 / 0.5914 | 0.2475 / 0.2485\* | 0.01307 |
-| **`MagAOP-Cell v2.5 Lite`** (7-View Closed-Form, `5.6 s`/seed) | **Lite** | 0.3556 / 0.3420 | 0.0706 / 0.0739 | 0.1751 / 0.1755 | 0.5763 / 0.6110 | 0.2511 / 0.2457\* | **0.01290** |
-| **`MagAOP-Cell v2.5`** (Single Model, $\tau = 0.00$) | **v2.5** | **0.3572 ± 0.0028** | **0.0706** | 0.1771 | 0.5795 ± 0.0030 | **0.2524\*** | 0.01292 |
-| **`MagAOP-Cell v2.5`** (Single Model, $\tau = 0.65$ / $1.00$) | **v2.5** | 0.3519 / 0.3410 | 0.0712 / 0.0729 | **0.1795** / 0.1782 | 0.6054 / **0.6222** | 0.2497 / 0.2429\* | 0.01293 |
-
-\*Strict 38-batch control-only OOD (zero OOD-batch control cells).
-
-### Beyond K562 512-Gene CRISPRi
-- **Cross-Cell-Line Drug Transfer (`exp18`, `TP53`-intact HepG2, 34 drugs / 43 conditions):** Leave-One-Drug-Out `ΔPCC = 0.7274`, `PDS = 0.8571` ($p = 3.12 \times 10^{-11}$ vs. Ridge); `74.5%` zero-shot K562 KER sign conservation ($n=216$).
-- **5,000-Gene Genome Scaling (`exp19`):** Flat `6.0 s`/seed runtime; `+0.0153 ΔPCC` ($p = 2.67 \times 10^{-6}$) and `+0.0250 PDS` ($p = 6.65 \times 10^{-18}$) over `Linear-BioGraph`.
-- **Full-Covariance & Bimodal Single-Cell Generation (`SCGen`, `exp21`):** Off-diagonal covariance PCC `0.275` (`16.9×` static controls), skewness shift PCC `0.719`, real single-cell E-distance $p = 8.15 \times 10^{-4}$.
-
----
-
-## Quickstart & Verification
+Run from `MagAOP-Cell/`:
 
 ```bash
-# 1. Verify Lean 4 proof receipts (37 theorems: 17 + 20), 17 archived JSONs, and manuscript PDF + 10 PNGs + PPTX (stdlib only)
+# Verify frozen model checksums
+python scripts/freeze.py
+
+# Verify unit tests (12 tests covering metrics, baselines, and core modules)
+PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=. python -m pytest -q
+
+# Verify Lean receipts, archived JSONs, external benchmarks, and manuscript integrity
 python verify_magaop.py
-
-# 2. Install, run all 7 CPU unit test suites, and run synthetic end-to-end smoke test
-pip install -e ".[dev]"
-pytest -q tests/test_magaop_cell.py
-python scripts/run_benchmark.py --synthetic --backbone vae --device cpu   # or gnn | transformer | flow_ode
-
-# 3. Reproduce full Replogle K562 benchmark (raw source.h5ad MD5: d8cba17576d1a8afc0f7d71b79cad0f7)
-python scripts/prepare_k562.py --h5ad /path/to/source.h5ad --out-dir ./data_k562
-python scripts/run_benchmark.py --data-dir ./data_k562 --backbone vae --seed 0
 ```
 
-**Minimal Python API:**
-```python
-from magaop_cell import fit_magaop_v2, GeometricParetoDial, sample_fullcov_bimodal_cells
-out = fit_magaop_v2(rkhs_specs, neural_fields, coreg_list, M_aop, mie_ctrl, y, y_lv, cis, tr, inner, outer)
-pred_balanced = out["predict_at_tau"](0.65)   # Continuous Pareto slider, zero retraining!
+In Windows PowerShell:
+
+```powershell
+$env:PYTEST_DISABLE_PLUGIN_AUTOLOAD="1"; $env:PYTHONPATH="."; python -m pytest -q
+python verify_magaop.py
+python scripts/freeze.py
 ```
-
----
-
-## Repository Map
-
-| Path | Role |
-| :--- | :--- |
-| `magaop_cell/` | Compact core library: `aop_ising.py`, `model.py`, `trainer.py` (`ParetoSlider`, `GeometricParetoDial`), `scgen.py`, `rsi.py`, `losses.py`, `metrics.py` |
-| `proofs/` | Machine-checked Lean 4.37.0-rc2 proofs (`CRD_RSI_Theorems.lean`, 17 theorems + `RiskEvidence.lean`, 20 theorems = 37 total) & SHA-256 receipts |
-| `results/` | Archived 5-seed benchmark JSON receipts (`exp7`–`exp24b`) |
-| `paper/` | Self-contained manuscript (`MagAOP_Cell_Manuscript.pdf`, `MagAOP_Cell_Manuscript.md`), advisor slides (`MagAOP_Cell_Advisor_Presentation.pptx`), & publication figures (`scheme1`, `fig1`–`fig9`) |
-| `scripts/` | `prepare_k562.py` (strictly control-only feature builder) & `run_benchmark.py` (CLI runner) |
-| `verify_magaop.py` | Zero-dependency stdlib verifier for proofs, cross-domain JSON invariants, and figures |
-
-## License
-MIT License — see [`LICENSE`](LICENSE).

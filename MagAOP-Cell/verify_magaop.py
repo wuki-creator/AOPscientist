@@ -85,19 +85,93 @@ def verify_results() -> int:
     return len(loaded)
 
 
+def verify_frozen() -> str:
+    frozen_path = ROOT / "magaop_cell" / "FROZEN.json"
+    assert frozen_path.exists(), f"Missing frozen manifest: {frozen_path}"
+    manifest = json.loads(frozen_path.read_text(encoding="utf-8"))
+    for fname, expected in manifest["sha256"].items():
+        data = (ROOT / "magaop_cell" / fname).read_bytes().replace(b"\r\n", b"\n")
+        actual = sha256(data).hexdigest()
+        assert actual == expected, f"Frozen model checksum mismatch for {fname}: {actual} vs {expected}"
+    return manifest["frozen_at"]
+
+
+def verify_external() -> int:
+    ext = RESULTS / "external"
+    required_ext = {
+        "cv_k562.json",
+        "cv_norman.json",
+        "cv_norman_gears.json",
+        "cv_adamson.json",
+        "cv_adamson_gears.json",
+        "cv_rpe1.json",
+        "cv_rpe1_shared.json",
+        "cv_rpe1_transfer.json",
+        "cv_k562_genept.json",
+        "cv_k562_genept_shared.json",
+        "cv_rpe1_genept.json",
+        "cv_rpe1_genept_shared.json",
+        "cv_k562_scgpt.json",
+        "cv_norman_scgpt.json",
+        "stats_all.json",
+    }
+    present = {p.name for p in ext.glob("*.json")}
+    missing = required_ext - present
+    assert not missing, f"Missing external validation JSONs: {sorted(missing)}"
+
+    def _load(name: str) -> dict:
+        return json.loads((ext / name).read_text(encoding="utf-8"))
+
+    for ds in ("cv_k562.json", "cv_norman.json", "cv_adamson.json", "cv_rpe1.json"):
+        s = _load(ds)["summary"]
+        assert s["magaop_precision_corsi"]["centered_pearson"] > s["linear"]["centered_pearson"], (
+            f"centered_pearson invariant failed on {ds}"
+        )
+        assert s["magaop_precision_corsi"]["pearson_delta"] > s["linear"]["pearson_delta"], (
+            f"pearson_delta invariant failed on {ds}"
+        )
+
+    ng = _load("cv_norman_gears.json")["summary"]
+    assert ng["magaop_precision_corsi"]["pearson_delta"] > ng["gears"]["pearson_delta"]
+    assert ng["magaop_precision_corsi"]["centered_pearson"] > ng["gears"]["centered_pearson"]
+    assert ng["magaop_precision_corsi"]["pds"] > ng["gears"]["pds"]
+
+    ag = _load("cv_adamson_gears.json")["summary"]
+    assert ag["magaop_precision_corsi"]["pearson_delta"] > ag["gears"]["pearson_delta"]
+
+    rs = _load("cv_rpe1_shared.json")["summary"]["magaop_precision_corsi"]
+    rt = _load("cv_rpe1_transfer.json")["summary"]["magaop_precision_corsi"]
+    assert rt["pearson_delta"] > rs["pearson_delta"]
+    assert rt["centered_pearson"] > rs["centered_pearson"]
+    assert rt["pds"] > rs["pds"]
+
+    for ds in ("k562", "rpe1"):
+        gp = _load(f"cv_{ds}_genept.json")["summary"]
+        gs = _load(f"cv_{ds}_genept_shared.json")["summary"]
+        assert gp["magaop_precision_corsi"]["centered_pearson"] > gs["magaop_precision_corsi"]["centered_pearson"]
+        assert gp["magaop_precision_corsi"]["centered_pearson"] > gp["linear_transfer"]["centered_pearson"]
+
+    return len(present)
+
+
 def verify_manuscript() -> int:
     ms = PAPER / "MagAOP_Cell_Manuscript.md"
+    supp = PAPER / "MagAOP_Cell_Supplementary.md"
     assert ms.exists(), f"Missing manuscript: {ms}"
+    assert supp.exists(), f"Missing supplement: {supp}"
     pdf = PAPER / "MagAOP_Cell_Manuscript.pdf"
+    supp_pdf = PAPER / "MagAOP_Cell_Supplementary.pdf"
     assert pdf.exists() and pdf.read_bytes()[:5] == b"%PDF-", f"Missing or invalid PDF: {pdf}"
-    pptx_file = PAPER / "MagAOP_Cell_Advisor_Presentation.pptx"
-    assert pptx_file.exists() and pptx_file.read_bytes()[:4] == b"PK\x03\x04", f"Missing or invalid PPTX: {pptx_file}"
+    assert supp_pdf.exists() and supp_pdf.read_bytes()[:5] == b"%PDF-", f"Missing or invalid Supplement PDF: {supp_pdf}"
+
     text = ms.read_text(encoding="utf-8")
-    for bad in ("file:///", "C:/Users", "C:\\Users", "/Users/"):
-        assert bad not in text, f"Manuscript contains local absolute path token: {bad}"
+    supp_text = supp.read_text(encoding="utf-8")
+    for doc_text, label in ((text, "Manuscript"), (supp_text, "Supplement")):
+        for bad in ("file:///", "C:/Users", "C:\\Users", "/Users/"):
+            assert bad not in doc_text, f"{label} contains local absolute path token: {bad}"
 
     refs = re.findall(r"!\[[^\]]*\]\(([^)]+)\)", text)
-    assert len(refs) == 10, f"Expected 10 figure/scheme references in manuscript, found {len(refs)}"
+    assert len(refs) >= 6, f"Expected at least 6 main figure references in manuscript, found {len(refs)}"
     for rel in refs:
         p = (ms.parent / rel).resolve()
         assert p.exists(), f"Broken figure link: {rel}"
@@ -106,14 +180,16 @@ def verify_manuscript() -> int:
 
 
 def main() -> None:
+    frozen_at = verify_frozen()
     n_thms, src_hashes = verify_lean()
     n_json = verify_results()
+    n_ext = verify_external()
     n_figs = verify_manuscript()
     print(
-        f"Verified Lean 4 receipts ({n_thms} theorems: 17 + 20, "
+        f"Verified frozen model ({frozen_at}), Lean 4 receipts ({n_thms} theorems: 17 + 20, "
         f"SHA-256 {src_hashes[0][:10]}... / {src_hashes[1][:10]}...), "
-        f"{n_json} archived benchmark receipts (cross-domain invariants OK), "
-        f"and manuscript PDF + {n_figs} verified PNG figures + PPTX."
+        f"{n_json} archived + {n_ext} external validation JSONs, "
+        f"and Nature Methods manuscript + supplement PDFs + {n_figs} verified PNG figures."
     )
 
 

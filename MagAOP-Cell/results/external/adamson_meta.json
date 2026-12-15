@@ -1,0 +1,14 @@
+{
+  "h5ad": "../data/AdamsonWeissman2016_GSM2406681_10X010.h5ad",
+  "md5": "2fa44ea61a8dd35742af618638ec65fc",
+  "n_cells": 62724,
+  "n_ctrl": 7295,
+  "n_batches": 1,
+  "n_perturbations": 87,
+  "n_multi_gene": 0,
+  "n_feature_genes": 8005,
+  "n_panel": 512,
+  "n_cis_in_panel": 10,
+  "dropped_targets_from_panel": false,
+  "sec": 28.5
+}

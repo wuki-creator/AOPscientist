@@ -110,14 +110,27 @@ def main() -> None:
     ap.add_argument("--min-cells", type=int, default=20)
     ap.add_argument("--drop-targets-from-panel", action="store_true",
                     help="remove every screened target gene from the read-out panel (used for CRISPRa)")
+    ap.add_argument("--ctrl-regex", default="", help="extra regex identifying control labels, e.g. '\\(mod\\)'")
+    ap.add_argument("--gene-prefix", action="store_true",
+                    help="labels look like GENE_guideID: keep only the part before the first '_' (Adamson)")
+    ap.add_argument("--nperts-col", default="", help="if set, keep only cells with nperts<=1 (drops multiplets)")
     ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     args = ap.parse_args()
     t0 = time.time()
     dev = torch.device(args.device)
 
     A = ad.read_h5ad(args.h5ad)
+    if args.nperts_col:
+        A = A[A.obs[args.nperts_col].astype(float) <= 1].copy()
+    A = A[~A.obs[args.pert_col].astype(str).isin(["nan", "None", ""])].copy()
     syms = np.asarray(A.var["gene_symbol"] if "gene_symbol" in A.var else A.var_names).astype(str)
     labels = A.obs[args.pert_col].astype(str).values
+    if args.ctrl_regex:
+        import re
+        rx = re.compile(args.ctrl_regex)
+        labels = np.array(["control" if rx.search(l) else l for l in labels])
+    if args.gene_prefix:
+        labels = np.array([l if l == "control" else l.split("_")[0] for l in labels])
     isctrl = np.array([l.lower() in CTRL_LABELS for l in labels])
     batch = (np.unique(A.obs[args.batch_col].astype(str).values, return_inverse=True)[1]
              if args.batch_col and args.batch_col in A.obs else np.zeros(A.n_obs, dtype=int))

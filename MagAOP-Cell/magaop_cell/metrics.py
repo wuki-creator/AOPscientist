@@ -158,7 +158,8 @@ def extended_metrics(
     out = {k: np.zeros(N) for k in ("pearson_delta", "pearson_delta_de", "direction_de", "centered_pearson", "mse")}
     for i in range(N):
         v = valid[i]
-        p, t, r = pred[i, v], y[i, v], ref_mean[v]
+        p, t = pred[i, v], y[i, v]
+        r = ref_mean[i, v] if np.ndim(ref_mean) == 2 else np.asarray(ref_mean)[v]
         top = np.argsort(-np.abs(t))[: min(n_de, len(t))]
         out["pearson_delta"][i] = _pearson_rows(p[None], t[None])[0]
         out["pearson_delta_de"][i] = _pearson_rows(p[None, top], t[None, top])[0]

@@ -1,0 +1,14 @@
+{
+  "h5ad": "../data/NormanWeissman2019_filtered.h5ad",
+  "md5": "c870e6967d91c017d9da827bab183cd6",
+  "n_cells": 111445,
+  "n_ctrl": 11855,
+  "n_batches": 8,
+  "n_perturbations": 230,
+  "n_multi_gene": 129,
+  "n_feature_genes": 8047,
+  "n_panel": 512,
+  "n_cis_in_panel": 0,
+  "dropped_targets_from_panel": true,
+  "sec": 42.6
+}
